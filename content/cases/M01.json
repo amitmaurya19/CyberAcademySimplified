@@ -1,0 +1,177 @@
+{
+  "D001": [
+    "An editor shows 62, the last saved grade is 58 and power fails. With no autosave, what survives reopening?",
+    "58 on disk",
+    "62 from the screen",
+    "Trace the write. Typing changed the memory copy. Only Save would replace the disk copy. Test again on paper with a successful save before shutdown.",
+    "RAM ka badlav file mein tabhi rahega jab save hoga."
+  ],
+  "D002": [
+    "Editor P4 and browser P8 both request a file. Only P4 has permission. Which component should refuse P8?",
+    "The operating system",
+    "The editor window",
+    "The operating system checks the process identity against the file rule. Closing P4 cannot grant P8 a new right. Predict the result for a second permitted editor.",
+    "Har process ke adhikar alag check hote hain."
+  ],
+  "D003": [
+    "A laptop has 8 GB of memory. Its host needs 4 GB and each guest needs 3 GB. Can two guests run within that budget?",
+    "No, the total is 10 GB",
+    "Yes, the guests use 6 GB",
+    "Reserve 4 for the host first. Only 4 remain. One 3 GB guest leaves 1 for overhead. Compare with the offline worksheet using no guest.",
+    "Host ke liye bhi memory bachao."
+  ],
+  "D004": [
+    "From /course/logs/old, find the absolute path of ../../notes/day.txt.",
+    "/course/notes/day.txt",
+    "/course/logs/notes/day.txt",
+    "The first parent removes old and the second removes logs. Append notes and then day.txt. Trace the same relative path from a different starting folder.",
+    "Har .. ek level upar le jata hai."
+  ],
+  "D005": [
+    "Mode 750 on a directory. A group member can list and enter it. Can they create a new entry using these bits?",
+    "No",
+    "Yes",
+    "Decode the middle 5 as read plus search. Creating an entry also needs directory write. Compare 770 and explain why changing a file alone is insufficient.",
+    "Folder mein nayi entry ke liye write bhi chahiye."
+  ],
+  "D006": [
+    "A saved script emits OK, blank, OK and WARN on four lines. How many nonblank status records are present?",
+    "3",
+    "4",
+    "Number the lines before filtering. Keep 1, 3 and 4. Counting distinct labels would give only two. Specify which metric the report needs.",
+    "Total rows aur unique labels alag gino."
+  ],
+  "D007": [
+    "A printer and laptop share one switch and subnet. The router is off. Can a local print job addressed by IP still travel?",
+    "Yes, through the switch",
+    "No, every transfer needs routing",
+    "Mark the destination local. The switch can deliver frames inside the segment. A remote print service would require a working route. Draw both paths.",
+    "Same subnet mein local traffic switch se ja sakta hai."
+  ],
+  "D008": [
+    "A connected cable carries frames and the IP route works. A browser reports malformed webpage markup. Which layer best describes that symptom?",
+    "Application",
+    "Physical",
+    "Underline the highest confirmed success and then the failing format. Markup is interpreted by the browser. A missing electrical signal would start the investigation lower down.",
+    "Jo layer kaam kar rahi hai uska evidence pehle likho."
+  ],
+  "D009": [
+    "A message travels inside TCP and then IP. Which header lets the receiving computer choose the local service?",
+    "TCP destination port",
+    "IP source address",
+    "Remove the link envelope, identify the destination host using IP, then pass the transport payload to the named port. Change the port while holding both addresses fixed.",
+    "IP host tak, port service tak pahunchata hai."
+  ],
+  "D010": [
+    "Write the last octet of 192.0.2.173 in eight bits.",
+    "10101101",
+    "10110101",
+    "Take 128 leaving 45, take 32 leaving 13, then 8, 4 and 1. Pad every unused place with zero. Reverse the sum to check for a misplaced 16.",
+    "Har bit ka weight dekho aur sirf 1 wale jodo."
+  ],
+  "D011": [
+    "192.0.2.94/27 and .97/27 use ordinary broadcast subnets. Are they neighbors on one subnet?",
+    "No, the boundary is .96",
+    "Yes, both share three octets",
+    "Five host bits give blocks of 32. Mark 64–95 and 96–127. The usable ends are 94 and 126. Test .95 separately before assigning it.",
+    "Prefix se block nikalo, phir dono addresses ka block milao."
+  ],
+  "D012": [
+    "Expand 2001:db8:7::5. How many groups does the double colon replace?",
+    "4",
+    "5",
+    "Count the four visible groups 2001, db8, 7 and 5. Restore four zero groups to reach eight. A second double colon would make the split ambiguous.",
+    "IPv6 ko pehle aath groups mein kholo."
+  ],
+  "D013": [
+    "The client sends SYN with sequence 70 and no data. What acknowledgment should the reply carry?",
+    "71",
+    "70",
+    "The SYN occupies one sequence position. Add one to find the next expected position. The server also selects its own independent sequence number.",
+    "ACK agla expected number batata hai."
+  ],
+  "D014": [
+    "A host has a route to a remote subnet and an empty neighbor table. Whose link address is needed first?",
+    "The local next hop",
+    "The distant server",
+    "Read the route, identify the on-link gateway and resolve that neighbor. The IP destination stays remote. Redraw the case with an on-link destination.",
+    "Door ke host ke liye pehle gateway ka local address chahiye."
+  ],
+  "D015": [
+    "A station has a valid lease, reaches the classroom server by address, but its name lookup times out. Which service should be reviewed first?",
+    "DNS resolution",
+    "Address lease renewal",
+    "The lease supplied addressing and the numeric path succeeded. Inspect the resolver setting and a saved lookup result. If both paths failed, revisit routing too.",
+    "Naam fail ho aur IP chale toh resolver dekho."
+  ],
+  "D016": [
+    "Ports 1 and 2 belong to VLAN 8 and port 3 to VLAN 9. A broadcast enters port 1. Which other access port receives it?",
+    "Port 2 only",
+    "Ports 2 and 3",
+    "Build two sets by VLAN. Flood inside the first set except for the ingress port. A shared chassis does not combine broadcast domains.",
+    "VLAN alag toh broadcast bhi alag."
+  ],
+  "D017": [
+    "A table has 192.0.2.0/24 via A, 192.0.2.128/25 via B and default via C. Pick the path to .156.",
+    "B",
+    "A",
+    "List all matches, then select the longest prefix. The /25 covers 128–255. Try .56 and determine which match disappears.",
+    "Sabse lamba matching prefix jeetega."
+  ],
+  "D018": [
+    "Two clients share one translated address and contact the same service. The table assigns ports 4101 and 4102. Which row receives a return to 4102?",
+    "The second mapping",
+    "Both clients",
+    "Match the return protocol, addresses and translated port to the stored mapping. Only its inside destination is restored. Consider what happens after the entry expires.",
+    "Return traffic ka port mapping table se milao."
+  ],
+  "D019": [
+    "The saved exchange says POST /orders, response 201 and Location /orders/7. Which event does it describe?",
+    "A resource was created",
+    "The client only fetched a list",
+    "Read method, status and Location in order. A creation response identifies the new resource. Compare a GET of that resource and explain why a second POST may create another order.",
+    "Request ka method aur response ka status saath padho."
+  ],
+  "D020": [
+    "A valid encrypted connection shows the wrong account’s invoice. Which check is missing at the service?",
+    "Object authorization",
+    "Transport encryption",
+    "The protected channel can faithfully deliver an incorrect response. Compare session identity and invoice owner before release. Retest with both owners.",
+    "TLS raasta bachata hai, har record ki permission app dekhegi."
+  ],
+  "D021": [
+    "A packet summary shows request at 12 ms, reply at 92 ms and next request at 120 ms. What is the first observed delay?",
+    "80 ms",
+    "108 ms",
+    "Pair the first request with its response, then subtract 12 from 92. The gap to the next request includes client behavior. Record capture point and missing frames.",
+    "Same exchange ke timestamps ghatao."
+  ],
+  "D022": [
+    "A class needs to recover a private document tomorrow. Which operation meets both recovery and confidentiality needs?",
+    "Authenticated encryption with protected key storage",
+    "Store only a digest",
+    "A digest can support comparison but cannot restore content. Use the provided library example and distinguish the protected file from the recovery key. Plan for lost access.",
+    "File wapas chahiye toh key bhi surakshit rakho."
+  ],
+  "D023": [
+    "A trusted certificate covers docs.example and expires next year. The requested name is fees.example. Should the identity check pass?",
+    "No, the requested name differs",
+    "Yes, the issuer is trusted",
+    "Check validity period, chain and names as separate conditions. The last fails. Obtain the correct certificate and repeat all checks without bypassing warnings.",
+    "Issuer ke saath hostname aur validity bhi milao."
+  ],
+  "D024": [
+    "The packet worksheet says 4 rows and protocol totals of 2 UDP plus 1 TCP. Is the evidence reconciled?",
+    "No, one row needs classification",
+    "Yes, both protocols appear",
+    "Sum the subtotals, subtract from four and isolate the unmatched record. Preserve an unknown bucket until reviewed. Repeat with an explicit other category.",
+    "Subtotals ko input count se milao."
+  ],
+  "D025": [
+    "Hosts .30 and .33 use /27 and a reply has an expired certificate. Which findings belong in the report?",
+    "A routed boundary and failed trust check",
+    "One local segment and a trusted reply",
+    "Mark the .32 boundary, place the addresses, then assess time validity independently. Show both block ranges and the date comparison for practical credit.",
+    "Subnet aur certificate dono ka evidence alag do."
+  ]
+}

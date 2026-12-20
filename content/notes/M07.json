@@ -1,0 +1,527 @@
+{
+  "D156": {
+    "lead": "A school wants to know whether its library network follows the approved design. Before interpreting any records, a reviewer needs a scope. Scope names what the review covers, who authorised it and how a correct result will be recognised.",
+    "types": [
+      [
+        "Assets",
+        "The catalogue, lending application and inventory database have different purposes and owners. Even when they share a building, each can have its own access rules."
+      ],
+      [
+        "Boundary",
+        "In this case the school supplies an approved diagram, policy extracts and fictional event records. A third-party payment service remains outside the review."
+      ],
+      [
+        "Expected service",
+        "Students may read the public catalogue. Librarians may record loans. Only the lending service requires a connection to the inventory database."
+      ],
+      [
+        "Acceptance criteria",
+        "A decision table describes each caller, destination, action and expected outcome. Include a legitimate transaction, an expected refusal and a way to verify both results."
+      ]
+    ]
+  },
+  "D157": {
+    "lead": "An inventory is a claim about what exists and who is responsible for it. In the library example, the register lists three services and an old diagram shows four. The difference is a question about records before it is a security finding.",
+    "types": [
+      [
+        "Identity",
+        "A stable asset identifier, service owner and environment help connect records. A machine can change its address and several services can share one address."
+      ],
+      [
+        "Service labels",
+        "A label such as HTTPS suggests a kind of communication. The approved application description is better evidence of the business purpose than a port number alone."
+      ],
+      [
+        "Coverage",
+        "If two of three expected services have current ownership records, documented coverage is two thirds. A fourth unrecognised entry belongs on a separate reconciliation list."
+      ],
+      [
+        "Freshness",
+        "Compare the dates on the diagram, retirement register and current deployment records. A retired service can remain in an old illustration long after its removal."
+      ]
+    ]
+  },
+  "D158": {
+    "lead": "The fictional library receives a report flagging an outdated component. The title describes a potential problem. The team must establish whether the affected component is present, relevant and already covered by a correction.",
+    "types": [
+      [
+        "Technical severity",
+        "A published severity rating describes properties and potential consequences of an issue under stated assumptions. It does not include every detail of the library's environment."
+      ],
+      [
+        "Applicability",
+        "The vendor's advisory, exact package release and maintenance record may show a fix included in an older release. Some distributors backport fixes without changing the main version number."
+      ],
+      [
+        "Priority",
+        "A service holding personal loan records with few restrictions may deserve earlier action than a disconnected demonstration copy. Consider business impact and existing safeguards."
+      ],
+      [
+        "Status",
+        "Confirmed, disproved and unresolved convey different confidence levels. Missing evidence warrants an owner and follow-up date. A false positive needs a documented reason."
+      ]
+    ]
+  },
+  "D159": {
+    "lead": "The school confirms that a retired reporting feature is still enabled and a supported update is available. Remediation means choosing a change that addresses the cause while preserving legitimate borrowing and returns.",
+    "types": [
+      [
+        "Patch",
+        "An approved update can correct a software defect. Compatibility, recovery options and the maintenance window matter because updates can affect dependent services."
+      ],
+      [
+        "Configuration",
+        "Turning off an unnecessary feature removes an avoidable dependency. The managed configuration also needs to reflect the change so the next release preserves it."
+      ],
+      [
+        "Boundary control",
+        "A narrow access policy can reduce exposure while a permanent change is prepared. Record the limitation and an expiry or review date for any temporary measure."
+      ],
+      [
+        "Retest",
+        "Compare the corrected release record and a fresh policy decision with the original expectation. A borrower should still see the catalogue and the retired report should remain unavailable."
+      ]
+    ]
+  },
+  "D160": {
+    "lead": "A vulnerability assessment and penetration testing (VAPT) report can include findings from different kinds of authorised review. The library example uses supplied records only. Its conclusions must stay within what those records can show.",
+    "types": [
+      [
+        "Executive summary",
+        "Explain the affected service, possible consequence and decision required in ordinary language. “An obsolete report remains available to staff who no longer need it” gives an owner something specific to address."
+      ],
+      [
+        "Technical evidence",
+        "Name the expected rule, observed record, date and relevant release. Separate possible visibility from confirmed use. Remove personal details from shared excerpts."
+      ],
+      [
+        "Recommendation",
+        "Connect the proposed change to the cause and identify a responsible owner. Include how the school can confirm success without disrupting borrowing."
+      ],
+      [
+        "Residual risk",
+        "State what remains uncertain after correction, such as historical access during a period with missing logs. A verified fix and an unresolved historical question can coexist."
+      ]
+    ]
+  },
+  "D161": {
+    "lead": "A fictional appointment service has a browser page and an application programming interface (API). The page displays appointments, while the API handles requests for records. Both sit inside a larger flow involving users, identity services and a calendar database.",
+    "types": [
+      [
+        "Endpoint",
+        "An endpoint combines an operation with a resource. Reading one's own appointment and cancelling it have different effects and may need different rules."
+      ],
+      [
+        "Identities",
+        "A patient, receptionist and scheduling service each have a distinct reason to access data. Include the signed-out state and a user with no relationship to the appointment."
+      ],
+      [
+        "Trust boundary",
+        "A value crossing from a browser to a server is a claim that the server must evaluate. The server obtains the user's identity from a verified session."
+      ],
+      [
+        "Scope table",
+        "Pair each role with a fictional appointment, permitted fields and expected outcome. A separate calendar provider is covered only to the extent agreed in the review."
+      ]
+    ]
+  },
+  "D162": {
+    "lead": "The appointment page shows a patient's name, a time and a button to reschedule. Four protections answer different questions about that page. Each protection matters even if the others work correctly.",
+    "types": [
+      [
+        "Access control",
+        "The server decides whether the signed-in patient may view or change this particular appointment. The button's visibility is only part of the user experience."
+      ],
+      [
+        "Input and output",
+        "A date needs a valid format and an available time slot. A name displayed on the page needs encoding appropriate for its output context so it remains text."
+      ],
+      [
+        "Session",
+        "A session links requests to a verified identity. Secure cookie settings, expiry and protection for state-changing requests help preserve that link."
+      ],
+      [
+        "Browser policy",
+        "A content security policy can restrict which resources the browser loads. It adds a layer of protection while the server remains responsible for the underlying data decisions."
+      ]
+    ]
+  },
+  "D163": {
+    "lead": "The scheduling API receives a request to change an appointment. It needs to establish the identity of the caller, what action is permitted and which fields may change. These checks protect different parts of the transaction.",
+    "types": [
+      [
+        "Token validation",
+        "For a signed access token, the service uses its trusted issuer configuration and maintained verification library. It checks integrity, intended audience and validity period before relying on claims."
+      ],
+      [
+        "Function and object",
+        "A receptionist might be authorised to reschedule within one clinic. The appointment must belong to that clinic. A valid job title alone does not establish the relationship."
+      ],
+      [
+        "Property",
+        "The role may permit changing the time while reserving clinical notes for another professional. Define the fields accepted and returned for that operation."
+      ],
+      [
+        "Errors and logs",
+        "Return a useful, limited error. Keep the request identifier, decision and reason in restricted logs without storing tokens or medical details."
+      ]
+    ]
+  },
+  "D164": {
+    "lead": "The appointment service has a design problem. Its page and API interpret the receptionist role differently. A durable correction gives the operation one consistent policy and defines what happens if required information is unavailable.",
+    "types": [
+      [
+        "Policy",
+        "A receptionist may change the time for an appointment assigned to their clinic. An unknown role, missing clinic or absent relationship results in a refusal."
+      ],
+      [
+        "Implementation",
+        "The service obtains the current role from a trusted identity context and the clinic from the stored appointment. The policy runs before any write. A database constraint can also protect scheduling consistency."
+      ],
+      [
+        "Regression example",
+        "A fictional North Clinic receptionist can change a North time slot and receives a refusal for a South appointment. Both paths should produce an appropriate audit decision."
+      ],
+      [
+        "Side effects",
+        "For a refusal, confirm that the original time and notification queue remain unchanged. A correct error message alone would leave the outcome uncertain."
+      ]
+    ]
+  },
+  "D165": {
+    "lead": "The application review has two observations. The page showed an unnecessary button and a service rule permitted an inappropriate update in a fictional case. Explain how these observations relate without counting the same underlying issue twice.",
+    "types": [
+      [
+        "Observation",
+        "Describe the actor, intended policy, actual decision and resulting record. A visible control can cause confusion even if the service correctly refuses the action."
+      ],
+      [
+        "Impact",
+        "If the service permits an incorrect update, appointment integrity is affected. Disclosing private details would be a separate confidentiality concern requiring its own evidence."
+      ],
+      [
+        "Correction",
+        "A central server policy addresses the access decision. A matching interface change helps users understand which actions are available. Identify both owners if different teams maintain them."
+      ],
+      [
+        "Closure",
+        "Report the results for permitted and refused actions, unchanged records and notification behaviour. List any unreviewed clients or older releases that still need confirmation."
+      ]
+    ]
+  },
+  "D166": {
+    "lead": "Active Directory (AD) organises identities and resources so an organisation can manage access consistently. Imagine a college with a staff domain, two departments and a shared printing service. A new term brings visiting lecturers who will leave after six months.",
+    "types": [
+      [
+        "Directory structure",
+        "A forest can contain multiple domains with a shared schema. A domain contains directory objects. Domain controllers maintain replicas and provide directory and authentication services."
+      ],
+      [
+        "Organisation",
+        "An organisational unit groups objects for administration and policy. A security group collects principals that can be granted permissions. A person can belong to several groups."
+      ],
+      [
+        "Policy",
+        "Group Policy Objects can apply settings to users or computers through site, domain and organisational unit links. Inheritance and filtering affect the final result."
+      ],
+      [
+        "Lifecycle",
+        "Name the sponsor, required access and end date for each temporary appointment. Distinguish human identities from the service account used for printing."
+      ]
+    ]
+  },
+  "D167": {
+    "lead": "A permission graph is a diagram of relationships. In the college example, Asha belongs to Visiting Lecturers, that group belongs to Teaching Staff and Teaching Staff can read the handbook. The full chain explains why Asha can open it.",
+    "types": [
+      [
+        "Nodes and edges",
+        "People, groups and resources are nodes. Membership and permission are different kinds of edges. Their labels explain what each connection means."
+      ],
+      [
+        "Direct and inherited",
+        "A personal permission is direct. A grant through group membership is indirect. A folder permission may also be inherited by child items. These mechanisms should be recorded separately."
+      ],
+      [
+        "Effective access",
+        "Multiple memberships, scope and explicit restrictions can change the final decision. A diagram suggests an explanation that an effective-permissions record can confirm."
+      ],
+      [
+        "Priority",
+        "An unintended right to change published grades has greater consequences than an additional handbook reader. Consider impact, affected people and whether the access is still necessary."
+      ]
+    ]
+  },
+  "D168": {
+    "lead": "Identity and access management (IAM) spans the whole relationship between a person and a service. Consider a lecturer moving into an administrative post. The new job creates legitimate needs while some old permissions should expire.",
+    "types": [
+      [
+        "Authentication",
+        "Multiple factors can raise confidence in who signs in. An authenticator and a password represent different kinds of proof. A second password would still be the same factor type."
+      ],
+      [
+        "Authorisation",
+        "Role-based policy grants actions according to job responsibilities. Attribute-based conditions can narrow those actions to a department, device or time period."
+      ],
+      [
+        "Lifecycle",
+        "Joiner, mover and leaver processes create, adjust and close access. A mover review should compare old and new duties to prevent gradual accumulation of permissions."
+      ],
+      [
+        "Monitoring",
+        "A review combines current grants, use records and owner confirmation. Rarely used emergency permissions need an explicit purpose, oversight and periodic validation."
+      ]
+    ]
+  },
+  "D169": {
+    "lead": "A college review shows that a visiting lecturer inherited permission to edit the staff handbook through a broad group. The lecturer still needs to read it. A successful correction preserves that everyday need.",
+    "types": [
+      [
+        "Cause",
+        "The overbroad grant belongs to a group shared by readers and editors. Removing a single personal permission would leave the group grant in place."
+      ],
+      [
+        "Change",
+        "Separate editing from reading and give the editor role an accountable owner. Review dependencies and plan a rollback in case a legitimate publishing workflow is affected."
+      ],
+      [
+        "Propagation",
+        "Directory replicas, cached sessions and application role copies may update at different times. Record which state each piece of evidence represents."
+      ],
+      [
+        "Retest",
+        "After the expected refresh, a visiting lecturer can read, an appointed editor can publish and a former lecturer has no active access. Compare the final graph with the application decision."
+      ]
+    ]
+  },
+  "D170": {
+    "lead": "An identity report should explain why access existed, what the person could do and how the organisation can keep the correction in place. A list of group names alone leaves those decisions to the reader.",
+    "types": [
+      [
+        "Scope",
+        "Name the directory, service, roles and snapshot date. A cloud application using a separate local account list may fall outside a directory-only conclusion."
+      ],
+      [
+        "Evidence",
+        "Show a short, anonymised membership chain alongside the effective decision. A permission indicates what was possible. A use record is needed to describe actual activity."
+      ],
+      [
+        "Recommendation",
+        "Identify the owner of the permission, the expected business need, the approved correction and when membership will be reviewed again."
+      ],
+      [
+        "Remaining risk",
+        "A corrected directory graph may coexist with an old application session. Include the time and context of the final access check and any unverified copies."
+      ]
+    ]
+  },
+  "D171": {
+    "lead": "At 08:15 a fictional office receives a warning about a burst of failed logins followed by one successful session. The alert is a starting point for investigation. A first reviewer needs an accurate description before choosing a cause.",
+    "types": [
+      [
+        "Known facts",
+        "The alert describes a count and a time interval. Original events can establish whether the account, source and destination are the same across the sequence."
+      ],
+      [
+        "Possible explanations",
+        "An expired service setting may generate retries while a staff member signs in normally. Unapproved account use is a separate possibility. Each predicts a different relationship between the records."
+      ],
+      [
+        "Impact",
+        "A privileged account on a critical service warrants faster review. Check actual service effects and the scope of the successful session."
+      ],
+      [
+        "Decision",
+        "Assign an owner and an update time. Preserve the relevant records and state what evidence would justify a change in urgency."
+      ]
+    ]
+  },
+  "D172": {
+    "lead": "The office supplies four fictional records. A Windows log says a session began, a Linux service reports retries, Wazuh displays a warning and a packet capture (PCAP) shows a conversation. These are different views of the morning.",
+    "types": [
+      [
+        "Time alignment",
+        "Retain original timestamps and convert copies to one zone. At a fixed offset of +05:30, 08:15 corresponds to 02:45 UTC. Check clock quality before relying on seconds."
+      ],
+      [
+        "Source relationship",
+        "A Wazuh warning may be derived from the Linux message. Treat the warning and its source as related evidence when counting independent observations."
+      ],
+      [
+        "Network view",
+        "A PCAP contains packets seen at its observation point. It can support a timing or connection claim while leaving the account and encrypted contents unknown."
+      ],
+      [
+        "Host artifact",
+        "A scheduling record can connect a running service with its expected start time. Match the host and identity before placing all four records in one causal story."
+      ]
+    ]
+  },
+  "D173": {
+    "lead": "The fictional incident team wonders whether the same problem affects other offices. A useful hunt states the expected behaviour precisely and identifies the records necessary to recognise it. A single matching event is rarely the complete answer.",
+    "types": [
+      [
+        "Prediction",
+        "If a central configuration change caused retries, machines receiving that version should show failures after the release. Offices still on the previous version make a useful comparison group."
+      ],
+      [
+        "Alternative",
+        "If the successful session belongs to a separate person, it may be unrelated to the retry pattern. Distinguish machine identities, service accounts and individual users."
+      ],
+      [
+        "Mapping",
+        "An ATT&CK entry can help name suspected behaviour when evidence supports it. Record the uncertainty if the same observation also fits routine administration."
+      ],
+      [
+        "Coverage",
+        "Report how many relevant offices supplied complete records. Four affected offices among six reporting sites says nothing definite about two silent sites."
+      ]
+    ]
+  },
+  "D174": {
+    "lead": "The office needs to stop repeated failures while keeping appointments available. A response decision should balance the harm of waiting against the disruption of the proposed action. Identify who can authorise each change.",
+    "types": [
+      [
+        "Containment",
+        "A reversible pause of an affected background job may relieve service pressure. A verified unauthorised session could justify a different, identity-focused response. Each choice depends on the evidence."
+      ],
+      [
+        "Preservation",
+        "Protect relevant records before a change when practical. Urgent safety needs may take priority. Document the decision, time and any evidence that could no longer be preserved."
+      ],
+      [
+        "Recovery",
+        "Restore the approved configuration, confirm representative user transactions and observe the next scheduled run. Set criteria for resuming normal operation."
+      ],
+      [
+        "Communication",
+        "Give the service owner a factual update with affected functions, current precautions, known limits and next review time. Keep private account details in restricted channels."
+      ]
+    ]
+  },
+  "D175": {
+    "lead": "The office confirms that the new service configuration caused the retries. The subsequent interactive sign-in came from an authorised support session. Closing the warning requires an explanation of both observations and a change that reduces repeat incidents.",
+    "types": [
+      [
+        "Cause and contributors",
+        "The configuration retained an outdated reference. Release checks covered the main application but missed its background job. The first fact explains the failures and the second explains why they reached users."
+      ],
+      [
+        "Detection improvement",
+        "Separate service retries from interactive sign-ins when reliable identity fields exist. Keep a review path for ambiguous cases and preserve significant warnings."
+      ],
+      [
+        "Validation",
+        "Compare the old and revised interpretation on labelled routine and concerning cases. Check whether fewer warnings also caused missed cases."
+      ],
+      [
+        "Follow-up",
+        "Name the person responsible for the release check and agree on a review date. Define success as a healthy scheduled run alongside working user transactions."
+      ]
+    ]
+  },
+  "D176": {
+    "lead": "Bring the previous ideas together in a small fictional learning portal. Students read lessons, editors publish updates and a separate service stores lesson text. A simple diagram should explain each permitted interaction and where a decision is recorded.",
+    "types": [
+      [
+        "Zones",
+        "The student browser, application service, data store and administration area have different responsibilities. Arrows describe the few required conversations and their directions."
+      ],
+      [
+        "Roles",
+        "A reader may view published material. An editor may update an assigned subject. The application service has its own limited storage identity. A human user never needs that service identity."
+      ],
+      [
+        "Boundaries",
+        "The network policy limits connectivity. The application checks the requested action and record. Storage permissions constrain what the service itself can change."
+      ],
+      [
+        "Observation",
+        "An application decision records a request identifier, role, resource reference and outcome. The monitoring service can receive that summary without storing lesson contents or session secrets."
+      ]
+    ]
+  },
+  "D177": {
+    "lead": "A review of the portal follows one ordinary story from start to finish. A student asks to read a published lesson. An editor asks to revise a different subject. For each story, compare what the design promises with what the fictional evidence shows.",
+    "types": [
+      [
+        "Network",
+        "The browser needs to reach the portal. The application needs a limited storage connection. Direct browser access to storage is outside the intended design."
+      ],
+      [
+        "Web and API",
+        "A read operation returns published fields only. An editing operation checks both the role and subject assignment before changing a record. Both clients should receive consistent decisions."
+      ],
+      [
+        "Identity",
+        "Membership records establish who currently holds an editor role. A separate assignment identifies the subject they may edit."
+      ],
+      [
+        "Monitoring",
+        "A refusal should leave a useful decision record and unchanged content. If the log records a request only, evidence about the actual outcome is incomplete."
+      ]
+    ]
+  },
+  "D178": {
+    "lead": "The fictional portal now limits editing by subject. The team wants to know whether the correction protects other subjects and whether the monitoring record is useful. Three labelled classroom events illustrate a complete retest.",
+    "types": [
+      [
+        "Positive case",
+        "An assigned editor changes a lesson in their own subject. The new version appears and the audit entry records an allowed update. This checks that normal publishing still works."
+      ],
+      [
+        "Negative case",
+        "An editor assigned elsewhere receives a refusal. The original version remains unchanged. A limited event records the reason without including the lesson text."
+      ],
+      [
+        "Monitoring case",
+        "A synthetic event carrying a clearly marked test identifier appears in the review queue. A reviewer can link it to the expected decision without confusing it with a real incident."
+      ],
+      [
+        "Conclusion",
+        "Report the version, roles and outcomes actually represented. A separate mobile client remains an open item if the case contains no mobile evidence."
+      ]
+    ]
+  },
+  "D179": {
+    "lead": "Interview questions often ask for one cause when several explanations fit. A clear answer defines the terms, walks through a small example, identifies the evidence needed and explains the limits of the conclusion.",
+    "types": [
+      [
+        "Networking",
+        "“The portal opens but the page says access denied.” A reply suggests a reachable service. Check which component generated the refusal before attributing it to a firewall or a user's role."
+      ],
+      [
+        "Identity and cloud",
+        "“The user signed in successfully.” Authentication establishes an identity. The resource policy, current role, requested action and object determine permission. A provider and customer can own different parts of that decision."
+      ],
+      [
+        "Assessment",
+        "“How do you know the issue was fixed?” Compare the intended rule with results for both permitted and refused examples, including any side effects."
+      ],
+      [
+        "Operations and evidence",
+        "“Did the alert prove data loss?” Explain what was observed, which records share a source and which evidence could establish an actual transfer."
+      ]
+    ]
+  },
+  "D180": {
+    "lead": "A useful security portfolio teaches its reader how you reason. One well-explained fictional case can show understanding of networking, identity and incident response without exposing an employer's information or requiring a public account.",
+    "types": [
+      [
+        "Choose a question",
+        "For the learning portal, ask whether an editor can change only an assigned subject. Sketch the request path and write the expected decisions in ordinary language."
+      ],
+      [
+        "Show evidence",
+        "Pair a small fictional policy with two example outcomes. Explain what changed, how a permitted operation still worked and which scenarios remain unexamined. Remove private identifiers and secrets."
+      ],
+      [
+        "Choose a direction",
+        "If you enjoyed tracing traffic, continue with network engineering. For role decisions, explore identity or application security. If timelines held your attention, study incident response or digital forensics."
+      ],
+      [
+        "Build depth",
+        "Revisit a single example with a changed assumption, such as a delayed role update. Explain how it changes the evidence and decision. Being able to explain a new variation is a useful sign of understanding."
+      ]
+    ]
+  }
+}

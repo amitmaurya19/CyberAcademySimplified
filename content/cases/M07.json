@@ -1,0 +1,177 @@
+{
+  "D156": [
+    "The signed scope covers guest and staff segments, and the worksheet includes a partner segment. What should the boundary diagram mark?",
+    "Partner outside scope",
+    "All connected segments authorized",
+    "Compare the signed list with each zone. Draw the partner boundary and label any dependency without evaluating it. Assign a contact for scope questions.",
+    "Connected hone se scope nahi milta."
+  ],
+  "D157": [
+    "An asset export has host Blue twice with IDs 4 and 9. Which field needs reconciliation before merging?",
+    "The distinct stable IDs",
+    "Only the matching name",
+    "Build a row for each ID and compare owners and collection dates. A reused name can refer to different assets. Preserve both rows until confirmed.",
+    "Same naam wale assets ka ID milao."
+  ],
+  "D158": [
+    "A public service has a confirmed medium finding and an unverified severe report. What should be assigned separately?",
+    "Remediation for the confirmed item and validation for the other",
+    "Closure for both",
+    "Create columns for confidence, severity and exposure. Assign an action appropriate to each evidence level. Escalate validation urgency if business impact could be high.",
+    "Confirmed aur suspected findings ka action alag hai."
+  ],
+  "D159": [
+    "After segmentation, the guest path is denied and payroll staff cannot reach their required service. Should the change be accepted?",
+    "No, the positive control failed",
+    "Yes, denial was the objective",
+    "Write one expected denial and one expected allow. Preserve guest isolation while the approved change owner corrects staff policy. Repeat both tests.",
+    "Deny aur allow dono expected hone chahiye."
+  ],
+  "D160": [
+    "A network report calls all branches secure after evidence from one office. Which correction is required?",
+    "Limit the conclusion to that office",
+    "Use the full-company headline",
+    "Compare the population to the sample and identify unobserved branches. Link the reviewed office to evidence and name the remaining review owner.",
+    "Sample se poori company ka claim mat banao."
+  ],
+  "D161": [
+    "A classroom web review authorizes read-only receipt records. The proposed checklist includes changing account settings. Which task is permitted?",
+    "Receipt review only",
+    "Both tasks in the same app",
+    "Compare resource and action independently. Mark settings changes outside scope. Preserve a written exclusion so the final report explains the coverage gap.",
+    "App ka naam nahi, allowed action bhi dekho."
+  ],
+  "D162": [
+    "The site displays another owner’s document title but hides the body. Policy protects both fields. What remains exposed?",
+    "The title",
+    "Nothing because the body is hidden",
+    "List each field as a separate asset. Compare the response to the owner rule and remove unauthorized metadata. Retest both list and detail views.",
+    "Title bhi private information ho sakta hai."
+  ],
+  "D163": [
+    "A policy allows analysts to read summaries and supervisors to export. A saved decision grants analyst export. Which role matrix cell fails?",
+    "Analyst and export",
+    "Supervisor and export",
+    "Build the expected table first. Overlay each actual result and circle the extra allow. Retest authorized supervisor export after correction.",
+    "Role aur action ka pair verify karo."
+  ],
+  "D164": [
+    "Release 4 fixes the web view. The mobile client uses release 3 of the service. Can the finding be closed across clients?",
+    "No, service versions differ",
+    "Yes, one view passed",
+    "Map clients to service versions and identify which evidence applies to each. Require the equivalent negative and positive results for the older route.",
+    "Har client ka service version milao."
+  ],
+  "D165": [
+    "An application report includes a real-looking token in a request example. What should the classroom handoff contain?",
+    "A synthetic replacement and minimal evidence",
+    "The complete unedited header",
+    "Retain the field name and disposition while removing values that could identify sessions. Review the exported text and embedded examples before sharing.",
+    "Evidence mein session value redact karo."
+  ],
+  "D166": [
+    "The identity scenario names readers and publishers but no approver for role changes. What planning field is missing?",
+    "Authorization owner",
+    "Another sample password",
+    "Draw role, action, resource and approver columns. Assign a fictional owner to approve changes and define a reversal condition before the simulated review.",
+    "Role change ka approver pehle tay karo."
+  ],
+  "D167": [
+    "Ava belongs to North and North inherits View. Ava also has direct View. If the direct grant is removed, what remains?",
+    "View through North",
+    "No effective access",
+    "Draw two paths ending at the same privilege. Cross out only the direct path. Confirm the remaining group grant against Ava’s duties.",
+    "Ek path hatne se doosra path nahi hatta."
+  ],
+  "D168": [
+    "A contractor reviews monthly files after the contract ended. The group still grants reading. Which evidence decides whether this is justified?",
+    "Current authorization and expiry evidence",
+    "Last year’s approval alone",
+    "Compare the review date to the contract and any renewal. Flag access past expiry and ask the resource owner to confirm or remove it.",
+    "Approval ki expiry bhi check karo."
+  ],
+  "D169": [
+    "After role cleanup a fresh session is denied Publish, while an older session still permits it. Which risk remains?",
+    "Stale authorization in existing sessions",
+    "A failed fresh-session test",
+    "Create two rows distinguished by issue time. Check revocation and refresh behavior with the approved owner. Verify required draft access survives correction.",
+    "Old aur fresh session dono retest karo."
+  ],
+  "D170": [
+    "An IAM report counts nine removed assignments and still lists two effective excess rights. What belongs in the summary?",
+    "Two residual rights with owners",
+    "Zero remaining risk",
+    "Separate change activity from residual exposure. Link each outstanding permission to an account, business decision and follow-up date. Attach retest evidence for removals.",
+    "Changes ka count residual risk nahi batata."
+  ],
+  "D171": [
+    "A simulated alert says a classroom portal is unavailable. An independent health record says reachable. What should the analyst do first?",
+    "Reconcile the times and affected user group",
+    "Declare a confirmed total outage",
+    "Place both observations on one timeline and identify the tested path. A partial disruption can coexist with a healthy check. Assign a verification owner.",
+    "Conflicting reports mein time aur scope milao."
+  ],
+  "D172": [
+    "Three sources report event Z. Endpoint 09:04 UTC, gateway 14:35 IST and app 09:06 UTC. Which comes second?",
+    "Gateway",
+    "Application",
+    "Convert the gateway time to 09:05 UTC and order the records. Retain original timestamps and note that matching IDs support a join without proving cause.",
+    "Sab timestamps ek zone mein laao."
+  ],
+  "D173": [
+    "A hunt expects an alert for every unauthorized export. One known test export generated no alert during a collector outage. What can be concluded?",
+    "Detection coverage was unobservable then",
+    "The rule was proven accurate",
+    "Compare the test time with collector health. Restore the evidence path and replay the synthetic event before judging the rule. Record the blind interval.",
+    "Collector down ho toh detection ka proof missing hai."
+  ],
+  "D174": [
+    "The incident owner contains a session and approves repair. A business owner has not verified service recovery. What evidence is next?",
+    "A functional recovery test",
+    "A duplicate containment ticket",
+    "Map completed containment and remediation to their timestamps. Request a known-good business transaction and monitoring confirmation before recommending return to service.",
+    "Recovery ka proof business test se lo."
+  ],
+  "D175": [
+    "A closure report has impact and restoration evidence but the root cause is uncertain. What is the defensible wording?",
+    "State the uncertainty and assign investigation",
+    "Present the most convenient cause as fact",
+    "Separate verified outcome from causal hypothesis. Include evidence references, a named owner and review date. Record the criteria for reopening the case.",
+    "Unknown cause ko unknown likho aur owner do."
+  ],
+  "D176": [
+    "The capstone drawing shows external, DMZ and staff zones with monitoring inside the isolated lab. No event path is drawn. What is missing?",
+    "Defined telemetry flows and trust boundaries",
+    "A decorative device icon",
+    "Annotate source, collector and direction for every permitted log path. Distinguish reporting from general network access. Keep the isolated classroom boundary intact.",
+    "Diagram mein logs ka flow aur direction bhi dikhao."
+  ],
+  "D177": [
+    "The identity check passes and the receipt owner check fails in the same capstone. Can a successful sign-in offset the failure?",
+    "No, authorization must be assessed independently",
+    "Yes, sign-in establishes ownership",
+    "Place the two results in different rows. Retain sign-in as a positive control and open the cross-owner disclosure for correction. Define a paired retest.",
+    "Login aur receipt ownership ke marks alag hain."
+  ],
+  "D178": [
+    "A correction denies foreign receipts but event E7 never reaches monitoring. Which check should remain open?",
+    "Detection and delivery evidence",
+    "The already verified denial",
+    "Document the corrected decision first. Follow the matching test event through relay, index and display. Confirm legitimate reads still work after the monitoring fix.",
+    "Control fix ke baad alert delivery bhi verify karo."
+  ],
+  "D179": [
+    "An interviewer asks why one successful test cannot prove a system secure. Which answer demonstrates engineering judgement?",
+    "Explain the tested boundary, missing cases and next check",
+    "Quote only the tool name",
+    "Give a short claim, reference the observed access pair, limit it to the release and propose a different role as the next case. Practice a one-minute answer aloud.",
+    "Interview mein claim, evidence aur limitation bolo."
+  ],
+  "D180": [
+    "Final scores are theory 80, practical 100, project 50 and documentation 100. Does the weighted result meet the target?",
+    "Yes, exactly 80",
+    "No, 75",
+    "Multiply by the weights to get 20, 35, 15 and 10. Sum to 80. Identify project evidence as the weakest area and name a specific retest to include in the portfolio.",
+    "Har score ko weight se multiply karke jodo."
+  ]
+}

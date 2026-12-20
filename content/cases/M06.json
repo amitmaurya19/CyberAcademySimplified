@@ -1,0 +1,177 @@
+{
+  "D131": [
+    "A queue contains a confirmed payment outage and a duplicate low-impact alert. Which ticket should receive an owner first?",
+    "Payment outage",
+    "The newest duplicate",
+    "Classify impact and confidence separately. Route the confirmed disruption under the severity policy and link the duplicate to its parent. Document the next update time.",
+    "Queue mein impact aur urgency pehle dekho."
+  ],
+  "D132": [
+    "A raw event contains actor=Lee but the normalized field user is empty. Where should the analyst start?",
+    "Field mapping",
+    "Dashboard color settings",
+    "Compare raw, parsed and indexed representations. Identify the first point that loses Lee. Correct the mapping and replay the synthetic event before changing a rule.",
+    "Raw se parsed tak field trace karo."
+  ],
+  "D133": [
+    "A failed login is recorded at 09:00 and indexed at 09:07. Which timestamp belongs first in an incident chronology?",
+    "09:00 event time",
+    "09:07 ingestion time",
+    "Preserve both fields and their zones. Subtract them to measure seven minutes of pipeline delay. Check clock accuracy before drawing stronger conclusions.",
+    "Event kab hua aur kab aaya dono alag hain."
+  ],
+  "D134": [
+    "Host Oak records a successful logon with session 7 and a process with session 8. Can that process be attributed to the logon from this evidence alone?",
+    "No, the session identifiers differ",
+    "Yes, the host is identical",
+    "Group by host and session together. The records occupy different groups. Add a matching process as a control and distinguish process account from interactive user.",
+    "Same machine par bhi sessions alag hote hain."
+  ],
+  "D135": [
+    "The saved journal says service Ink stopped at 10:00 and started at 10:02. An approved restart runs 09:59–10:03. Which claim is justified?",
+    "The events fit the window",
+    "The operator’s identity is proven",
+    "Place both events inside the approved period. Timing is consistent. Link an identity and change record before attributing the action to a person.",
+    "Window match se actor prove nahi hota."
+  ],
+  "D136": [
+    "Two events name Jo on the same host at 10:00 and 10:12. The correlation rule requires five minutes. Should they form a pair?",
+    "No, the interval is too long",
+    "Yes, user and host match",
+    "Match the user and host first. Subtract timestamps and compare twelve with five. Repeat with a second event at 10:04.",
+    "Join key ke baad time gap check karo."
+  ],
+  "D137": [
+    "A hypothesis says every unusual export follows a role change. A verified unusual export has no prior change in a complete audit period. What should happen?",
+    "Revise the hypothesis",
+    "Discard the exception",
+    "Write the predicted sequence. Compare it with the counterexample and confirm source coverage. Narrow the claim or propose a different explanation to test.",
+    "Hypothesis ko galat sabit karne wala example bhi dhundo."
+  ],
+  "D138": [
+    "A mapping worksheet lists an observed behavior and a possible tactical objective. Does that mapping identify a particular organization behind it?",
+    "No, shared behavior is insufficient",
+    "Yes, the objective identifies the actor",
+    "Separate what happened from why it might happen. Record the data source and mapping confidence. Keep attribution outside the claim without independent evidence.",
+    "Behavior ka mapping identity ka proof nahi."
+  ],
+  "D139": [
+    "A hunt finds three unusual downloads and two match approved maintenance. How many require separate follow-up?",
+    "One",
+    "All three are incidents",
+    "Attach approvals only where user, scope and time match. One unexplained event remains. Assign a validation task without declaring intent.",
+    "Unexplained event ko pehle validate karo."
+  ],
+  "D140": [
+    "An affected workstation is isolated and evidence is preserved. Has normal service been restored?",
+    "No, recovery still needs testing",
+    "Yes, isolation completes recovery",
+    "Separate containment, correction and verified restoration. Name the owner of the clean service test and the condition for monitored return.",
+    "Containment ke baad recovery verify karo."
+  ],
+  "D141": [
+    "An alert names a critical machine, yet the latest health record is four hours old. What should qualify the triage decision?",
+    "Critical impact with uncertain current state",
+    "Assume the service is healthy",
+    "Compare source freshness to the response window. Request current service status and escalate according to possible impact. Preserve uncertainty in the ticket.",
+    "Purani health report ko current mat mano."
+  ],
+  "D142": [
+    "A file event and gateway event share an account but differ by six hours and device. Does this prove one incident sequence?",
+    "No, a linking record is needed",
+    "Yes, the account is enough",
+    "Construct a timeline with a row for each device. Look for an authorized session or request identifier linking them. Retain separate hypotheses if none exists.",
+    "Common account ke saath timeline aur device milao."
+  ],
+  "D143": [
+    "The evidence label is E3 and copy verification passed, but the transfer log skips an overnight custodian. What remains incomplete?",
+    "Chain of custody",
+    "The label spelling",
+    "List source, recipient, transfer time and verification per handoff. Mark the blank interval explicitly and obtain a documented explanation. Never invent a signature.",
+    "Har handoff ka record rakho."
+  ],
+  "D144": [
+    "A file has creation time later than modification time on a working copy. Which possibility should be checked first?",
+    "Copy semantics and original metadata",
+    "Certain malicious modification",
+    "Compare source and destination timestamps. A copy may preserve modification while assigning a new creation time. Document the operation and file system before interpretation.",
+    "Copy hone par timestamps ka meaning badal sakta hai."
+  ],
+  "D145": [
+    "A case index shows a thumbnail but the original image is missing. What can the examiner report?",
+    "A thumbnail artifact was observed",
+    "The original image was opened by a named user",
+    "Record the artifact location, source image and processing settings. Separate cached material from direct user activity. Seek independent evidence before attribution.",
+    "Thumbnail milna user action ka proof nahi."
+  ],
+  "D146": [
+    "A memory snapshot lists a process absent from a disk program inventory. Is that contradiction enough to classify the process?",
+    "No, the sources measure different things",
+    "Yes, absence proves maliciousness",
+    "Identify the capture times and what each source can represent. Compare process path, ownership and supporting logs. Leave unverified behavior unclassified.",
+    "Memory snapshot aur disk inventory alag views hain."
+  ],
+  "D147": [
+    "An offline memory report shows an unsupported symbol warning and an empty process list. What is the safe interpretation?",
+    "The extraction is unreliable",
+    "The machine had no running processes",
+    "Check report prerequisites before interpreting output. Match operating system build and symbol support. Retain the warning and compare another validated report.",
+    "Tool warning ke saath empty output ko clean mat mano."
+  ],
+  "D148": [
+    "A process existed from 09:01 to 09:04. A connection attributed to the same number occurred at 09:10. What should be investigated?",
+    "Identifier reuse or clock mismatch",
+    "A proven connection by the original process",
+    "Plot the lifetime as an interval and add the connection. It lies outside. Check host, boot identity and timestamps before joining the records.",
+    "PID ke saath lifetime bhi match karo."
+  ],
+  "D149": [
+    "A classroom file is labelled unknown and has no behavior report. What belongs in the classification field?",
+    "Unclassified pending evidence",
+    "Confirmed malware",
+    "Separate source label, evidence and confidence. Use the supplied text records only. Record what further approved analysis would be needed without opening an unknown file.",
+    "Unknown ko bina proof malware mat bolo."
+  ],
+  "D150": [
+    "A synthetic string table includes REPORT and SAVE. Can it establish a file was written?",
+    "No, these are static clues",
+    "Yes, SAVE proves a write",
+    "List the two strings as observations. Predict a possible behavior, then name the event record that would support it. Preserve alternative explanations such as help text.",
+    "String milna execution ka proof nahi."
+  ],
+  "D151": [
+    "A prepared event trace shows a harmless demo writing a scratch file and exiting. Which claim is directly supported?",
+    "One write in the observed run",
+    "Every run writes the same file",
+    "Mark the observation window, process ID and recorded operation. Separate this run from unobserved conditions. Compare a classroom control trace with no write.",
+    "Ek run ka result usi run tak rakho."
+  ],
+  "D152": [
+    "A benign pseudocode listing returns x plus 3 if x is positive, otherwise zero. What does input minus 2 produce?",
+    "0",
+    "1",
+    "Evaluate the condition before doing arithmetic. Negative two selects the fallback branch. Test zero and positive two to cover both paths and the boundary.",
+    "Calculation se pehle branch ki condition dekho."
+  ],
+  "D153": [
+    "A harmless classroom rule requires both STAR and CLASS. Sample A has STAR, B has CLASS and C has both. Which matches?",
+    "C only",
+    "A and B too",
+    "Create one boolean column per marker and intersect them within each sample. Check a harmless document containing both to understand remaining false positives.",
+    "Dono markers ek hi sample mein chahiye."
+  ],
+  "D154": [
+    "A policy note cites a law’s publication date but omits the provision and applicable commencement notification. Is its effective-date claim established?",
+    "No, check the official text and timeline",
+    "Yes, publication alone settles it",
+    "Separate statute, provision, notification and relevant event date. Follow the official references and refer real applicability questions to a qualified professional. Use fictional records only.",
+    "Publication aur lagu hone ki tareekh alag ho sakti hain."
+  ],
+  "D155": [
+    "A case has matched evidence labels and normalized times but no exposure impact or assigned responder. Can it close?",
+    "No, impact and ownership remain open",
+    "Yes, the chronology is enough",
+    "Score preservation and timeline separately from the response decision. Add business impact, confidence and an owner. Document unknowns instead of filling them by assumption.",
+    "Timeline ke saath impact aur owner likho."
+  ]
+}

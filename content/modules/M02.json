@@ -1,0 +1,162 @@
+{
+  "D026": {
+    "idea": "An assessment needs a written boundary before evidence review begins.",
+    "why": "The owner defines assets, permitted sources, dates and stop conditions. A useful source outside that list still needs separate permission.",
+    "example": "Approval covers Atlas inventory on Friday. The export includes payroll rows and a weekend snapshot.",
+    "result": "Filter to Atlas on Friday. Set the rest aside, document the exclusion and ask the owner about gaps.",
+    "trap": "Related systems are automatically in scope.",
+    "cue": "Who, what, when, stop."
+  },
+  "D027": {
+    "idea": "Public visibility does not remove privacy obligations.",
+    "why": "Provenance records where a fact came from and when. Prefer a current owner statement over a copied directory and retain only necessary fields.",
+    "example": "An old directory names Mina. A signed register names the Support team. The report only needs the accountable team.",
+    "result": "Use Support with the register date. Omit Mina and log the discrepancy without personal details.",
+    "trap": "Every public detail belongs in the report.",
+    "cue": "Source, date, minimum."
+  },
+  "D028": {
+    "idea": "An inventory joins observations into a single asset record.",
+    "why": "Names can change or be reused. Stable asset identifiers support joins while conflicting fields need reconciliation with a responsible owner.",
+    "example": "Register A shows 71 as Birch, owner Ops. B shows 71 as Elm, owner Finance. A second device has ID 72.",
+    "result": "Count two identifiers. Keep both aliases for 71 and flag its owner as disputed pending confirmation.",
+    "trap": "Different names always mean different assets.",
+    "cue": "Join on identity, preserve disagreement."
+  },
+  "D029": {
+    "idea": "A saved service state describes one observation point and time.",
+    "why": "Open indicates a listening service was observed. Filtered means the observation could not establish an answer. Missing rows may be outside report coverage.",
+    "example": "Monday register expects mail on M. Tuesday report says M filtered and has no row for N.",
+    "result": "Mail remains unverified. Check the recorded policy and coverage for N separately. Neither finding proves retirement.",
+    "trap": "Filtered is another word for closed.",
+    "cue": "State, vantage, time."
+  },
+  "D030": {
+    "idea": "A service label is a hypothesis about what a port carries.",
+    "why": "Different applications can reuse a port. A documented configuration and application record can support identity more strongly than a default label.",
+    "example": "Archive says TCP 8443 web, owner record says custom sync, version blank.",
+    "result": "Preserve the transport and port. Mark the application disputed and the version unknown until the owner supplies release evidence.",
+    "trap": "A port number uniquely determines a product version.",
+    "cue": "Keep observation separate from inference."
+  },
+  "D031": {
+    "idea": "An offline conversion should preserve meaning across formats.",
+    "why": "An XML record can nest several services. A flat comma-separated table needs one row per asset and service pair plus an explicit missing-value policy.",
+    "example": "<host id=\"Q\"><service id=\"mail\"/><service id=\"time\"/></host> becomes only Q,mail.",
+    "result": "Count two children and one output row. Restore Q,time and test an empty identifier separately.",
+    "trap": "One host always needs one CSV line.",
+    "cue": "Count children before flattening."
+  },
+  "D032": {
+    "idea": "A trace can miss an event that occurred outside its window.",
+    "why": "Clock offsets, capture loss and observation point limit negative conclusions. Compare aligned timestamps before deciding two sources conflict.",
+    "example": "A capture stops at 10:02 with two lost frames. A report records success at 10:03.",
+    "result": "The success falls outside the capture. Record the one-minute gap and ask for overlapping evidence.",
+    "trap": "A missing packet disproves every later success.",
+    "cue": "Check clocks before claims."
+  },
+  "D033": {
+    "idea": "Service ownership must follow the application through aliases.",
+    "why": "A DNS alias can point several names to one host. Operational responsibility may belong to different teams even on shared infrastructure.",
+    "example": "docs.example and pay.example point to Node7. Catalogue assigns docs to Learning and pay to Accounts.",
+    "result": "Join by service name first. Report two owners and one host. Node7 alone cannot decide business ownership.",
+    "trap": "Shared hosting implies a shared business owner.",
+    "cue": "Name to service to owner."
+  },
+  "D034": {
+    "idea": "Shared folders grant access through several layers.",
+    "why": "A network share and underlying filesystem both restrict access. Guest permissions can expose records even if normal team accounts are tightly managed.",
+    "example": "Policy allows Editors only. Team share allows Editors and guests. File permissions allow everyone to read.",
+    "result": "A guest passes both checks. Remove the guest grant and verify that Editors still read the file.",
+    "trap": "Restricted named accounts cancel a guest grant.",
+    "cue": "Trace every allowed route."
+  },
+  "D035": {
+    "idea": "Administration and monitoring need separate identities and protections.",
+    "why": "Secure Shell protects remote administration. Simple Network Management Protocol version 3 supports authentication and privacy when configured accordingly. Read-only monitoring limits impact.",
+    "example": "Console uses named SSH keys. Monitor uses SNMPv3 with no authentication and write enabled.",
+    "result": "Keep named administration. Require authenticated private monitoring and remove writes if telemetry is the only purpose.",
+    "trap": "A version 3 label guarantees confidentiality.",
+    "cue": "Check actual mode and privileges."
+  },
+  "D036": {
+    "idea": "Report quality depends on data freshness and scope coverage.",
+    "why": "A detection feed describes known checks. A manager organises jobs and results. An old feed or missing asset weakens a clean report.",
+    "example": "Greenbone summary lists 8 approved hosts, 6 assessed, feed age 40 days against a 7-day policy.",
+    "result": "Coverage is 6/8 or 75%. Record two omissions and 33 days of excess age before interpreting the results.",
+    "trap": "Zero findings means all eight assets passed.",
+    "cue": "Read the header before the findings."
+  },
+  "D037": {
+    "idea": "Several alerts may describe one underlying issue.",
+    "why": "Group by asset, affected component, condition and observation period. Keep the source identifiers so the merged item remains traceable.",
+    "example": "A1 and B7 both cite host K, package Ink 2, condition F. A2 cites host L with the same package.",
+    "result": "Merge A1 and B7 into one finding with two references. Keep A2 because its remediation belongs to L.",
+    "trap": "Identical titles justify merging across devices.",
+    "cue": "Same asset, component and condition."
+  },
+  "D038": {
+    "idea": "A remedy must match the installed edition and affected range.",
+    "why": "Vendor notices specify products, versions and exceptions. Backported fixes can change status without changing an upstream major version.",
+    "example": "Toy notice Cedar Desktop 2.0–2.4 fixed in 2.5. Inventory has Desktop 2.3 and Server 2.3.",
+    "result": "Desktop falls inside the named range. Assign its update and retest. Server needs a separate notice.",
+    "trap": "A matching number overrides the edition.",
+    "cue": "Product before version."
+  },
+  "D039": {
+    "idea": "A vulnerability record names a specific issue. A weakness category describes a recurring design mistake.",
+    "why": "Common Vulnerabilities and Exposures (CVE) identifies disclosed issues. Common Weakness Enumeration (CWE) groups underlying causes across products.",
+    "example": "Release bulletin R describes one incorrect permission check. Training index W groups missing permission checks in many releases.",
+    "result": "Use R for the affected release and W for prevention training. Neither fictional label is an official identifier.",
+    "trap": "Every weakness class identifies one patch.",
+    "cue": "Instance versus pattern."
+  },
+  "D040": {
+    "idea": "Technical severity is only one input to remediation priority.",
+    "why": "A Common Vulnerability Scoring System base score describes technical characteristics. Exposure, service dependency and compensating controls influence local urgency.",
+    "example": "A retired isolated kiosk scores 9. A verified issue on the public payment service scores 8. Payments have no fallback.",
+    "result": "Prioritize the live payment dependency. Record the isolation assumption and assign a separate retirement check for the kiosk.",
+    "trap": "The higher base score always goes first.",
+    "cue": "Severity plus reach plus impact."
+  },
+  "D041": {
+    "idea": "Validation tests whether the evidence supports the full claim.",
+    "why": "List necessary conditions and mark each confirmed, contradicted or unknown. One missing condition can keep an issue unresolved.",
+    "example": "Advisory needs version 3 and export enabled. Inventory confirms 3. The configuration excerpt ends before export settings.",
+    "result": "Version matches but the feature is unknown. Request the relevant configuration evidence and keep the finding provisional.",
+    "trap": "A version match confirms impact by itself.",
+    "cue": "A missing condition stays unknown."
+  },
+  "D042": {
+    "idea": "A remediation ticket needs evidence that the original risk changed.",
+    "why": "Repeat the same authorized check on a comparable snapshot. Include a legitimate use case to detect accidental loss of service.",
+    "example": "Before, guests and staff read payroll. After, guests are denied. No staff result appears.",
+    "result": "The negative test passes. Keep the ticket open for a positive staff check and note the untested path.",
+    "trap": "Any denial is enough to close the ticket.",
+    "cue": "Block the unwanted, preserve the needed."
+  },
+  "D043": {
+    "idea": "A useful report connects technical evidence to a business decision.",
+    "why": "Executives need impact, owner and deadline. Engineers need a reproducible source, condition and retest. Both should point to the same finding.",
+    "example": "F3 shows former staff retain invoice access. The draft contains only a screenshot with employee names.",
+    "result": "Replace names with role labels. State invoice exposure, assign Finance, link F3 and require a denied former-staff result.",
+    "trap": "More raw screenshots automatically improve clarity.",
+    "cue": "Finding, impact, owner, proof."
+  },
+  "D044": {
+    "idea": "A trustworthy parser accounts for rejected records.",
+    "why": "Validate required fields before deduplicating. Count malformed rows separately and preserve their line numbers without copying sensitive values.",
+    "example": "Lines contain A,mail twice, B, with no service, and C,time once.",
+    "result": "Four inputs yield two valid unique pairs, one duplicate and one rejected row. All four are accounted for.",
+    "trap": "Dropping bad rows silently is harmless.",
+    "cue": "Inputs equal accepted plus duplicates plus rejects."
+  },
+  "D045": {
+    "idea": "Assessment decisions must survive an independent reread.",
+    "why": "Connect scope, validated inventory, business risk and before-and-after evidence. Mark unresolved facts explicitly before assigning a score.",
+    "example": "Approval covers S1 only. Export lists S1 twice and S2 once. S1 has a fix ticket but no retest.",
+    "result": "Exclude S2. Count S1 once, cite both rows and request a comparable retest before closure.",
+    "trap": "A completed change request is proof of recovery.",
+    "cue": "Scope to evidence to retest."
+  }
+}

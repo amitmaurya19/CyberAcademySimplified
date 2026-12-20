@@ -1,0 +1,342 @@
+{
+  "D026": {
+    "lead": "A security assessment compares an agreed expectation with evidence about a system. Written permission defines the assets, people, dates, permitted methods, exclusions and conditions for stopping. Authorization for one service cannot automatically cover its suppliers.",
+    "types": [
+      [
+        "Review types",
+        "A documentation review compares stated requirements with written policy. A configuration review compares saved settings with an approved baseline. A vulnerability review checks known issues against recorded components. An audit asks whether specified controls can be demonstrated."
+      ],
+      [
+        "Scope record",
+        "For each in-scope asset record a stable identifier, owner, allowed evidence and time window. Shared infrastructure may be relevant context while remaining outside the review. Missing approval is a reason to ask the responsible owner before including anything else."
+      ],
+      [
+        "Evidence boundaries",
+        "State whether an observation came from an owner, a saved report or direct classroom data. A report supports claims about its own scope and date. Mark unobserved conditions unknown."
+      ]
+    ]
+  },
+  "D027": {
+    "lead": "Public information can be inaccurate, stale or sensitive. A reviewer should be able to explain why every retained fact is necessary and where it came from. Provenance is the history connecting a claim to its source.",
+    "types": [
+      [
+        "Primary and secondary",
+        "An organization’s signed asset register is a primary record of its declared inventory. A summary written by someone else is secondary. Two articles repeating the same announcement count as one underlying source."
+      ],
+      [
+        "Personal and operational",
+        "A team address may be sufficient to route a question. A staff member’s personal number, home address or individual schedule adds privacy risk. Prefer role names, aggregates and synthetic replacements."
+      ],
+      [
+        "Confidence and retention",
+        "Record publication and observation dates separately. Resolve disagreement with an accountable owner. Keep the minimum approved material in the agreed location and remove it when the retention period ends."
+      ]
+    ]
+  },
+  "D028": {
+    "lead": "An asset is something the organization depends on. An inventory connects each asset to its function, owner, status and evidence of its existence. Counting machines alone overlooks data, services and accounts.",
+    "types": [
+      [
+        "Asset classes",
+        "Physical assets include laptops and routers. Logical assets include virtual machines, applications and cloud workloads. Information assets include records and backups. Identity assets include service accounts and certificates."
+      ],
+      [
+        "Identifiers",
+        "A location, display name or network address can change. Prefer an assigned asset tag or managed resource ID. Keep aliases, the last observed date and the source so that later changes can be explained."
+      ],
+      [
+        "Reconciliation",
+        "Compare the approved and observed sets in both directions. An expected item missing from a report may have been retired, offline or omitted. An unexpected item may be a replacement. Resolve the evidence gap before deleting or merging rows."
+      ]
+    ]
+  },
+  "D029": {
+    "lead": "A saved Nmap report is an observation made from a particular location under particular conditions. Reading it responsibly starts with its authorized scope, observation date, network perspective and recorded transport protocol.",
+    "types": [
+      [
+        "Open and closed",
+        "Open indicates that the report observed evidence consistent with an accepting service. Closed indicates a response consistent with no listener at that transport endpoint at that moment. Neither state determines whether the service complies with policy."
+      ],
+      [
+        "Filtered and uncertain",
+        "Filtered indicates that the observation could not establish open or closed because communication appeared restricted. Combined labels such as open or filtered preserve more than one explanation. Unfiltered records reachability without necessarily resolving the listener state."
+      ],
+      [
+        "Host and service",
+        "A host-level result concerns the device as observed. A service result concerns one protocol and port. A missing host row can also mean the asset was outside the saved collection window. Compare the record with an owner-approved inventory before drawing conclusions."
+      ]
+    ]
+  },
+  "D030": {
+    "lead": "A service is a program offering a capability to another program. A service record may contain a transport, port, inferred name and possible release. Each field can have a different source and level of certainty.",
+    "types": [
+      [
+        "Convention",
+        "A numeric port may be associated with a commonly used service. An application can be configured differently. TCP and UDP are distinct, so a record must include the transport as well as the port."
+      ],
+      [
+        "Observed label",
+        "An application’s advertised name can describe a gateway instead of the program behind it. A release label can omit vendor maintenance updates. Preserve the presented value and the inventory value separately."
+      ],
+      [
+        "Confirmed component",
+        "An owner-maintained package record can identify the installed edition, build and update status. Link it to the asset and date under review. Treat conflicts as open questions for the owner."
+      ]
+    ]
+  },
+  "D031": {
+    "lead": "An offline report becomes reliable when someone else can take the same authorized input and reproduce the totals. A schema is a contract describing expected fields, types, required values and permitted relationships.",
+    "types": [
+      [
+        "CSV",
+        "Comma-separated values represent a table. A field can contain commas inside quotes. Use a CSV-aware reader, keep identifiers as text to preserve leading zeroes and document the header and encoding."
+      ],
+      [
+        "JSON and XML",
+        "JSON uses objects and arrays. XML represents elements and attributes in a tree. One asset may contain many services. Flattening them into one row per service can multiply the asset count unless identifiers are tracked separately."
+      ],
+      [
+        "Validation",
+        "Check required columns before interpreting records. Count rejected, duplicate and accepted rows separately. Record the source version, transformation rules and output totals. Keep sensitive original rows outside a general report."
+      ]
+    ]
+  },
+  "D032": {
+    "lead": "A packet record shows what reached one observation point. A false negative occurs when a condition exists but the evidence process fails to recognize it. Missing observations can have several ordinary causes.",
+    "types": [
+      [
+        "Visibility",
+        "A capture may cover one interface, a single direction or only part of a time window. Asymmetric routing can take the return traffic along a different path. Encryption may leave timing and endpoints visible while hiding application content."
+      ],
+      [
+        "Loss and limits",
+        "A busy collector can drop records. A size limit may truncate individual packets. A display filter can hide data already present. Each limitation affects a different part of the evidence."
+      ],
+      [
+        "Time and corroboration",
+        "Compare event time, recording time and the original time zone. A matching application receipt can support delivery even when the network summary is incomplete. Describe the strongest supported conclusion and the remaining uncertainty."
+      ]
+    ]
+  },
+  "D033": {
+    "lead": "A browser name, its resolved address and the application behind it can each change independently. A useful inventory keeps the links between them instead of collapsing every matching address into one service.",
+    "types": [
+      [
+        "Name layer",
+        "A and AAAA records associate a name with addresses. An alias can lead to a managed provider. Multiple names can share one front end, and one name can resolve to multiple servers."
+      ],
+      [
+        "Service layer",
+        "A web origin combines scheme, host and effective port. A certificate can cover several names. A response header might be supplied by a gateway. These details can help reconcile records but rarely establish ownership alone."
+      ],
+      [
+        "Ownership",
+        "Join approved service names to their stable identifiers, responsible teams and data classifications. Keep timestamps on records because cached answers can outlive a configuration change."
+      ]
+    ]
+  },
+  "D034": {
+    "lead": "A file service has to decide who can connect, what they may read or change, and how data travels. Server Message Block (SMB) supports shared files and directories. File Transfer Protocol (FTP) was designed to transfer files through separate control and data channels.",
+    "types": [
+      [
+        "Share and file rules",
+        "On a Windows share, a network request must satisfy the share permissions and the underlying filesystem controls. If the share allows change but the file grants only read, the remote user cannot write through the share."
+      ],
+      [
+        "Guests and groups",
+        "Guest access can remove individual accountability. Group membership and inherited permissions can widen effective rights. Compare anonymous, ordinary and approved editor roles against the intended action matrix."
+      ],
+      [
+        "Protected transfer",
+        "Traditional FTP does not protect sensitive traffic by default. FTPS applies TLS to FTP. SFTP is a different protocol carried over SSH. Modern SMB can support signing and encryption. Verify actual negotiated protection and service requirements."
+      ]
+    ]
+  },
+  "D035": {
+    "lead": "Secure Shell (SSH) is commonly used for remote administration. Simple Network Management Protocol (SNMP) carries management information such as interface counters. Giving a monitoring system administrative privileges would grant much more power than reading counters requires.",
+    "types": [
+      [
+        "SSH identity",
+        "The host key helps the client identify the server. User authentication separately identifies the person or service requesting a session. Named accounts, approved key ownership and recorded administrative decisions support accountability."
+      ],
+      [
+        "SNMP roles",
+        "A manager requests information from an agent. A management information base describes named objects such as counters. Notifications can report events without waiting for a poll. Read and write access should be reviewed separately."
+      ],
+      [
+        "Version controls",
+        "Older community-based SNMP versions have limited protection. SNMPv3 supports different protection levels, including authenticated and encrypted messages. The version label alone does not establish which level a saved configuration actually uses."
+      ]
+    ]
+  },
+  "D036": {
+    "lead": "Greenbone’s vulnerability management system brings together a scanner, management functions and a set of maintained checks. OpenVAS is associated with the scanning component. For this course the input is an existing fictional report.",
+    "types": [
+      [
+        "Components",
+        "The manager organizes authorized assets, assessment records and findings. The scanner performs configured checks. A feed supplies check definitions and related information. The report presents the observations collected under those conditions."
+      ],
+      [
+        "Coverage",
+        "A complete report identifies collection dates, included assets, excluded areas, feed date and missing evidence. Some checks rely on owner-provided internal information. If those data were unavailable, a clean result may leave gaps."
+      ],
+      [
+        "Lifecycle",
+        "A finding moves through review, owner assignment, remediation and retest. Save a stable identifier for the issue so that a changed name or priority does not create duplicate work."
+      ]
+    ]
+  },
+  "D037": {
+    "lead": "A finding is a claim about a condition on an asset. It should describe what was expected, what was observed, why the difference matters and how confident the reviewer is. An automatically assigned label is only the beginning of that explanation.",
+    "types": [
+      [
+        "True and false positives",
+        "A true positive identifies a condition that actually applies. A false positive reports a problem that is absent, perhaps because an edition was misidentified. Keep the evidence supporting any dismissal."
+      ],
+      [
+        "True and false negatives",
+        "A true negative is a correctly absent finding. A false negative misses an existing problem. An unassessed asset belongs in a separate coverage category because the test result is unknown."
+      ],
+      [
+        "Duplicates",
+        "Two reports may describe the same issue. Compare asset, component, issue ID and relevant configuration before linking observations. Preserve source timestamps and distinguish duplicate evidence from separate affected instances."
+      ]
+    ]
+  },
+  "D038": {
+    "lead": "A Greenbone finding often combines a test identifier, severity, affected service, evidence and proposed repair. Read the fields in an order that separates the stated problem from its applicability to the actual asset.",
+    "types": [
+      [
+        "Detection quality",
+        "The evidence may come from an inferred product label or an owner-confirmed installation record. Quality of detection describes confidence in the observation. It answers a different question from how serious the condition would be if present."
+      ],
+      [
+        "Affected component",
+        "Compare the named product, release, platform and conditions with the owner’s record and vendor advisory. A shared name alone can match multiple editions. Keep missing conditions visible."
+      ],
+      [
+        "Repair status",
+        "State the approved action, responsible team, expected corrected state and evidence required for closure. A later report is comparable only if the asset, check coverage and relevant configuration can be reconciled."
+      ]
+    ]
+  },
+  "D039": {
+    "lead": "A vulnerability is a particular problem that can affect a product. A weakness is a general kind of mistake that may lead to many such problems. Tracking both helps teams fix installed software and improve future design.",
+    "types": [
+      [
+        "CVE",
+        "Common Vulnerabilities and Exposures identifies specific publicly disclosed vulnerabilities. An identifier connects advisories and affected products. Its year and sequence do not express severity, local exposure or whether a particular installation needs action."
+      ],
+      [
+        "CWE",
+        "Common Weakness Enumeration groups recurring causes such as missing authorization. One weakness can appear in many unrelated products. A design review can use the category to plan checks across applications."
+      ],
+      [
+        "Advisories",
+        "A vendor notice supplies edition, affected range, conditions, fixed release and sometimes temporary controls. A software distributor may have applied a fix to an older-looking build. Match the exact maintenance record before deciding."
+      ]
+    ]
+  },
+  "D040": {
+    "lead": "The Common Vulnerability Scoring System (CVSS) describes technical severity on a scale up to 10. A numerical score helps compare conditions. A remediation queue must also consider the organization’s own services, dependencies and consequences.",
+    "types": [
+      [
+        "Base metrics",
+        "CVSS v4.0 groups characteristics of the vulnerability, including the conditions required for an issue to occur and its possible effects on the affected system and subsequent systems. Keep the version and metric vector with the score."
+      ],
+      [
+        "Threat and environment",
+        "Threat information can change over time. Environmental metrics reflect local circumstances and security requirements. Supplemental metrics provide additional context without modifying the final numerical score."
+      ],
+      [
+        "Business priority",
+        "Consider data sensitivity, service importance, external exposure, existing controls and confidence in the evidence. A lower technical score on an essential exposed system can deserve earlier attention than a severe issue on a retired device."
+      ]
+    ]
+  },
+  "D041": {
+    "lead": "Validation means checking whether the evidence supports a specific claim. For an advisory, write down the necessary conditions before comparing them with the saved records. This keeps a serious headline from deciding the result prematurely.",
+    "types": [
+      [
+        "Product match",
+        "Compare vendor, edition, platform, build and any maintenance updates. An advisory for a server component may have no bearing on a desktop-only installation with a similar name."
+      ],
+      [
+        "Configuration match",
+        "An issue may require a particular feature or deployment mode. Evidence that the feature is disabled can limit applicability. An empty configuration field leaves the condition unknown."
+      ],
+      [
+        "Confidence levels",
+        "Use confirmed when the required conditions are demonstrated, excluded when reliable evidence rules one out, and pending when information is missing. Include the observation date and revisit after an upgrade or change."
+      ]
+    ]
+  },
+  "D042": {
+    "lead": "Remediation is an action that reduces a problem’s cause or impact. Verification checks whether the intended outcome occurred and legitimate work can continue. Take the original observation as a baseline for comparison.",
+    "types": [
+      [
+        "Permanent correction",
+        "A supported update may correct a software flaw. A configuration change may remove an excessive grant. Retiring an unnecessary component can remove the exposure entirely. Record the version and responsible owner."
+      ],
+      [
+        "Compensating control",
+        "A temporary restriction can reduce reachability while maintenance is scheduled. Document what remains possible, who accepts that residual risk and when the exception must be reviewed."
+      ],
+      [
+        "Retest",
+        "Compare the same asset and relevant action before and after the change. Include one case that should be denied and one that should succeed. A change ticket establishes intent. The outcome records establish behavior."
+      ]
+    ]
+  },
+  "D043": {
+    "lead": "A good security report answers different questions for different readers. An executive needs a decision and its consequences. A maintainer needs the affected component, the condition to correct and a way to verify the result.",
+    "types": [
+      [
+        "Executive summary",
+        "State the service, likely consequence, priority, key uncertainty and requested decision in plain language. Say which part of the organization the conclusion covers."
+      ],
+      [
+        "Technical finding",
+        "Include an identifier, owner, expected policy, sanitized observation, affected version, scope, likelihood and impact. Distinguish confirmed facts from possible consequences. Attach a controlled reference to evidence instead of raw personal data."
+      ],
+      [
+        "Action plan",
+        "Specify the proposed change, responsible person, target date, acceptance test and follow-up. Identify open exceptions so that accepting a report cannot be mistaken for resolving every issue."
+      ]
+    ]
+  },
+  "D044": {
+    "lead": "Automation is most useful when the rules are simple enough to explain on paper first. Suppose the current directory of managed devices is a table and a second table contains approved ownership records. Both use the same asset identifier.",
+    "types": [
+      [
+        "Read and normalize",
+        "Use Python’s CSV reader to respect quoted fields. Reject records without a required key. Trim surrounding whitespace only when the schema permits it. Keep leading zeroes in textual IDs."
+      ],
+      [
+        "Count and compare",
+        "A set retains distinct keys. A counter retains frequencies. Their combination can distinguish a genuinely new device from a repeated observation. Compute missing and unexpected keys separately by reversing the order of the set difference."
+      ],
+      [
+        "Export and verify",
+        "Sort the output for repeatability. Include rejected counts, duplicate counts and the input version. Reprocessing an unchanged export should produce the same result. Store only the fields the report actually needs."
+      ]
+    ]
+  },
+  "D045": {
+    "lead": "A review is complete when its scope, evidence, decisions and remaining uncertainty can be followed by another reviewer. Imagine a service register, a dated report and a maintenance ticket laid side by side.",
+    "types": [
+      [
+        "Coverage decision",
+        "Match stable identifiers first. Separate in-scope observations, approved assets with no evidence, and unexpected records requiring owner review. Document whether duplicates were counted as observations or assets."
+      ],
+      [
+        "Priority decision",
+        "For each relevant issue distinguish technical severity from confidence, external exposure and business effect. State what would change the ranking. Assign unconfirmed conditions to validation instead of silently treating them as fixed."
+      ],
+      [
+        "Closure decision",
+        "A maintenance ticket may name a different release or omit a retest. Require matching asset evidence, a negative security result and a positive business result. Keep unresolved restrictions and deadlines visible."
+      ]
+    ]
+  }
+}

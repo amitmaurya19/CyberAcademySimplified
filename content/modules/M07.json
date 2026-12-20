@@ -1,0 +1,202 @@
+{
+  "D156": {
+    "idea": "An integrated case starts with an agreed inventory and success criteria.",
+    "why": "Translate business needs into approved sources and expected service paths. Record exclusions before reviewing the first artifact.",
+    "example": "Scope includes classroom Gateway and Docs. Requested worksheet also lists Production HR.",
+    "result": "Remove HR from the exercise. Define the permitted Docs path and a denied guest path using saved fixtures.",
+    "trap": "A worksheet expands written authorization.",
+    "cue": "Approval controls the worksheet."
+  },
+  "D157": {
+    "idea": "Inventory reconciliation requires independent sources.",
+    "why": "Compare design owner, service record and dated traffic summary. Preserve a discrepancy when the observation cannot identify an application.",
+    "example": "Diagram lists Docs on Node A. Owner register lists B after Monday. Tuesday trace labels B as HTTPS.",
+    "result": "The timing supports a move but HTTPS alone cannot identify Docs. Request the release record before updating the diagram.",
+    "trap": "A protocol label settles application ownership.",
+    "cue": "Reconcile date, asset and service."
+  },
+  "D158": {
+    "idea": "Remediation priority reflects confidence as well as severity.",
+    "why": "Separate provisional findings from confirmed ones. Give high-impact uncertainty its own verification deadline instead of treating it as resolved.",
+    "example": "Archive has an unverified high label. Payroll has confirmed public sharing and active business use.",
+    "result": "Contain payroll exposure first. Assign archive verification separately and preserve the unknown in the report.",
+    "trap": "An unverified label should always outrank confirmed exposure.",
+    "cue": "Protect the known and investigate the unknown."
+  },
+  "D159": {
+    "idea": "A network fix must be checked against the original boundary.",
+    "why": "Compare rule order, relevant endpoints and service health before and after the change. Check alternate authorized paths separately.",
+    "example": "Old rule allowed Guest to Docs and Archive. New tests show Guest denied Docs and Staff allowed Docs.",
+    "result": "Docs isolation and availability pass. Archive remains untested. Keep that residual path open for review.",
+    "trap": "A Docs test also verifies Archive.",
+    "cue": "Retest every affected destination."
+  },
+  "D160": {
+    "idea": "An assessment report must separate management priorities from reproducible details.",
+    "why": "Use an executive impact statement, a technical evidence reference and an accountable owner. Describe limitations without overstating coverage.",
+    "example": "Two findings cover payroll sharing and missing archive logs. Slide says enterprise secured.",
+    "result": "Replace the broad claim with verified payroll restriction and outstanding logging risk. Assign the archive owner and a retest date.",
+    "trap": "One successful mitigation warrants a general assurance statement.",
+    "cue": "State remaining exposure aloud."
+  },
+  "D161": {
+    "idea": "Web and API scope follows both endpoints and actors.",
+    "why": "Draw each boundary between browser, gateway, service and storage. Include allowed actions and identity classes for each supplied case.",
+    "example": "Permission covers order reads by owners and reviewers. A proposed case includes order cancellation.",
+    "result": "Retain owner and reviewer reads. Exclude cancellation and flag any unapproved external integration in the diagram.",
+    "trap": "Authorization for a route covers all actions on it.",
+    "cue": "Scope verb and object together."
+  },
+  "D162": {
+    "idea": "A web review should distinguish display behavior from enforcement.",
+    "why": "Compare server decisions, session controls and output handling against separate expectations. Use benign test strings as literal text.",
+    "example": "Page hides Edit for readers. Server unit result shows reader edit accepted. Text label renders literally.",
+    "result": "Rendering passes this sample. The server edit decision fails. Enforce the role at the service and retest reader and editor.",
+    "trap": "A hidden button enforces a role restriction.",
+    "cue": "Check where the decision lives."
+  },
+  "D163": {
+    "idea": "API checks combine token trust, operation and resource ownership.",
+    "why": "Separate invalid credentials from valid identities lacking permission. Error responses should reveal minimal detail while internal records support review.",
+    "example": "A current reader token calls an admin function. The service denies access but returns a private stack trace.",
+    "result": "Authorization passes the denial case. Error minimization fails. Return a safe error with a correlation label and protect the detailed log.",
+    "trap": "A correct denial makes every response field safe.",
+    "cue": "Decision and disclosure are separate tests."
+  },
+  "D164": {
+    "idea": "A secure default must preserve legitimate behavior.",
+    "why": "Retest authorized and unauthorized cases on the same release. A blanket rejection can hide the original issue by making the feature unusable.",
+    "example": "Version 2 rejects every update. Version 3 permits owner updates with valid fields and rejects others.",
+    "result": "Version 2 fails availability. Version 3 satisfies the stated pair. Add an invalid field case for the authorized owner.",
+    "trap": "Rejecting every request always fixes access control.",
+    "cue": "One allow, one deny, one invalid."
+  },
+  "D165": {
+    "idea": "Combined reports should avoid duplicate impact claims.",
+    "why": "Link multiple symptoms to a common root cause when evidence supports it. Keep separate acceptance checks for each client.",
+    "example": "Web and mobile both show excess profile fields from shared API response E8.",
+    "result": "Create one API minimization finding with two affected clients. Retest each client and the service response after filtering.",
+    "trap": "Two visible symptoms always mean two independent defects.",
+    "cue": "One cause can need many checks."
+  },
+  "D166": {
+    "idea": "Directory assessments need a business model before a graph.",
+    "why": "Identify domain, managed units, service owners and role policy. Limit the analysis to approved fictional accounts and intended duties.",
+    "example": "School domain contains Staff and Students. Review approval names Staff role changes only.",
+    "result": "Build a Staff membership comparison. Exclude student records and define the expected joiner and mover outcomes.",
+    "trap": "Domain membership grants review permission over all users.",
+    "cue": "Boundary before graph."
+  },
+  "D167": {
+    "idea": "A relationship review should explain why a grant is excessive.",
+    "why": "Expand membership edges until they reach a permission. Check the resulting action against documented duties and identify the owner of the controlling group.",
+    "example": "Kim → Tutors → Publishers → edit final marks. Tutors should only submit draft marks.",
+    "result": "The Publishers relationship gives excess editing. Ask the group owner to narrow it and preserve draft submission.",
+    "trap": "A teaching role automatically requires final approval.",
+    "cue": "Connect each edge to a duty."
+  },
+  "D168": {
+    "idea": "Identity reviews should sample the full account lifecycle.",
+    "why": "Check onboarding authorization, role changes, strong authentication and departure actions. A login requirement cannot remove stale permissions.",
+    "example": "Rae moved from HR to Design and uses multifactor authentication. HR approvals are still assigned.",
+    "result": "Authentication is strong but authorization is stale. Remove HR approval and confirm Design access under the new role.",
+    "trap": "Multifactor authentication resolves stale role grants.",
+    "cue": "Right person, right job, right time."
+  },
+  "D169": {
+    "idea": "Retesting directory changes requires fresh effective permissions.",
+    "why": "Membership snapshots can differ from existing session rights. Compare policy, a fresh session and previously issued access under the stated revocation requirement.",
+    "example": "Editors removed at noon. A new session is read-only. An older session still edits at 12:10 despite immediate-revocation policy.",
+    "result": "New access passes. Existing session invalidation fails. Coordinate revocation and repeat both checks.",
+    "trap": "A corrected membership list guarantees immediate session changes.",
+    "cue": "Check old and new sessions."
+  },
+  "D170": {
+    "idea": "An identity report should expose unresolved privilege decisions.",
+    "why": "Combine an approved role matrix with actual assignments, evidence date and named exception owners. Avoid sharing real account identifiers.",
+    "example": "Three elevated grants exist. Two match policy. One temporary grant lacks an expiry.",
+    "result": "Report two justified grants and one unresolved exception. Request a dated expiry and independent review before closure.",
+    "trap": "A temporary label ensures automatic removal.",
+    "cue": "Owner, reason, expiry, proof."
+  },
+  "D171": {
+    "idea": "An initial alert starts an investigation question.",
+    "why": "Record service impact, credible alternate explanations and the evidence needed to discriminate them. Assign a responder before expanding collection.",
+    "example": "Alert shows a spike in exports during a scheduled migration. Admissions availability is unknown.",
+    "result": "Check service impact and migration owner first. Compare the approved window and actor with the alert before declaring a cause.",
+    "trap": "Scheduled maintenance explains every simultaneous alert.",
+    "cue": "Impact before attribution."
+  },
+  "D172": {
+    "idea": "A cross-source timeline needs a shared clock and event key.",
+    "why": "Convert offsets to one reference while retaining originals. Compare request IDs and host context before treating adjacent records as related.",
+    "example": "Endpoint E7 at 09:00 UTC. Gateway E7 at 14:31 India time. App E7 at 09:02 UTC.",
+    "result": "Subtract 05:30 from the gateway record. The order is endpoint 09:00, gateway 09:01, application 09:02. Check clock drift before inferring causality.",
+    "trap": "The latest displayed hour always denotes the last event.",
+    "cue": "Convert, correlate, qualify."
+  },
+  "D173": {
+    "idea": "A hunt can reveal a visibility gap even when the hypothesis remains unresolved.",
+    "why": "Map observed behavior to a candidate tactic and identify the required sensor. Absence of a record means little if the source was disabled.",
+    "example": "Question asks whether files left a workspace. Collection logs exist but outbound logs were disabled.",
+    "result": "Collection is supported. Transfer is unknown. Record the missing source and propose a benign coverage test.",
+    "trap": "Collection evidence proves later transfer.",
+    "cue": "List missing sensors beside conclusions."
+  },
+  "D174": {
+    "idea": "A tabletop response tests authority and trade-offs.",
+    "why": "Balance evidence preservation, immediate harm, continuity and recovery. Record who can approve disruption and the condition for reversing it.",
+    "example": "Only a shared export queue leaks sample records. The rest of the school portal works. Owner can pause that queue.",
+    "result": "Preserve relevant evidence and pause the queue promptly. Keep other services available. Restore only after an approved privacy retest.",
+    "trap": "Every incident requires shutting down the entire portal.",
+    "cue": "Contain narrowly, recover deliberately."
+  },
+  "D175": {
+    "idea": "Closure turns an incident lesson into a measurable improvement.",
+    "why": "Assign cause confidence, open questions, corrective actions and a repeatable detection test. Track a due date and owner for unresolved risks.",
+    "example": "Rule misses labelled event E3 before tuning. Afterward E3 alerts twice and benign B remains silent.",
+    "result": "Coverage improves but duplicate notifications remain. Assign a deduplication test and document the residual issue.",
+    "trap": "Any matching notification proves detector quality is complete.",
+    "cue": "Repeat the missed case and a harmless control."
+  },
+  "D176": {
+    "idea": "A capstone architecture should show control points and evidence paths.",
+    "why": "Separate simulated external access, firewall, application zone, directory and lab. Monitoring receives observations from each stage without granting broad application access.",
+    "example": "A diagram connects Guest directly to the directory and sends only web logs to monitoring.",
+    "result": "Route guest decisions through the gateway and exclude directory access. Add identity and firewall decision records to the monitoring path.",
+    "trap": "A monitoring link should grant unrestricted access in both directions.",
+    "cue": "Draw traffic and telemetry separately."
+  },
+  "D177": {
+    "idea": "Capstone triage combines test failures across domains.",
+    "why": "Distinguish a failed control from missing observation. Prioritize exposed sensitive data while tracking coverage risks independently.",
+    "example": "Guest API read succeeds unexpectedly. Directory deny is verified. Network sensor has no events for the period.",
+    "result": "Prioritize the API failure. Preserve the passing directory evidence and open a separate visibility issue for the sensor.",
+    "trap": "Missing sensor events prove the application was safe.",
+    "cue": "Separate prevention from visibility."
+  },
+  "D178": {
+    "idea": "A complete mitigation demonstrates behavior and detection together.",
+    "why": "Repeat the original case, a legitimate transaction and a correlated harmless event. Explain any gap between system action and analyst view.",
+    "example": "After fix guest receives denial, owner succeeds and gateway records Q5. Analyst queue lacks Q5.",
+    "result": "Access tests pass. Trace Q5 through forwarding, indexing and queue rules. Keep monitoring open until the event is visible.",
+    "trap": "Fixing access automatically fixes monitoring.",
+    "cue": "Deny, allow, observe."
+  },
+  "D179": {
+    "idea": "A technical interview tests reasoning under uncertainty.",
+    "why": "State the requirement first, walk through a specific observation, explain an alternative and finish with a discriminating check. Use timed answers across domains.",
+    "example": "Interviewer asks why a VPN user cannot read a file despite successful sign-in. Logs show a denied group check.",
+    "result": "Separate connectivity and authentication from file authorization. Compare the intended role with effective group rights before proposing any change.",
+    "trap": "A successful VPN login guarantees file access.",
+    "cue": "Requirement, observation, alternative, check."
+  },
+  "D180": {
+    "idea": "A portfolio demonstrates capability through reproducible evidence.",
+    "why": "Separate course completion from assessed mastery. Inventory seven gate results, nineteen projects, practice records, interview and limitations. Share only sanitized copies after review.",
+    "example": "All units are marked finished. One gate lacks practical evidence and the final diagram includes private account names.",
+    "result": "Keep the grade pending. Repeat and document the practical, replace private names with roles and review the sanitized demonstration before sharing.",
+    "trap": "Finishing the last unit proves every competency.",
+    "cue": "Count evidence, explain gaps, choose the next skill."
+  }
+}

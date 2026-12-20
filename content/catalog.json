@@ -1,0 +1,1499 @@
+{
+  "modules": [
+    {
+      "id": "M01",
+      "firstDay": 1,
+      "lastDay": 25
+    },
+    {
+      "id": "M02",
+      "firstDay": 26,
+      "lastDay": 45
+    },
+    {
+      "id": "M03",
+      "firstDay": 46,
+      "lastDay": 70
+    },
+    {
+      "id": "M04",
+      "firstDay": 71,
+      "lastDay": 110
+    },
+    {
+      "id": "M05",
+      "firstDay": 111,
+      "lastDay": 130
+    },
+    {
+      "id": "M06",
+      "firstDay": 131,
+      "lastDay": 155
+    },
+    {
+      "id": "M07",
+      "firstDay": 156,
+      "lastDay": 180
+    }
+  ],
+  "lessons": [
+    {
+      "id": "D001",
+      "day": 1,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "Computer & security basics",
+      "concepts": "CPU, RAM, storage, I/O, files, processes; CIA triad, assets and threats."
+    },
+    {
+      "id": "D002",
+      "day": 2,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "Operating systems",
+      "concepts": "Kernel, user mode, system calls, Windows/Linux differences, processes and services."
+    },
+    {
+      "id": "D003",
+      "day": 3,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "Virtualization",
+      "concepts": "Hypervisors, VMs, snapshots, virtual disks, NAT and isolated networks."
+    },
+    {
+      "id": "D004",
+      "day": 4,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "Linux navigation",
+      "concepts": "Shell, paths, files, directories, man pages, input/output redirection."
+    },
+    {
+      "id": "D005",
+      "day": 5,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "Linux access controls",
+      "concepts": "Users, groups, ownership, permissions, sudo, processes and services."
+    },
+    {
+      "id": "D006",
+      "day": 6,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "Shell scripting & tooling",
+      "concepts": "Bash variables, conditions, loops, pipes, grep, find, package managers, Git."
+    },
+    {
+      "id": "D007",
+      "day": 7,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "Networking fundamentals",
+      "concepts": "LAN, WAN, Ethernet, MAC addresses, hubs, switches, routers, internet vs intranet."
+    },
+    {
+      "id": "D008",
+      "day": 8,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "OSI model",
+      "concepts": "Seven layers, encapsulation, frames, packets, segments, PDUs."
+    },
+    {
+      "id": "D009",
+      "day": 9,
+      "sourcePage": 4,
+      "moduleId": "M01",
+      "title": "TCP/IP model",
+      "concepts": "Application, transport, internet and link layers; sockets and client/server model."
+    },
+    {
+      "id": "D010",
+      "day": 10,
+      "sourcePage": 5,
+      "moduleId": "M01",
+      "title": "IPv4 addressing",
+      "concepts": "Binary and decimal conversion, octets, network/host portions, private/public ranges."
+    },
+    {
+      "id": "D011",
+      "day": 11,
+      "sourcePage": 5,
+      "moduleId": "M01",
+      "title": "Subnetting & CIDR",
+      "concepts": "Masks, prefixes, usable ranges, broadcast, VLSM planning."
+    },
+    {
+      "id": "D012",
+      "day": 12,
+      "sourcePage": 5,
+      "moduleId": "M01",
+      "title": "IPv6",
+      "concepts": "Hexadecimal, IPv6 notation, prefix length, link-local and global addresses."
+    },
+    {
+      "id": "D013",
+      "day": 13,
+      "sourcePage": 5,
+      "moduleId": "M01",
+      "title": "TCP and UDP",
+      "concepts": "Ports, TCP connection establishment, sequence/ACK, reliability, UDP trade-offs."
+    },
+    {
+      "id": "D014",
+      "day": 14,
+      "sourcePage": 5,
+      "moduleId": "M01",
+      "title": "ARP and ICMP",
+      "concepts": "Address resolution, ARP cache, ICMP echo and errors, troubleshooting."
+    },
+    {
+      "id": "D015",
+      "day": 15,
+      "sourcePage": 5,
+      "moduleId": "M01",
+      "title": "DNS and DHCP",
+      "concepts": "Name resolution, records, caching, recursive queries, DHCP address allocation."
+    },
+    {
+      "id": "D016",
+      "day": 16,
+      "sourcePage": 5,
+      "moduleId": "M01",
+      "title": "Switches and VLANs",
+      "concepts": "MAC learning, broadcast domains, access/trunk links, VLAN isolation."
+    },
+    {
+      "id": "D017",
+      "day": 17,
+      "sourcePage": 5,
+      "moduleId": "M01",
+      "title": "Routing",
+      "concepts": "Routing tables, default gateway, static routes and dynamic routing concepts."
+    },
+    {
+      "id": "D018",
+      "day": 18,
+      "sourcePage": 6,
+      "moduleId": "M01",
+      "title": "NAT and ports",
+      "concepts": "Private-to-public translation, PAT, common service ports and port forwarding concepts."
+    },
+    {
+      "id": "D019",
+      "day": 19,
+      "sourcePage": 6,
+      "moduleId": "M01",
+      "title": "HTTP fundamentals",
+      "concepts": "Request/response, methods, status codes, headers, client/server architecture."
+    },
+    {
+      "id": "D020",
+      "day": 20,
+      "sourcePage": 6,
+      "moduleId": "M01",
+      "title": "HTTPS and TLS",
+      "concepts": "TLS negotiation, encryption in transit, certificate trust and validation."
+    },
+    {
+      "id": "D021",
+      "day": 21,
+      "sourcePage": 6,
+      "moduleId": "M01",
+      "title": "Packet analysis",
+      "concepts": "Wireshark interface selection, display filters, protocol hierarchy and conversations."
+    },
+    {
+      "id": "D022",
+      "day": 22,
+      "sourcePage": 6,
+      "moduleId": "M01",
+      "title": "Cryptography",
+      "concepts": "Symmetric/asymmetric encryption, hashes, salts, MACs, digital signatures."
+    },
+    {
+      "id": "D023",
+      "day": 23,
+      "sourcePage": 6,
+      "moduleId": "M01",
+      "title": "PKI and certificates",
+      "concepts": "Certificate chains, CA trust, expiry, key management and signature verification."
+    },
+    {
+      "id": "D024",
+      "day": 24,
+      "sourcePage": 6,
+      "moduleId": "M01",
+      "title": "Foundation projects",
+      "concepts": "Network design, packet analysis and file integrity/encryption review."
+    },
+    {
+      "id": "D025",
+      "day": 25,
+      "sourcePage": 6,
+      "moduleId": "M01",
+      "title": "Module 1 assessment",
+      "concepts": "Explain networking, Linux, subnetting, TLS and crypto without notes."
+    },
+    {
+      "id": "D026",
+      "day": 26,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "Assessment methodology",
+      "concepts": "Scope, authorization, asset records, evidence boundaries and assessment types."
+    },
+    {
+      "id": "D027",
+      "day": 27,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "Public information and privacy",
+      "concepts": "Source quality, privacy, consent and provenance."
+    },
+    {
+      "id": "D028",
+      "day": 28,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "Asset inventory workflows",
+      "concepts": "Source reconciliation, inventory gaps and privacy controls."
+    },
+    {
+      "id": "D029",
+      "day": 29,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "Reading Nmap reports",
+      "concepts": "Reachability, port-state terminology, limitations of observations."
+    },
+    {
+      "id": "D030",
+      "day": 30,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "Interpreting service records",
+      "concepts": "TCP and UDP evidence, service labels, version uncertainty."
+    },
+    {
+      "id": "D031",
+      "day": 31,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "Offline inventory reporting",
+      "concepts": "Saved report formats, validation and reproducible reporting."
+    },
+    {
+      "id": "D032",
+      "day": 32,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "Packet evidence and uncertainty",
+      "concepts": "Packet timing and false negatives in connectivity reports."
+    },
+    {
+      "id": "D033",
+      "day": 33,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "DNS and web service inventory",
+      "concepts": "DNS record types, web metadata, approved service lists."
+    },
+    {
+      "id": "D034",
+      "day": 34,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "SMB and FTP access review",
+      "concepts": "Share permissions, guest access and safe replacements for legacy protocols."
+    },
+    {
+      "id": "D035",
+      "day": 35,
+      "sourcePage": 7,
+      "moduleId": "M02",
+      "title": "SSH and SNMP policy",
+      "concepts": "Remote administration, monitoring protocols, version policy."
+    },
+    {
+      "id": "D036",
+      "day": 36,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "OpenVAS and Greenbone",
+      "concepts": "Report lifecycle, component roles, feed freshness and coverage."
+    },
+    {
+      "id": "D037",
+      "day": 37,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "Understanding vulnerability reports",
+      "concepts": "Evidence quality, assessment limits, duplicates and false positives."
+    },
+    {
+      "id": "D038",
+      "day": 38,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "Interpreting OpenVAS",
+      "concepts": "Evidence, severity, affected components, asset context and remediation."
+    },
+    {
+      "id": "D039",
+      "day": 39,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "CVE and CWE",
+      "concepts": "Vulnerability identifiers, weakness classes, affected versions and advisories."
+    },
+    {
+      "id": "D040",
+      "day": 40,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "CVSS and prioritization",
+      "concepts": "Base severity, business impact, exploitability and environmental context."
+    },
+    {
+      "id": "D041",
+      "day": 41,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "Validation",
+      "concepts": "Confirm evidence non-destructively, compare patched/unpatched lab states."
+    },
+    {
+      "id": "D042",
+      "day": 42,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "Remediation and retest",
+      "concepts": "Patch/configuration fixes, compensating controls, verification and residual risk."
+    },
+    {
+      "id": "D043",
+      "day": 43,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "Reporting",
+      "concepts": "Executive summary, technical findings, risk, remediation, severity and scope."
+    },
+    {
+      "id": "D044",
+      "day": 44,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "Inventory automation",
+      "concepts": "Python parsing, deduplication, validation and export formats."
+    },
+    {
+      "id": "D045",
+      "day": 45,
+      "sourcePage": 8,
+      "moduleId": "M02",
+      "title": "Module 2 assessment",
+      "concepts": "Scope, inventory interpretation, evidence quality, prioritization and retest."
+    },
+    {
+      "id": "D046",
+      "day": 46,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "Identity and access",
+      "concepts": "Identification, authentication, authorization, accounting; access lifecycle."
+    },
+    {
+      "id": "D047",
+      "day": 47,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "Authentication mechanisms",
+      "concepts": "Passwords, MFA, biometrics, tokens, sessions and phishing-resistant methods."
+    },
+    {
+      "id": "D048",
+      "day": 48,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "Access control models",
+      "concepts": "RBAC, ABAC, least privilege, separation of duties and local permissions."
+    },
+    {
+      "id": "D049",
+      "day": 49,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "Password storage",
+      "concepts": "Salts, password hashing, work factors, policy and common storage mistakes."
+    },
+    {
+      "id": "D050",
+      "day": 50,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "Offline password risk",
+      "concepts": "What Hashcat and John the Ripper represent in a risk assessment."
+    },
+    {
+      "id": "D051",
+      "day": 51,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "Login protection",
+      "concepts": "Repeated sign-in risk, Hydra as a threat example, rate limits, MFA and monitoring."
+    },
+    {
+      "id": "D052",
+      "day": 52,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "Man-in-the-middle concepts",
+      "concepts": "Trust boundaries, rogue intermediaries, traffic integrity, certificate trust."
+    },
+    {
+      "id": "D053",
+      "day": 53,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "ARP spoofing concepts",
+      "concepts": "ARP trust weakness, signs of duplicate mappings and local network integrity."
+    },
+    {
+      "id": "D054",
+      "day": 54,
+      "sourcePage": 9,
+      "moduleId": "M03",
+      "title": "MITM countermeasures",
+      "concepts": "TLS validation, network segmentation, secure Wi-Fi and switch protections."
+    },
+    {
+      "id": "D055",
+      "day": 55,
+      "sourcePage": 10,
+      "moduleId": "M03",
+      "title": "Validation and evidence",
+      "concepts": "Prerequisites, affected versions, confidence levels and approval boundaries."
+    },
+    {
+      "id": "D056",
+      "day": 56,
+      "sourcePage": 10,
+      "moduleId": "M03",
+      "title": "Metasploit in context",
+      "concepts": "Role of validation frameworks, scope, reporting and rollback."
+    },
+    {
+      "id": "D057",
+      "day": 57,
+      "sourcePage": 10,
+      "moduleId": "M03",
+      "title": "Interpreting a validation report",
+      "concepts": "Expected versus observed behavior and evidence quality."
+    },
+    {
+      "id": "D058",
+      "day": 58,
+      "sourcePage": 10,
+      "moduleId": "M03",
+      "title": "Remediation and assurance",
+      "concepts": "Patch management, service restriction and evidence of recovery."
+    },
+    {
+      "id": "D059",
+      "day": 59,
+      "sourcePage": 10,
+      "moduleId": "M03",
+      "title": "Linux security",
+      "concepts": "Accounts, processes, services, permissions, updates, sudo and audit logs."
+    },
+    {
+      "id": "D060",
+      "day": 60,
+      "sourcePage": 10,
+      "moduleId": "M03",
+      "title": "Windows security",
+      "concepts": "Local users/groups, NTFS permissions, UAC, event logs and Defender basics."
+    },
+    {
+      "id": "D061",
+      "day": 61,
+      "sourcePage": 10,
+      "moduleId": "M03",
+      "title": "Privilege escalation concepts",
+      "concepts": "Trust boundaries, excessive permissions, vulnerable services and prevention."
+    },
+    {
+      "id": "D062",
+      "day": 62,
+      "sourcePage": 10,
+      "moduleId": "M03",
+      "title": "Active Directory basics",
+      "concepts": "Domains, forests, OUs, domain controllers, users, groups, Group Policy."
+    },
+    {
+      "id": "D063",
+      "day": 63,
+      "sourcePage": 11,
+      "moduleId": "M03",
+      "title": "LDAP and Kerberos",
+      "concepts": "Directory queries, authentication tickets, service identities and trust concepts."
+    },
+    {
+      "id": "D064",
+      "day": 64,
+      "sourcePage": 11,
+      "moduleId": "M03",
+      "title": "NTLM & domain security",
+      "concepts": "NTLM concepts, legacy protocol exposure, service accounts and AD policy risks."
+    },
+    {
+      "id": "D065",
+      "day": 65,
+      "sourcePage": 11,
+      "moduleId": "M03",
+      "title": "Directory access review",
+      "concepts": "Directory objects, group membership, delegated access and permissions."
+    },
+    {
+      "id": "D066",
+      "day": 66,
+      "sourcePage": 11,
+      "moduleId": "M03",
+      "title": "BloodHound CE concepts",
+      "concepts": "Graph representation of users, groups and privileges."
+    },
+    {
+      "id": "D067",
+      "day": 67,
+      "sourcePage": 11,
+      "moduleId": "M03",
+      "title": "Privilege reduction",
+      "concepts": "Excess privileges, corrected memberships and least privilege."
+    },
+    {
+      "id": "D068",
+      "day": 68,
+      "sourcePage": 11,
+      "moduleId": "M03",
+      "title": "Enterprise IAM",
+      "concepts": "Identity lifecycle, federation, SSO, SAML, OIDC, MFA, PAM and IGA concepts."
+    },
+    {
+      "id": "D069",
+      "day": 69,
+      "sourcePage": 11,
+      "moduleId": "M03",
+      "title": "Identity hardening",
+      "concepts": "Least privilege, account monitoring, access reviews and emergency access."
+    },
+    {
+      "id": "D070",
+      "day": 70,
+      "sourcePage": 11,
+      "moduleId": "M03",
+      "title": "Module 3 assessment",
+      "concepts": "Identity, Windows/Linux, MITM, password controls and AD review."
+    },
+    {
+      "id": "D071",
+      "day": 71,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "Web architecture",
+      "concepts": "Browser, server, APIs, databases, DNS, request lifecycle and trust boundaries."
+    },
+    {
+      "id": "D072",
+      "day": 72,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "HTML, CSS & JavaScript",
+      "concepts": "DOM, forms, scripts, browser developer tools and same-origin concepts."
+    },
+    {
+      "id": "D073",
+      "day": 73,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "HTTP deep dive",
+      "concepts": "Headers, methods, status codes, encoding, caching and content types."
+    },
+    {
+      "id": "D074",
+      "day": 74,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "Cookies and sessions",
+      "concepts": "Session IDs, CSRF tokens, cookie flags, state and authentication flow."
+    },
+    {
+      "id": "D075",
+      "day": 75,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "Burp Suite concepts",
+      "concepts": "Proxy purpose, privacy, HTTP history and evidence handling."
+    },
+    {
+      "id": "D076",
+      "day": 76,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "Comparing HTTP responses",
+      "concepts": "Response comparison, data minimization and the purpose of Repeater."
+    },
+    {
+      "id": "D077",
+      "day": 77,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "Web assessment methodology",
+      "concepts": "Scope, input handling, controls, test cases and OWASP ZAP overview."
+    },
+    {
+      "id": "D078",
+      "day": 78,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "OWASP Top 10:2025",
+      "concepts": "Review all 10 categories: access, configuration, supply chain, crypto, injection, design, auth, integrity, logging and exceptions."
+    },
+    {
+      "id": "D079",
+      "day": 79,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "SQL injection prevention",
+      "concepts": "Unsafe query construction, parameterized queries and validation."
+    },
+    {
+      "id": "D080",
+      "day": 80,
+      "sourcePage": 12,
+      "moduleId": "M04",
+      "title": "Cross-site scripting prevention",
+      "concepts": "Reflected, stored and DOM-based risks, context-aware encoding and CSP."
+    },
+    {
+      "id": "D081",
+      "day": 81,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "Cross-site request forgery prevention",
+      "concepts": "Session credentials, anti-CSRF tokens, SameSite and origin validation."
+    },
+    {
+      "id": "D082",
+      "day": 82,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "SSRF prevention",
+      "concepts": "Server-side requests, trust boundaries, input validation and egress policy."
+    },
+    {
+      "id": "D083",
+      "day": 83,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "Object authorization",
+      "concepts": "IDOR, server-side authorization, roles and ownership."
+    },
+    {
+      "id": "D084",
+      "day": 84,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "API fundamentals",
+      "concepts": "REST methods, JSON, status codes, endpoints, schema and API threat modeling."
+    },
+    {
+      "id": "D085",
+      "day": 85,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "API access control",
+      "concepts": "OWASP API risk categories, object and function authorization."
+    },
+    {
+      "id": "D086",
+      "day": 86,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "JWT and sessions",
+      "concepts": "Token structure, signatures, issuer, audience, expiration and key trust."
+    },
+    {
+      "id": "D087",
+      "day": 87,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "OAuth 2.0 and OIDC",
+      "concepts": "Delegated authorization, consent, scopes, PKCE and identity vs access token."
+    },
+    {
+      "id": "D088",
+      "day": 88,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "Wireless fundamentals",
+      "concepts": "Radio bands, SSIDs/BSSIDs, channels, access points and association."
+    },
+    {
+      "id": "D089",
+      "day": 89,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "WPA2 and WPA3",
+      "concepts": "Handshake and encryption concepts, PSK vs enterprise, weak configurations."
+    },
+    {
+      "id": "D090",
+      "day": 90,
+      "sourcePage": 13,
+      "moduleId": "M04",
+      "title": "Rogue AP & wireless threats",
+      "concepts": "Evil twin concepts, synthetic indicators of spoofing and wireless client protection."
+    },
+    {
+      "id": "D091",
+      "day": 91,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Wireless security review",
+      "concepts": "Purpose and limits of tools such as Aircrack-ng. Wireless configuration and monitoring."
+    },
+    {
+      "id": "D092",
+      "day": 92,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Cloud fundamentals",
+      "concepts": "IaaS, PaaS, SaaS, shared responsibility, regions and network services."
+    },
+    {
+      "id": "D093",
+      "day": 93,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Cloud IAM",
+      "concepts": "Users, groups, roles, policies, service identities and least privilege."
+    },
+    {
+      "id": "D094",
+      "day": 94,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Cloud infrastructure defense",
+      "concepts": "Virtual networks, security groups, logging, secrets and storage exposure."
+    },
+    {
+      "id": "D095",
+      "day": 95,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Cloud assessment",
+      "concepts": "Asset inventory, misconfiguration checks, risk and remediation retest."
+    },
+    {
+      "id": "D096",
+      "day": 96,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Docker foundations",
+      "concepts": "Images, containers, layers, registries, volumes, network and isolation."
+    },
+    {
+      "id": "D097",
+      "day": 97,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Container security",
+      "concepts": "Image provenance, non-root users, secrets, resource limits and isolation."
+    },
+    {
+      "id": "D098",
+      "day": 98,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Trivy report review",
+      "concepts": "Image inventory, software bills of materials and dependency remediation."
+    },
+    {
+      "id": "D099",
+      "day": 99,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Kubernetes concepts",
+      "concepts": "Pods, services, namespaces, RBAC, network policies, secrets and workload security."
+    },
+    {
+      "id": "D100",
+      "day": 100,
+      "sourcePage": 14,
+      "moduleId": "M04",
+      "title": "Mobile fundamentals",
+      "concepts": "Android lifecycle, APK structure, permissions, signing and storage."
+    },
+    {
+      "id": "D101",
+      "day": 101,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "Android application review",
+      "concepts": "JADX and ADB concepts, manifest permissions and storage controls."
+    },
+    {
+      "id": "D102",
+      "day": 102,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "MobSF report interpretation",
+      "concepts": "Static and dynamic analysis reports, false positives and limitations."
+    },
+    {
+      "id": "D103",
+      "day": 103,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "Mobile security testing",
+      "concepts": "OWASP MASVS concepts, safe data handling, permissions and remediation."
+    },
+    {
+      "id": "D104",
+      "day": 104,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "IoT architecture",
+      "concepts": "Microcontrollers, sensors, gateways, firmware, wireless and edge/cloud data."
+    },
+    {
+      "id": "D105",
+      "day": 105,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "IoT protocols",
+      "concepts": "MQTT, HTTP, Bluetooth/BLE concepts, default credentials and device trust."
+    },
+    {
+      "id": "D106",
+      "day": 106,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "IoT hardening",
+      "concepts": "Secure boot concepts, firmware updates, segmentation, asset inventory and secrets."
+    },
+    {
+      "id": "D107",
+      "day": 107,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "AI and LLM security",
+      "concepts": "Prompt injection, untrusted content, model access, data leakage and output handling."
+    },
+    {
+      "id": "D108",
+      "day": 108,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "AI security lab",
+      "concepts": "Input trust boundaries, tool permissions, data isolation, evaluation and mitigations."
+    },
+    {
+      "id": "D109",
+      "day": 109,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "Integrated application review",
+      "concepts": "Combine web, API, cloud, mobile, IoT and AI findings; prioritize and retest."
+    },
+    {
+      "id": "D110",
+      "day": 110,
+      "sourcePage": 15,
+      "moduleId": "M04",
+      "title": "Module 4 assessment",
+      "concepts": "Review all application and emerging-tech domains; justify controls and limitations."
+    },
+    {
+      "id": "D111",
+      "day": 111,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "Firewall foundations",
+      "concepts": "Packet filtering, stateful inspection, zones, ingress/egress and default deny."
+    },
+    {
+      "id": "D112",
+      "day": 112,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "Enterprise firewalls",
+      "concepts": "NGFW concepts, application awareness, IPS integration and policy ordering."
+    },
+    {
+      "id": "D113",
+      "day": 113,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "pfSense lab",
+      "concepts": "Interfaces, zones, firewall rules, logging, rule review and backup."
+    },
+    {
+      "id": "D114",
+      "day": 114,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "VPN architecture",
+      "concepts": "Tunnels, endpoint trust, remote access vs site-to-site, privacy and encryption."
+    },
+    {
+      "id": "D115",
+      "day": 115,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "IPsec fundamentals",
+      "concepts": "IKE, authentication, protected traffic selectors and tunnel concepts."
+    },
+    {
+      "id": "D116",
+      "day": 116,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "SSL/TLS VPN concepts",
+      "concepts": "Client authentication, split/full tunneling, certificate trust and remote access."
+    },
+    {
+      "id": "D117",
+      "day": 117,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "IDS and IPS",
+      "concepts": "Detection vs prevention, network vs host visibility, alerts and false positives."
+    },
+    {
+      "id": "D118",
+      "day": 118,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "Detection engineering",
+      "concepts": "Signature vs anomaly detection, rule structure and tuning; detection baselines."
+    },
+    {
+      "id": "D119",
+      "day": 119,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "Rule validation",
+      "concepts": "Match criteria, noisy alerts, safe testing, monitoring coverage and false negatives."
+    },
+    {
+      "id": "D120",
+      "day": 120,
+      "sourcePage": 16,
+      "moduleId": "M05",
+      "title": "Snort 3 basics",
+      "concepts": "Architecture, configuration, DAQ concepts, rules and alert output."
+    },
+    {
+      "id": "D121",
+      "day": 121,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Suricata basics",
+      "concepts": "Network monitoring, EVE JSON, alerts, flows and rule concepts."
+    },
+    {
+      "id": "D122",
+      "day": 122,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Detection comparison",
+      "concepts": "Snort and Suricata deployment trade-offs, tuning and performance limits."
+    },
+    {
+      "id": "D123",
+      "day": 123,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Wazuh architecture",
+      "concepts": "Manager, agents, indexer/dashboard, log sources and resource constraints."
+    },
+    {
+      "id": "D124",
+      "day": 124,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Wazuh log analysis",
+      "concepts": "Windows and Linux logs, rules, dashboards, alert levels and context."
+    },
+    {
+      "id": "D125",
+      "day": 125,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Wazuh detection",
+      "concepts": "File integrity monitoring, authentication events, rule testing and alert triage."
+    },
+    {
+      "id": "D126",
+      "day": 126,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Zero Trust & segmentation",
+      "concepts": "Never assume trust, continuous verification, resource access, NAC and microsegmentation."
+    },
+    {
+      "id": "D127",
+      "day": 127,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "ZTNA, SASE & SSE",
+      "concepts": "Remote application access, cloud security edge, SWG and CASB concepts."
+    },
+    {
+      "id": "D128",
+      "day": 128,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Enterprise vendor concepts",
+      "concepts": "Palo Alto NGFW, Zscaler ZIA/ZPA concepts; identity, policy and telemetry."
+    },
+    {
+      "id": "D129",
+      "day": 129,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Defense integration",
+      "concepts": "Firewall, VPN, IDS/IPS, logging, alert triage and remediation workflow."
+    },
+    {
+      "id": "D130",
+      "day": 130,
+      "sourcePage": 17,
+      "moduleId": "M05",
+      "title": "Module 5 assessment",
+      "concepts": "Defend a mock enterprise design and interpret detector/SIEM alerts."
+    },
+    {
+      "id": "D131",
+      "day": 131,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "SOC operations",
+      "concepts": "Tiered analyst responsibilities, event/alert/incident distinctions, SIEM and SOAR concepts."
+    },
+    {
+      "id": "D132",
+      "day": 132,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "SIEM workflow",
+      "concepts": "Log collection, normalization, correlation, dashboards, alert quality and retention."
+    },
+    {
+      "id": "D133",
+      "day": 133,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "Security event context",
+      "concepts": "Timestamp, host, principal, process, network context and correlation."
+    },
+    {
+      "id": "D134",
+      "day": 134,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "Windows event analysis",
+      "concepts": "Security logs, process and login records, Sysmon and collection concepts."
+    },
+    {
+      "id": "D135",
+      "day": 135,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "Linux log analysis",
+      "concepts": "Authentication, systemd journal, services, sudo and audit sources."
+    },
+    {
+      "id": "D136",
+      "day": 136,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "Log querying & correlation",
+      "concepts": "Filtering, grouping, timelines, baselines and validation across sources."
+    },
+    {
+      "id": "D137",
+      "day": 137,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "Threat hunting basics",
+      "concepts": "Hypotheses, intelligence, IOC vs behavior, coverage and confirmation bias."
+    },
+    {
+      "id": "D138",
+      "day": 138,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "MITRE ATT&CK",
+      "concepts": "Tactics, techniques, sub-techniques and mapping behavior to detection."
+    },
+    {
+      "id": "D139",
+      "day": 139,
+      "sourcePage": 18,
+      "moduleId": "M06",
+      "title": "Threat hunting exercise",
+      "concepts": "Timeline reconstruction, patterns, corroboration and false positives."
+    },
+    {
+      "id": "D140",
+      "day": 140,
+      "sourcePage": 19,
+      "moduleId": "M06",
+      "title": "Incident response",
+      "concepts": "Preparation, detection, analysis, containment, recovery and lessons learned."
+    },
+    {
+      "id": "D141",
+      "day": 141,
+      "sourcePage": 19,
+      "moduleId": "M06",
+      "title": "Alert triage",
+      "concepts": "Severity, escalation, ownership, evidence, containment priorities and communications."
+    },
+    {
+      "id": "D142",
+      "day": 142,
+      "sourcePage": 19,
+      "moduleId": "M06",
+      "title": "Incident investigation",
+      "concepts": "Root cause, scope, affected assets, decisions and post-incident review."
+    },
+    {
+      "id": "D143",
+      "day": 143,
+      "sourcePage": 19,
+      "moduleId": "M06",
+      "title": "Digital evidence handling",
+      "concepts": "Chain of custody, hashes, preservation, working copies, time zones and logging."
+    },
+    {
+      "id": "D144",
+      "day": 144,
+      "sourcePage": 19,
+      "moduleId": "M06",
+      "title": "Disk and file forensics",
+      "concepts": "File systems, metadata, deleted files, artifacts and partition concepts."
+    },
+    {
+      "id": "D145",
+      "day": 145,
+      "sourcePage": 19,
+      "moduleId": "M06",
+      "title": "Autopsy",
+      "concepts": "Case setup, ingest modules, timelines, artifacts, search and reporting."
+    },
+    {
+      "id": "D146",
+      "day": 146,
+      "sourcePage": 19,
+      "moduleId": "M06",
+      "title": "Memory forensics fundamentals",
+      "concepts": "Volatile data, processes, network connections and acquisition limitations."
+    },
+    {
+      "id": "D147",
+      "day": 147,
+      "sourcePage": 19,
+      "moduleId": "M06",
+      "title": "Volatility 3",
+      "concepts": "Memory-analysis workflow, symbols, plugins and interpretation concepts."
+    },
+    {
+      "id": "D148",
+      "day": 148,
+      "sourcePage": 20,
+      "moduleId": "M06",
+      "title": "Memory investigation",
+      "concepts": "Cross-check process, network and log evidence; confidence and false positives."
+    },
+    {
+      "id": "D149",
+      "day": 149,
+      "sourcePage": 20,
+      "moduleId": "M06",
+      "title": "Malware analysis basics",
+      "concepts": "Malware classes, indicators, safe handling, PE/ELF basics and sandbox ethics."
+    },
+    {
+      "id": "D150",
+      "day": 150,
+      "sourcePage": 20,
+      "moduleId": "M06",
+      "title": "Static malware analysis",
+      "concepts": "Hashes, strings, imports, metadata and limitations of static indicators."
+    },
+    {
+      "id": "D151",
+      "day": 151,
+      "sourcePage": 20,
+      "moduleId": "M06",
+      "title": "Dynamic analysis concepts",
+      "concepts": "Behavioral observation, sandbox isolation, process/file/network artifacts."
+    },
+    {
+      "id": "D152",
+      "day": 152,
+      "sourcePage": 20,
+      "moduleId": "M06",
+      "title": "Reverse engineering with Ghidra",
+      "concepts": "Disassembly, decompilation, functions, symbols and control flow concepts."
+    },
+    {
+      "id": "D153",
+      "day": 153,
+      "sourcePage": 20,
+      "moduleId": "M06",
+      "title": "YARA rules",
+      "concepts": "Pattern-based identification, strings, conditions, testing and false positives."
+    },
+    {
+      "id": "D154",
+      "day": 154,
+      "sourcePage": 20,
+      "moduleId": "M06",
+      "title": "Indian cyber law",
+      "concepts": "IT Act 2000, BNS 2023, DPDP Act 2023 and DPDP Rules 2025; ethics and authorization."
+    },
+    {
+      "id": "D155",
+      "day": 155,
+      "sourcePage": 20,
+      "moduleId": "M06",
+      "title": "Module 6 assessment",
+      "concepts": "SOC case, forensic evidence, malware-analysis workflow and cyber-law principles."
+    },
+    {
+      "id": "D156",
+      "day": 156,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "Integrated network assessment",
+      "concepts": "Define scope, assets, expected services, test plan and acceptance criteria."
+    },
+    {
+      "id": "D157",
+      "day": 157,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "Network inventory review",
+      "concepts": "Service labels, inventory coverage and corroborating evidence."
+    },
+    {
+      "id": "D158",
+      "day": 158,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "Vulnerability assessment review",
+      "concepts": "Severity, context, verification and avoiding false positives."
+    },
+    {
+      "id": "D159",
+      "day": 159,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "Network remediation",
+      "concepts": "Patches, service configuration, firewall policy and retest."
+    },
+    {
+      "id": "D160",
+      "day": 160,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "Network VAPT report",
+      "concepts": "Executive summary, technical risk, evidence, recommendations and residual risk."
+    },
+    {
+      "id": "D161",
+      "day": 161,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "Web and API scope",
+      "concepts": "Endpoints, identities, trust boundaries, test cases and risk mapping."
+    },
+    {
+      "id": "D162",
+      "day": 162,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "Web protection review",
+      "concepts": "Access control, input handling, sessions and browser defenses."
+    },
+    {
+      "id": "D163",
+      "day": 163,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "API protection review",
+      "concepts": "Role checks, token validation, error handling and logging."
+    },
+    {
+      "id": "D164",
+      "day": 164,
+      "sourcePage": 21,
+      "moduleId": "M07",
+      "title": "Application remediation",
+      "concepts": "Fix toy code/configs, secure defaults, verification and retesting."
+    },
+    {
+      "id": "D165",
+      "day": 165,
+      "sourcePage": 22,
+      "moduleId": "M07",
+      "title": "Web/API report",
+      "concepts": "Combine findings, severity, remediation and residual risk."
+    },
+    {
+      "id": "D166",
+      "day": 166,
+      "sourcePage": 22,
+      "moduleId": "M07",
+      "title": "AD scenario planning",
+      "concepts": "Scope, domain topology, accounts, group policies and identity lifecycle."
+    },
+    {
+      "id": "D167",
+      "day": 167,
+      "sourcePage": 22,
+      "moduleId": "M07",
+      "title": "Directory relationship review",
+      "concepts": "Read a fictional permission graph, evaluate role assignments and prioritize corrections."
+    },
+    {
+      "id": "D168",
+      "day": 168,
+      "sourcePage": 22,
+      "moduleId": "M07",
+      "title": "Identity security review",
+      "concepts": "MFA, IAM policies, access lifecycle, least privilege and monitoring."
+    },
+    {
+      "id": "D169",
+      "day": 169,
+      "sourcePage": 22,
+      "moduleId": "M07",
+      "title": "AD remediation & retest",
+      "concepts": "Remove unnecessary privileges, secure policies and assess graph changes."
+    },
+    {
+      "id": "D170",
+      "day": 170,
+      "sourcePage": 22,
+      "moduleId": "M07",
+      "title": "AD/IAM report",
+      "concepts": "Identity assessment, risk, recommended controls and residual risk."
+    },
+    {
+      "id": "D171",
+      "day": 171,
+      "sourcePage": 22,
+      "moduleId": "M07",
+      "title": "SOC incident simulation",
+      "concepts": "Receive a synthetic security alert and define investigation hypothesis."
+    },
+    {
+      "id": "D172",
+      "day": 172,
+      "sourcePage": 22,
+      "moduleId": "M07",
+      "title": "Collect & correlate",
+      "concepts": "Windows/Linux events, Wazuh, PCAP and forensic artifacts."
+    },
+    {
+      "id": "D173",
+      "day": 173,
+      "sourcePage": 23,
+      "moduleId": "M07",
+      "title": "Threat hunting",
+      "concepts": "Behavior hypotheses, MITRE mapping and detection coverage."
+    },
+    {
+      "id": "D174",
+      "day": 174,
+      "sourcePage": 23,
+      "moduleId": "M07",
+      "title": "Incident response",
+      "concepts": "Containment/recovery choices, communication and evidence preservation."
+    },
+    {
+      "id": "D175",
+      "day": 175,
+      "sourcePage": 23,
+      "moduleId": "M07",
+      "title": "SOC closure",
+      "concepts": "Root cause, improvement plan, detection update and lessons learned."
+    },
+    {
+      "id": "D176",
+      "day": 176,
+      "sourcePage": 23,
+      "moduleId": "M07",
+      "title": "Capstone build",
+      "concepts": "Architecture, isolated networks, roles, firewall and monitoring design."
+    },
+    {
+      "id": "D177",
+      "day": 177,
+      "sourcePage": 23,
+      "moduleId": "M07",
+      "title": "Capstone assessment",
+      "concepts": "Review the network, web, API and identity design and its monitoring coverage."
+    },
+    {
+      "id": "D178",
+      "day": 178,
+      "sourcePage": 23,
+      "moduleId": "M07",
+      "title": "Capstone mitigation & SOC",
+      "concepts": "Correct findings, retest, generate benign test telemetry and investigate alerts."
+    },
+    {
+      "id": "D179",
+      "day": 179,
+      "sourcePage": 23,
+      "moduleId": "M07",
+      "title": "Technical interview & exam",
+      "concepts": "Networking, IAM, VAPT, cloud, SOC, forensics and scenario questions."
+    },
+    {
+      "id": "D180",
+      "day": 180,
+      "sourcePage": 23,
+      "moduleId": "M07",
+      "title": "Final assessment & portfolio",
+      "concepts": "Review all module gates, CTF records, projects, evidence and next specialization."
+    }
+  ],
+  "resourceLeads": [
+    {
+      "label": "India Code - IT Act",
+      "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1999?locale=en"
+    },
+    {
+      "label": "India Code - BNS",
+      "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/20062"
+    },
+    {
+      "label": "MeitY - DPDP Act",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+    },
+    {
+      "label": "MeitY - DPDP Rules",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+  ]
+}

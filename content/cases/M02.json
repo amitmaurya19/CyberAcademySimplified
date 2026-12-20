@@ -1,0 +1,142 @@
+{
+  "D026": [
+    "Approval names Payroll records for June. A July extract arrives. Can it enter the assessment?",
+    "Wait for revised approval",
+    "Use it because the asset matches",
+    "Compare asset, dates and permitted actions independently. The time window fails. Keep the July file outside the review and record the discrepancy.",
+    "Scope mein asset ke saath date bhi dekho."
+  ],
+  "D027": [
+    "A public event page lists a team mailbox and personal phone numbers. A report needs only the team contact. What belongs in the report?",
+    "The team mailbox alone",
+    "All public fields",
+    "Write the report purpose first. Cross out every field unnecessary to that purpose. Public visibility does not establish a need to copy personal data.",
+    "Public data bhi zarurat ke hisaab se lo."
+  ],
+  "D028": [
+    "Register R1 lists laptop L7 as active. The signed retirement ledger records L7 yesterday. How should the merged row appear?",
+    "Pending reconciliation with both sources",
+    "Remove all history for L7",
+    "Join by L7 and compare record times. Ask the owner to resolve the stale status. Keep retirement evidence so the change remains explainable.",
+    "Mismatch mein dono sources sambhal kar rakho."
+  ],
+  "D029": [
+    "A saved report labels service K as open at 09:00 on Tuesday. What can be stated on Friday without a later observation?",
+    "It was reported reachable at that time",
+    "It is certainly reachable now",
+    "Put the collection time beside the state. Separate historical observation from current assurance. A newer owner record could change the decision.",
+    "Report ki state us waqt ki hai."
+  ],
+  "D030": [
+    "A service record says mail by convention. The signed application inventory says queue worker. Which label should remain disputed?",
+    "The assumed mail label",
+    "The confirmed asset ID",
+    "Separate service inference from asset identity. Keep the reported label as a hypothesis and request dated application evidence before resolving it.",
+    "Sirf label se service prove nahi hoti."
+  ],
+  "D031": [
+    "A CSV has rows A, B, B and a blank ID. How many valid unique records and rejected rows result?",
+    "Two unique and one rejected",
+    "Three unique and none rejected",
+    "Validate first. Reject the blank, group the remaining three by ID and log one duplicate. Check that two plus one duplicate plus one rejection accounts for four inputs.",
+    "Pehle validation karo, phir duplicates hatao."
+  ],
+  "D032": [
+    "The collector covers 10:05–10:10. A service event happened at 10:04. Does its absence disprove the event?",
+    "No, it lies outside the capture",
+    "Yes, the event must be false",
+    "Plot both interval endpoints and the event. The record begins one minute too late. Label the missing period before examining possible packet loss.",
+    "Time window ke bahar ka event miss ho sakta hai."
+  ],
+  "D033": [
+    "Two names, help and learn, point to service S7. How many service IDs and names should the inventory count?",
+    "One service and two names",
+    "Two independent services",
+    "Make separate name and service columns. Deduplicate the service column while preserving both aliases. Ask who owns each application behind the shared service.",
+    "Naam alag ho sakte hain, service ID same ho sakti hai."
+  ],
+  "D034": [
+    "Policy permits staff read and denies guests. Saved results show staff read and write, guests denied. Which condition fails?",
+    "Staff write is excessive",
+    "Guest access is excessive",
+    "Create one row per identity and action. The negative guest check passes. The additional write right needs removal and a read retest.",
+    "Allowed role ki extra permissions bhi dekho."
+  ],
+  "D035": [
+    "Policy requires named admin access and protected management traffic. Record A is encrypted but uses a shared account. What is missing?",
+    "Individual accountability",
+    "Evidence of encryption",
+    "Mark the transport column satisfied and the identity column missing. Assign separate managed identities and verify that logs attribute actions individually.",
+    "Encryption se operator ka naam prove nahi hota."
+  ],
+  "D036": [
+    "Two saved assessment runs list 12 and 7 findings. Coverage fell from ten assets to four. Is improvement established?",
+    "No, compare common assets first",
+    "Yes, five issues were fixed",
+    "Draw both scope lists and take their intersection. Compare the same finding IDs there. Treat the six unassessed assets as missing evidence.",
+    "Kam findings ka matlab hamesha kam risk nahi."
+  ],
+  "D037": [
+    "A report lists a severe advisory for a package whose edition is unknown. Which status is defensible?",
+    "Needs applicability review",
+    "Confirmed affected",
+    "Separate advisory seriousness from local applicability. Obtain edition, release and configuration evidence. Only confirm a match when all required conditions hold.",
+    "Severity aur applicability alag sawal hain."
+  ],
+  "D038": [
+    "Report A labels a finding by host name, B by stable ID. The owner maps both to S4 and the issue ID matches. How many current cases should be tracked?",
+    "One case with two observations",
+    "Two unrelated cases",
+    "Normalize host identity first and then compare issue and component. Preserve both source rows beneath one case. Separate different affected components if they later appear.",
+    "Ek hi finding ke multiple observations rakho."
+  ],
+  "D039": [
+    "Three published vulnerabilities share one missing authorization pattern. Which record groups the common design lesson?",
+    "A weakness category",
+    "One of the three product records",
+    "List the distinct instances and map them to a shared weakness. Use the grouping to suggest a design review while preserving separate product remediation dates.",
+    "CVE instance hai, CWE weakness ki category."
+  ],
+  "D040": [
+    "An internal archive scores 9.0 and a public essential portal scores 8.0. Policy prioritizes confirmed public essential services. Which goes first?",
+    "The portal",
+    "The archive",
+    "Apply the local priority rule before using technical scores as a tie breaker. Record both scores and why the service context changes the order.",
+    "Score ke saath business impact dekho."
+  ],
+  "D041": [
+    "A finding requires feature F enabled. Owner evidence proves F is disabled on build 7. What conclusion is justified?",
+    "The stated condition is absent on build 7",
+    "All future builds are safe",
+    "Write the necessary condition and compare it with the dated configuration. Bound the conclusion to build 7 and schedule a check after feature changes.",
+    "Ek build ka result future guarantee nahi."
+  ],
+  "D042": [
+    "The repair ticket is closed but the retest tested a different asset. What is the original finding’s state?",
+    "Awaiting valid retest",
+    "Verified resolved",
+    "Match asset, control and observation date in order. A mismatched asset invalidates the comparison. Request the same positive and negative checks on the intended asset.",
+    "Retest ka asset ID zaroor milao."
+  ],
+  "D043": [
+    "A summary says urgent with no owner or deadline. Which addition makes it actionable?",
+    "Responsible team and target date",
+    "A larger screenshot",
+    "Translate the risk into a corrective action, name its owner and agree on a date. Add a measurable acceptance check so closure can be verified.",
+    "Report mein kaun aur kab likho."
+  ],
+  "D044": [
+    "Input has 9 rows. The parser reports 6 accepted and 2 rejected with no duplicates. Is processing accounted for?",
+    "One row is unexplained",
+    "Every row is accounted for",
+    "Add accepted and rejected counts before comparing with input. The gap is one. Check empty lines, headers and error paths using the saved fixture.",
+    "Har input row ka hisaab rakho."
+  ],
+  "D045": [
+    "Register permits A and B. A has a confirmed production issue, B lacks edition details and C is outside scope. What should lead the report?",
+    "A for action and B for validation",
+    "All three as confirmed",
+    "Draw a scope boundary around A and B, then mark their confidence separately. Exclude C. Submit the action owner for A and the missing evidence request for B.",
+    "Scope, confidence aur action teen alag columns hain."
+  ]
+}

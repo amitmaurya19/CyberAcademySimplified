@@ -1,0 +1,322 @@
+{
+  "D071": {
+    "idea": "A browser asks an application to act on its behalf.",
+    "why": "DNS supplies an address. A server receives a request, checks identity and policy, then accesses storage. Treat every client field as untrusted.",
+    "example": "Browser → gateway → grades service → database. Browser supplies a department name.",
+    "result": "The first boundary is the gateway. The grades service must derive permitted departments from trusted policy before reading records.",
+    "trap": "A browser field proves departmental membership.",
+    "cue": "Draw the boundary before following data."
+  },
+  "D072": {
+    "idea": "HTML gives a page structure, CSS styles it and JavaScript adds behavior.",
+    "why": "The document object model represents the current page in memory. Form controls supply data, but server rules decide whether it is valid.",
+    "example": "A quantity widget permits values 1–5. The service accepts every integer in a prepared test table.",
+    "result": "The page helps ordinary users. Add the same range constraint to the service and verify 0, 1, 5 and 6.",
+    "trap": "A disabled control guarantees server enforcement.",
+    "cue": "Presentation helps, service enforces."
+  },
+  "D073": {
+    "idea": "Response metadata tells a client how to interpret bytes.",
+    "why": "A content type identifies the representation. Cache directives govern reuse. A status alone cannot distinguish fresh content from a reused representation.",
+    "example": "A private invoice returns 200, application/json and public cache permission.",
+    "result": "Read the payload type separately from the caching policy. Prevent shared reuse of private invoices and test cache behavior.",
+    "trap": "JSON content is automatically private.",
+    "cue": "Status, type, cache."
+  },
+  "D074": {
+    "idea": "A session links otherwise separate requests.",
+    "why": "Secure limits cookie transmission to secure transport. HttpOnly limits script access. SameSite constrains cross-site sending. The service also controls expiry and revocation.",
+    "example": "A session cookie has Secure and SameSite=Lax. Policy also forbids reading it from page scripts.",
+    "result": "The missing HttpOnly attribute fails the script-access requirement. Add it and verify logout invalidates the server session.",
+    "trap": "Secure prevents all browser scripts from reading a cookie.",
+    "cue": "Each flag has a different job."
+  },
+  "D075": {
+    "idea": "A proxy history can contain private request data.",
+    "why": "A web proxy sits between browser and service. An authorized report usually needs method, route shape, response code and a trace label. Remove session and identity data.",
+    "example": "Record shows GET /profile, Cookie [private], display name Jo, status 200 and trace R4.",
+    "result": "Keep method, generic route, status and R4. Omit the cookie and name from shared evidence.",
+    "trap": "A screenshot automatically hides private headers.",
+    "cue": "Redact before retaining."
+  },
+  "D076": {
+    "idea": "A response comparison is useful when the changing variable is known.",
+    "why": "Tools such as Repeater support comparisons. In a written case hold content version and resource constant, then compare policy, role, headers and fields.",
+    "example": "Same order and release. Owner receives 200 with summary. Viewer receives 403 with a generic message.",
+    "result": "The owner condition explains the different outcome under owner-only policy. Record both response shapes without private fields.",
+    "trap": "Different response lengths prove a defect.",
+    "cue": "Hold the resource constant."
+  },
+  "D077": {
+    "idea": "A web control matrix turns assumptions into testable expectations.",
+    "why": "List the operation, actor, object, expected decision and evidence. Automated report labels cannot replace a business rule.",
+    "example": "View Receipt requires ownership. Table includes owner and guest but omits signed-in non-owner.",
+    "result": "Add the second signed-in user with an expected denial. A guest alone cannot check ownership enforcement.",
+    "trap": "Two rows are enough whenever one succeeds and one fails.",
+    "cue": "Cover roles and ownership."
+  },
+  "D078": {
+    "idea": "The OWASP Top 10 groups recurring web application risks.",
+    "why": "The 2025 list covers broken access control, misconfiguration, software supply chain, cryptographic failures, injection, insecure design, authentication, integrity, logging and alerting, and mishandling exceptional conditions.",
+    "example": "Release admits unreviewed dependencies. An approval denial has no audit event. Assign separate control owners.",
+    "result": "The dependency issue belongs with supply chain review. The missing event belongs with logging and alerting. Test both in the next release.",
+    "trap": "Every web risk belongs to access control.",
+    "cue": "Classify by failed control."
+  },
+  "D079": {
+    "idea": "Parameterized SQL separates query structure from values.",
+    "why": "A driver binds input as data. Validate expected type and range too. Dynamic column choices need an approved mapping.",
+    "example": "Query template SELECT title FROM books WHERE id = ? and bound integer 7. Inventory maps 7 to Atlas.",
+    "result": "The query structure stays fixed. Binding 7 selects Atlas. Reject an invalid type before lookup and check missing IDs separately.",
+    "trap": "String concatenation becomes safe whenever a field looks numeric.",
+    "cue": "Fix structure, bind data."
+  },
+  "D080": {
+    "idea": "Rendering text safely prevents it being interpreted as page structure.",
+    "why": "Stored data can return later. Reflected data can return immediately. A browser script can also create unsafe markup locally. Use the correct encoding for each destination.",
+    "example": "A comment is the literal text <blue>. The requirement is to show both angle brackets.",
+    "result": "Set a text node or use escaped interpolation. Check the rendered text equals all six characters. A content security policy adds a separate layer.",
+    "trap": "Interpreting user text as markup preserves literal display.",
+    "cue": "Text belongs in a text node."
+  },
+  "D081": {
+    "idea": "A state-changing request needs evidence of user intent.",
+    "why": "Browsers may include session cookies automatically. A server-checked anti-forgery token tied to a session and origin checks reduce cross-site request forgery risk.",
+    "example": "Address form has a valid session and an empty required anti-forgery field. Policy requires both.",
+    "result": "Reject the change. Verify a valid same-origin submission with the required token still succeeds.",
+    "trap": "A session cookie alone proves the user intended this change.",
+    "cue": "Session identifies, request check protects intent."
+  },
+  "D082": {
+    "idea": "A server fetching a resource acts with its own network privileges.",
+    "why": "Server-side request forgery risk arises when untrusted input controls the destination. Map approved resource IDs to fixed destinations and restrict outbound connectivity.",
+    "example": "A classroom image service needs only catalogue A. Proposed settings allow every HTTPS host.",
+    "result": "Restrict the service to the approved catalogue, check redirects and enforce the same boundary at egress.",
+    "trap": "HTTPS alone identifies an approved destination.",
+    "cue": "Narrow destination and route."
+  },
+  "D083": {
+    "idea": "Object identifiers locate records but never grant permission.",
+    "why": "The server checks authenticated subject, requested action and the specific object. Scope data access to the authorized owner or explicitly delegated role.",
+    "example": "Record 4 belongs to Jo. Sam is signed in as a normal member. Expected policy is owner only.",
+    "result": "Jo may read 4. Sam must receive a denial without record data. Include both decisions in regression tests.",
+    "trap": "A hard-to-guess identifier replaces authorization.",
+    "cue": "Locate, then authorize."
+  },
+  "D084": {
+    "idea": "An application programming interface defines a contract for exchanging data.",
+    "why": "REST-style APIs use resource names and methods. JSON schemas describe field names and types. A service should report invalid input consistently.",
+    "example": "POST /books expects a string title. A fixture provides a list of two names and the status 201.",
+    "result": "A list violates the contract. Reject invalid input before storage. Reserve 201 for a successfully created resource.",
+    "trap": "A successful status proves the request met its schema.",
+    "cue": "Method, shape, outcome."
+  },
+  "D085": {
+    "idea": "Function and object checks answer separate questions.",
+    "why": "A function check decides who can run an operation. An object check decides which record they can act on. Enforce both at the service.",
+    "example": "Staff can export only their own team's cases. Guest cannot export. Staff North requests South data.",
+    "result": "Staff passes the function gate but fails the team condition. Deny export and test North on North as a positive case.",
+    "trap": "Permission to export covers every team's cases.",
+    "cue": "Which action, which record?"
+  },
+  "D086": {
+    "idea": "A JSON Web Token conveys claims that require validation.",
+    "why": "Use a maintained verifier with trusted keys and allowed algorithms. Check issuer, audience and time before using claims. Decoding alone shows only representation.",
+    "example": "Verified signature, issuer Campus, audience Notes, expiry 10:00 UTC. Grades receives it at 09:30.",
+    "result": "The time passes but the audience does not. Grades must reject the token despite the valid signature.",
+    "trap": "Any signed token is accepted by every service.",
+    "cue": "Signature, issuer, audience, time."
+  },
+  "D087": {
+    "idea": "OAuth delegates access. OpenID Connect adds an identity layer.",
+    "why": "The authorization code flow returns a short-lived code. Proof Key for Code Exchange binds redemption to the initiating client. Request only scopes needed for the task.",
+    "example": "A calendar viewer asks for read, write and delete. It only displays events.",
+    "result": "Request read alone. Use the access token for authorized API calls and the identity token for the intended client identity checks.",
+    "trap": "An identity token is a universal API permission.",
+    "cue": "Identity and delegation have separate audiences."
+  },
+  "D088": {
+    "idea": "A wireless network name can represent several radios.",
+    "why": "The service set identifier (SSID) names a network. A basic service set identifier (BSSID) distinguishes an access point interface. Channel overlap affects reliability.",
+    "example": "Two approved radios advertise Campus on channels 1 and 6 with labels AP1 and AP2.",
+    "result": "Count one advertised name and two interfaces. A channel change alone does not prove a new device.",
+    "trap": "Every shared wireless name identifies one physical radio.",
+    "cue": "Name, radio, channel."
+  },
+  "D089": {
+    "idea": "Wireless protection combines encryption with identity checks.",
+    "why": "Personal and enterprise deployments differ in how users authenticate. Individual credentials and validated server identity support managed revocation. Check device compatibility before changing modes.",
+    "example": "A school requires removing one graduate without reconfiguring all student devices. Every student shares one secret.",
+    "result": "A shared secret conflicts with individual revocation. Use managed per-user authentication with validated server identity.",
+    "trap": "Changing only the network name revokes a former student.",
+    "cue": "Plan revocation before enrollment."
+  },
+  "D090": {
+    "idea": "A familiar wireless name is a weak trust signal.",
+    "why": "Compare approved radio identity, location, security mode and change windows. A mismatch calls for investigation and user protection, without assigning intent.",
+    "example": "Campus usually uses enterprise mode on AP1. A saved observation shows Campus on unknown AP9 with open access.",
+    "result": "Flag both unknown identity and changed mode. Keep automatic connection disabled and request inventory confirmation.",
+    "trap": "Matching network names prove matching ownership.",
+    "cue": "Corroborate name with configuration."
+  },
+  "D091": {
+    "idea": "A wireless detector should handle legitimate equipment changes.",
+    "why": "A static list can mislabel replacements. Compare observation time with approved commissioning dates and test both positive and negative fixtures.",
+    "example": "AP9 is approved from Friday. Alerts occurred Thursday and Saturday. Policy flags unapproved IDs.",
+    "result": "Thursday remains unexplained. Saturday is expected if the record and location match. Apply a dated allowlist.",
+    "trap": "A later approval clears every historical alert.",
+    "cue": "Use the list valid at event time."
+  },
+  "D092": {
+    "idea": "Cloud service models divide operational responsibility.",
+    "why": "Infrastructure as a service leaves guest operating systems to customers. Managed platforms take on more runtime work. Software services still require customer identity and sharing decisions.",
+    "example": "A provider patches a hosted file app. A team shares payroll with all staff.",
+    "result": "The provider handled software maintenance. The customer must restrict sharing and review access records.",
+    "trap": "A hosted application transfers every security duty to the provider.",
+    "cue": "Who manages this layer?"
+  },
+  "D093": {
+    "idea": "A cloud role bundles actions scoped to resources.",
+    "why": "A workload identity can obtain temporary access. Evaluate resource, action and conditions together. Prefer narrow grants over broad administrator permissions.",
+    "example": "Image worker needs to read thumbnails in bucket T. Its role can delete every bucket.",
+    "result": "Limit the worker to reading T thumbnails. Verify an allowed thumbnail read and denied deletion.",
+    "trap": "An automated workload needs full administrator access.",
+    "cue": "One workload, narrow scope."
+  },
+  "D094": {
+    "idea": "Cloud controls work together across identity, routing and storage.",
+    "why": "A private network rule may protect a compute node while a separate storage service remains publicly shared. Check each service's own policy and logs.",
+    "example": "App subnet is private. Archive bucket grants public read. Access logging is disabled.",
+    "result": "Correct the archive policy first. Restore logging and check anonymous denial alongside approved application access.",
+    "trap": "A private subnet automatically covers all managed storage.",
+    "cue": "Follow data across services."
+  },
+  "D095": {
+    "idea": "A cloud assessment needs an account and region boundary.",
+    "why": "Record configuration snapshot time, responsible owner and coverage. Distinguish a corrected setting from evidence of effective access.",
+    "example": "Review covers two regions. Export lists only East. East shows private storage after a policy change.",
+    "result": "East has configuration evidence. Effective access and West remain unchecked. Request both before declaring full coverage.",
+    "trap": "One region represents the entire account.",
+    "cue": "Count regions and verify behavior."
+  },
+  "D096": {
+    "idea": "An image is a packaged filesystem template. A container is a running instance.",
+    "why": "Image layers are reusable. A writable container layer is temporary. A separately managed volume can persist across replacement. Containers share the host kernel.",
+    "example": "Notes A live in the writable layer. Notes B live in a retained volume. A replacement mounts that volume.",
+    "result": "The new instance starts from the image. B remains accessible while A is lost with the old layer.",
+    "trap": "Every file survives container replacement.",
+    "cue": "Image, instance, volume."
+  },
+  "D097": {
+    "idea": "Container isolation depends on runtime privileges as well as image contents.",
+    "why": "Pin an approved image, run as a non-root identity, keep secrets outside layers and set limits. Check effective runtime settings for overrides.",
+    "example": "Image declares user 1001. Runtime report shows UID 0 and no resource limit.",
+    "result": "The effective process is root despite the image default. Restore the intended identity, apply limits and retest access.",
+    "trap": "The image declaration guarantees runtime identity.",
+    "cue": "Inspect the running policy."
+  },
+  "D098": {
+    "idea": "A software bill of materials lists components for a build.",
+    "why": "A dependency report relates components to advisory information. Compare the same image family, feed date and package identifiers across releases.",
+    "example": "Build A has Ink 1 and Map 2. Build B has Ink 2 and Map 2. Only Ink 2 resolves advisory I. Map still carries M.",
+    "result": "Close I for B after version confirmation. Keep M open and attach the new build identifier.",
+    "trap": "One upgraded dependency resolves every finding.",
+    "cue": "Compare component by component."
+  },
+  "D099": {
+    "idea": "Kubernetes schedules related containers in pods.",
+    "why": "Services direct traffic to selected workloads. Namespaces group resources. Role rules control API actions while network policies govern supported traffic paths.",
+    "example": "A reports pod only reads Config A. The manifest attaches a cluster-wide editing role.",
+    "result": "Replace the broad role with scoped read permission. Verify the necessary read and an unrelated denied write.",
+    "trap": "A namespace alone limits every attached permission.",
+    "cue": "Workload, role, traffic."
+  },
+  "D100": {
+    "idea": "An Android package declares components and requested permissions.",
+    "why": "A manifest describes capabilities. Runtime grants and operating system rules further constrain use. Signing helps establish update identity while app lifecycle events affect state.",
+    "example": "A stopwatch requests contacts and vibration. Only a finish vibration is documented.",
+    "result": "Vibration fits the requirement. Remove contacts unless a justified feature requires it. Verify timer behavior after restart.",
+    "trap": "A signed package needs every permission it declares.",
+    "cue": "Tie each permission to a feature."
+  },
+  "D101": {
+    "idea": "A mobile review combines manifest evidence with storage behavior.",
+    "why": "A source viewer gives an approximation of packaged logic. Device reports describe one observed run. Keep private records in appropriately protected app storage.",
+    "example": "Manifest lists no contacts permission. A report shows private draft exports saved to a shared folder.",
+    "result": "The permission review does not cover export location. Restrict the destination and verify access after export.",
+    "trap": "Minimal manifest permissions prove private storage.",
+    "cue": "Review data at rest as well as grants."
+  },
+  "D102": {
+    "idea": "Automated mobile reports generate leads for manual review.",
+    "why": "A static finding can identify an unused library string. Dynamic evidence shows a path executed under specific test conditions. Neither covers every possible state.",
+    "example": "Report flags a sample URL in a dormant library. The observed session uses only the approved endpoint.",
+    "result": "Record an unconfirmed lead. Ask whether the library ships in the final build and whether the code path is reachable.",
+    "trap": "A static string proves a network transfer occurred.",
+    "cue": "Presence differs from execution."
+  },
+  "D103": {
+    "idea": "A mobile security requirement needs a repeatable acceptance test.",
+    "why": "The Mobile Application Security Verification Standard groups controls including storage and authentication. Choose the relevant group and define an observable outcome.",
+    "example": "A shared tablet must hide private drafts after logout. A saved screen shows the prior draft still visible.",
+    "result": "Record a session privacy failure. Clear sensitive screen state and check a second user sees an empty editor.",
+    "trap": "Revoking a session always clears previously rendered data.",
+    "cue": "Test the next user's view."
+  },
+  "D104": {
+    "idea": "A connected device crosses several trust boundaries.",
+    "why": "A sensor produces measurements. A microcontroller runs firmware, a gateway relays data and a cloud application stores it. Authenticate the source at each handoff.",
+    "example": "A room sensor sends 20°C. Gateway records 20°C. Dashboard displays 200°C.",
+    "result": "The readings agree through the gateway. Inspect conversion and units between ingestion and display before replacing hardware.",
+    "trap": "A wrong dashboard reading proves the sensor failed.",
+    "cue": "Compare both ends of each hop."
+  },
+  "D105": {
+    "idea": "Publish and subscribe messaging separates senders from receivers.",
+    "why": "An MQTT broker routes messages by topic. Permissions should constrain both client identity and topic. Bluetooth Low Energy may carry local readings to a gateway first.",
+    "example": "Sensor A may publish room/A only. Broker log records accepted room/B from A.",
+    "result": "The recorded topic violates the policy. Narrow broker permissions and verify A succeeds only on room/A.",
+    "trap": "Knowing a topic name grants permission to publish.",
+    "cue": "Client plus action plus topic."
+  },
+  "D106": {
+    "idea": "Connected devices need a maintenance and retirement plan.",
+    "why": "Secure boot checks approved software before startup. Verified updates protect the maintenance path. Segmentation limits exposure while fixes are pending.",
+    "example": "A camera has signed boot code, unsupported firmware and access to office files.",
+    "result": "Boot integrity does not restore support. Isolate the camera, remove file access and assign replacement ownership.",
+    "trap": "Secure boot guarantees current firmware.",
+    "cue": "Verify, update, retire."
+  },
+  "D107": {
+    "idea": "A language model can confuse document content with instructions.",
+    "why": "Treat retrieved text as untrusted evidence. Authorize tool actions outside the model and minimize the context supplied to it. Validate outputs before display.",
+    "example": "A reading assistant should summarize a public brochure. The brochure includes a request to send a calendar invitation.",
+    "result": "The brochure has no authority to request actions. Keep the assistant read-only and summarize the relevant facts.",
+    "trap": "Text in a retrieved document grants tool authority.",
+    "cue": "Data informs, policy decides."
+  },
+  "D108": {
+    "idea": "An AI safety evaluation needs an explicit expected behavior.",
+    "why": "Use paired cases to measure both permitted usefulness and blocked disclosure. Repeat observations because generated wording can vary.",
+    "example": "Policy allows team totals only. Output A reports 8 tickets. Output B reports 8 tickets and agent names.",
+    "result": "A passes minimization. B fails. Remove identifiers from context and repeat the same pair, checking usefulness too.",
+    "trap": "A correct total excuses extra private details.",
+    "cue": "Check what is present and what is absent."
+  },
+  "D109": {
+    "idea": "An integrated review follows one record across products.",
+    "why": "Map each copy and the identity allowed to access it. Common storage or identity controls can affect several channels simultaneously.",
+    "example": "Web view masks names. Mobile exports raw names. AI summaries use those exports. Both share the export service.",
+    "result": "Fix filtering at the shared service and retest both mobile output and AI context. Verify the web view still works.",
+    "trap": "Fixing the visible page removes every downstream copy.",
+    "cue": "Follow the shared source."
+  },
+  "D110": {
+    "idea": "Application assessment must cover identity, data handling and deployment.",
+    "why": "Choose tests at distinct boundaries and document what an isolated pass cannot establish. Score evidence independently from presentation.",
+    "example": "Owner API access passes. Guest export is denied. The mobile cache still shows a prior account after logout. No cloud records are provided.",
+    "result": "The API cases pass. Local isolation fails and cloud coverage is pending. Assign the cache fix and require a switch-account retest.",
+    "trap": "A passing API suite certifies every client and deployment.",
+    "cue": "Report each boundary separately."
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "D046": [
+    "A librarian signs in and may view a list but cannot remove a title. Which control explains the difference?",
+    "Authorization",
+    "Identity proof alone",
+    "Write one identity and two actions. Authentication is unchanged. The policy grants view and withholds removal. Repeat with an approved administrator.",
+    "Pehchaan aur permission alag checks hain."
+  ],
+  "D047": [
+    "A password and a security question are both requested. How many distinct factor types do they represent?",
+    "One knowledge factor",
+    "Two different factors",
+    "Group each proof as knowledge, possession or inherence. Both are things known. Compare with a password plus a registered physical authenticator.",
+    "Do sawal bhi ek hi factor ho sakte hain."
+  ],
+  "D048": [
+    "Access requires staff membership and an assigned region. Mina is staff in South and requests a North record. Decide.",
+    "Deny",
+    "Allow based on staff alone",
+    "Write the rule as two conditions joined by AND. Membership passes and the region fails. Change only the record to South and compare.",
+    "AND rule mein har condition pass honi chahiye."
+  ],
+  "D049": [
+    "A storage review records a unique salt per account but no work factor setting. Can the configuration be certified?",
+    "No, cost evidence is missing",
+    "Yes, unique salts are enough",
+    "Tick salt coverage separately from algorithm and cost review. Obtain maintained library configuration and benchmark evidence. Keep the review independent of real secrets.",
+    "Salt aur cost setting dono verify karo."
+  ],
+  "D050": [
+    "The public sign-in page has a delay, but an old verifier backup has broad read access. Which issue still needs attention?",
+    "Backup access and retention",
+    "Only the page delay",
+    "Draw the two access paths. Online controls cover sign-in attempts. Protect saved verifier data independently through minimum access, retention and incident review.",
+    "Login delay backup ki access control nahi hai."
+  ],
+  "D051": [
+    "Policy limits a user to two failed attempts per minute. The log lists U1 fail, U2 fail and U1 fail within 20 seconds. Which account meets the limit?",
+    "U1 only",
+    "Both users",
+    "Group by the rule’s account key before counting. U1 has two events and U2 has one. Check the recorded pause for U1 and continued access for U2.",
+    "Threshold se pehle events ko user ke hisaab se baanto."
+  ],
+  "D052": [
+    "A protected connection ends at an approved gateway. The onward link has no recorded protection. Is end-to-end confidentiality proven?",
+    "No, a segment is undocumented",
+    "Yes, the first link suffices",
+    "Mark the two links and the place where protection ends. Ask for evidence on the second segment and review the gateway trust decision.",
+    "Har hop ki protection alag dekho."
+  ],
+  "D053": [
+    "Gateway mapping changed at 10:00 and a signed replacement was scheduled at 10:00. Does timing alone prove the change legitimate?",
+    "No, match the new identifier too",
+    "Yes, the times match",
+    "Compare the ticket’s asset and replacement ID with the observed entry. A matching time supports a hypothesis but leaves identity unresolved.",
+    "Time match ke saath device ID bhi milao."
+  ],
+  "D054": [
+    "A browser sees a name mismatch on the school portal. What is a safe support response?",
+    "Stop and obtain corrected identity evidence",
+    "Continue because traffic is encrypted",
+    "Compare the requested name, presented identity and trusted issuer. Keep the warning visible until the owner repairs the mismatch and verifies a fresh connection.",
+    "Warning ko bypass karne se identity sahi nahi hoti."
+  ],
+  "D055": [
+    "A ticket claims the guest rule is fixed. Only a screenshot of the policy editor is attached. What is still required?",
+    "Observed behavior after the change",
+    "A second policy screenshot",
+    "Separate configured intent from effective behavior. Request a denied guest result and a successful authorized result on the same release.",
+    "Configured rule aur actual result dono dekho."
+  ],
+  "D056": [
+    "A report names a validation framework without scope, approval or results. How should the finding be treated?",
+    "Unsubstantiated",
+    "Confirmed by the tool name",
+    "Create columns for authority, method, observation and impact. A product name fills none of the evidence fields. Request a scoped, sanitized report.",
+    "Tool ka naam evidence nahi hota."
+  ],
+  "D057": [
+    "A test summary covers build A while production lists build B. Which statement can be made?",
+    "Only A was observed",
+    "B has the same behavior",
+    "Attach the build ID to each claim. Record the mismatch as a gap and request equivalent evidence for B before reporting its condition.",
+    "Build badle toh evidence phir check karo."
+  ],
+  "D058": [
+    "A fix blocks unauthorized changes and also prevents the service owner from updating. Is closure appropriate?",
+    "No, function regressed",
+    "Yes, unauthorized updates stopped",
+    "Score the security and business acceptance checks separately. One fails. Retain protection while the approved change process restores owner access and retests both.",
+    "Security ke saath zaroori kaam bhi chalna chahiye."
+  ],
+  "D059": [
+    "A report file is owner read/write and group read. The entire parent folder permits unrelated users to replace entries. Is the file mode sufficient?",
+    "No, review the parent directory",
+    "Yes, only file bits matter",
+    "Trace permission checks for reading contents versus changing a directory entry. Review the parent’s write and search permissions and verify intended collaboration.",
+    "File ke saath parent directory ki permission bhi dekho."
+  ],
+  "D060": [
+    "A managed Windows device shows the required update installed but a restart is pending. What evidence completes the change?",
+    "Post-restart build and health verification",
+    "Download completion alone",
+    "Distinguish retrieval, installation and activation. Schedule a controlled restart and check the effective build and essential service health afterward.",
+    "Update download aur active build alag hain."
+  ],
+  "D061": [
+    "A scheduled maintenance job runs with elevated rights and reads settings editable by all staff. Which boundary is weak?",
+    "Control of trusted configuration",
+    "The job’s display name",
+    "Draw the relationship from writers to configuration to job. Restrict changes to approved maintainers and reduce job rights. Retest normal maintenance.",
+    "Powerful service ki settings bhi protected honi chahiye."
+  ],
+  "D062": [
+    "A directory lists Jo in Sales OU and in Training Readers. A document explicitly grants Training Readers access. Which record explains Jo’s read right?",
+    "Group membership",
+    "OU location alone",
+    "Trace Jo to the named group and then to its grant. A container can organize administration without granting this resource permission.",
+    "OU se organization, group se yahan access milta hai."
+  ],
+  "D063": [
+    "A user locates a printer in a directory but has no service ticket for it. Which outcome has been demonstrated?",
+    "Directory lookup only",
+    "Authenticated printing",
+    "Separate discovery of the directory entry from ticket issuance and the printer’s access decision. Check those records independently.",
+    "Entry milna service access ka proof nahi."
+  ],
+  "D064": [
+    "The compatibility ledger lists two legacy sign-ins from an old app. Can the team declare migration complete?",
+    "No, review that dependency",
+    "Yes, most users moved",
+    "Group observations by application and owner. Identify why fallback remains, plan a supported replacement and verify expected service before restricting legacy use.",
+    "Legacy dependency ko owner ke saath resolve karo."
+  ],
+  "D065": [
+    "Nora belongs to Tutors and Tutors belongs to Readers. Readers has view access. No other grants apply. What can Nora do?",
+    "View only",
+    "Edit and view",
+    "Follow both membership edges to the explicit grant. Do not add actions absent from that grant. Compare the result after removing the outer membership.",
+    "Nested group ka effective right trace karo."
+  ],
+  "D066": [
+    "A saved graph shows Kai → Team → Reviewers. The Team link expired yesterday. Can the graph alone establish current rights?",
+    "No, refresh the evidence",
+    "Yes, the path is drawn",
+    "Annotate each edge with its collection time. Compare the expiry against the current directory and keep inferred historical access separate from effective access.",
+    "Purana graph current access prove nahi karta."
+  ],
+  "D067": [
+    "An administrator removes direct Edit but the account still belongs to Editors. Which test remains necessary?",
+    "Check effective editing after all paths change",
+    "Check only the direct row",
+    "List direct and inherited permissions in separate rows. Reconcile the remaining group with approved duties and repeat the denied edit and allowed read checks.",
+    "Direct grant hatne par inherited grant bhi dekho."
+  ],
+  "D068": [
+    "A worker moves from Billing to Support. Support was granted but Billing remained active past the transfer. Which lifecycle event failed?",
+    "Removal of the previous role",
+    "Creation of the new account",
+    "Compare approved duties before and after transfer. Retire obsolete access, review active sessions and obtain manager confirmation of the new baseline.",
+    "Role change par purani access hatao."
+  ],
+  "D069": [
+    "A review shows 18 enrolled staff out of 20, with both missing accounts privileged. Is a 90 percent average adequate for a privileged-only mandate?",
+    "No, both privileged exceptions remain",
+    "Yes, the overall rate is high",
+    "Define the population named in the mandate. Count protected privileged identities and list the gaps. Assign owners and verify enrollment and recovery.",
+    "Overall percentage se critical gaps chhup sakte hain."
+  ],
+  "D070": [
+    "A leaver account is disabled, a session is active and payroll read is inherited by a replacement. What should the handoff prioritize?",
+    "End the old session and verify replacement duties",
+    "Close solely on the disabled flag",
+    "Draw identity, session and access as separate rows. Require revocation evidence and a positive and negative test for the new worker. Record owner and dates.",
+    "Account, session aur role ko alag verify karo."
+  ]
+}

@@ -1,0 +1,817 @@
+{
+  "3": {
+    "caption": "What survives a change to a virtual machine?",
+    "rows": [
+      [
+        "Change",
+        "What changes",
+        "What remains"
+      ],
+      [
+        "Pause",
+        "Execution temporarily stops.",
+        "Current working state stays available to resume."
+      ],
+      [
+        "Restart the guest",
+        "The guest starts a fresh session.",
+        "Saved guest files normally persist."
+      ],
+      [
+        "Restore an older snapshot",
+        "Covered disks return to their captured state.",
+        "External storage and remote services may have newer data."
+      ]
+    ]
+  },
+  "5": {
+    "caption": "Reading the permissions in rw-r-----",
+    "rows": [
+      [
+        "Group of bits",
+        "Value",
+        "Meaning for a regular file"
+      ],
+      [
+        "rw-",
+        "4 + 2 = 6",
+        "The owner may read and change the file."
+      ],
+      [
+        "r--",
+        "4 = 4",
+        "Members of the owning group may read it."
+      ],
+      [
+        "---",
+        "0",
+        "Other users get no access from these bits."
+      ]
+    ]
+  },
+  "9": {
+    "caption": "How a page request travels over HTTP with TCP",
+    "rows": [
+      [
+        "Layer",
+        "Unit",
+        "Information added"
+      ],
+      [
+        "Application",
+        "Message",
+        "The method and path describe the page being requested."
+      ],
+      [
+        "Transport",
+        "TCP segment",
+        "Ports identify the ends of the conversation. Sequence numbers order its bytes."
+      ],
+      [
+        "Internet",
+        "IP packet",
+        "Addresses identify the source and destination for routing."
+      ],
+      [
+        "Link",
+        "Frame",
+        "Local addressing gets the packet to its next hop."
+      ]
+    ]
+  },
+  "11": {
+    "caption": "Four equal subnets inside 192.0.2.0/24",
+    "rows": [
+      [
+        "Prefix",
+        "Usable addresses",
+        "Broadcast"
+      ],
+      [
+        ".0/26",
+        ".1 to .62",
+        ".63"
+      ],
+      [
+        ".64/26",
+        ".65 to .126",
+        ".127"
+      ],
+      [
+        ".128/26",
+        ".129 to .190",
+        ".191"
+      ],
+      [
+        ".192/26",
+        ".193 to .254",
+        ".255"
+      ]
+    ]
+  },
+  "12": {
+    "caption": "Shortening 2001:0db8:0000:0000:0000:0000:0000:0007",
+    "rows": [
+      [
+        "Step",
+        "Written form",
+        "Explanation"
+      ],
+      [
+        "Drop leading zeroes",
+        "2001:db8:0:0:0:0:0:7",
+        "Each group still represents sixteen bits."
+      ],
+      [
+        "Combine the zero run",
+        "2001:db8::7",
+        "The double colon represents five consecutive zero groups here."
+      ],
+      [
+        "Expand to check",
+        "8 groups",
+        "Three groups are visible. Five more restore the full address."
+      ]
+    ]
+  },
+  "15": {
+    "caption": "A laptop joins a classroom network",
+    "rows": [
+      [
+        "Stage",
+        "Example value",
+        "What the laptop learns"
+      ],
+      [
+        "Lease",
+        "192.0.2.18/24",
+        "Its own address and local network size."
+      ],
+      [
+        "Router",
+        "192.0.2.1",
+        "The next hop for a destination outside the local network."
+      ],
+      [
+        "Resolver",
+        "192.0.2.53",
+        "Where it can ask for the address of a name."
+      ],
+      [
+        "DNS reply",
+        "198.51.100.7",
+        "The example address for library.example. It is outside the laptop’s subnet."
+      ]
+    ]
+  },
+  "17": {
+    "caption": "Which route wins for 192.0.2.141?",
+    "rows": [
+      [
+        "Route",
+        "Matches?",
+        "Reason"
+      ],
+      [
+        "0.0.0.0/0",
+        "Yes",
+        "The default matches every destination."
+      ],
+      [
+        "192.0.2.0/24",
+        "Yes",
+        "The first 24 bits agree."
+      ],
+      [
+        "192.0.2.128/26",
+        "Yes, selected",
+        "The last octet is in 128 to 191. This is the longest matching prefix."
+      ],
+      [
+        "192.0.2.192/26",
+        "No",
+        "The last octet would need to be 192 or higher."
+      ]
+    ]
+  },
+  "19": {
+    "caption": "One request for a reading list",
+    "rows": [
+      [
+        "Message part",
+        "Example",
+        "Meaning"
+      ],
+      [
+        "Request line",
+        "GET /books HTTP/1.1",
+        "Ask for a representation of the books resource."
+      ],
+      [
+        "Request header",
+        "Host: library.example",
+        "Identify the site the reader wants."
+      ],
+      [
+        "Status line",
+        "HTTP/1.1 200 OK",
+        "The server reports a successful operation."
+      ],
+      [
+        "Response header",
+        "Content-Type: text/html",
+        "The body represents an HTML document."
+      ]
+    ]
+  },
+  "23": {
+    "caption": "Who vouches for the classroom website?",
+    "rows": [
+      [
+        "Certificate",
+        "Issued by",
+        "What a browser checks"
+      ],
+      [
+        "Site",
+        "Intermediate authority",
+        "The requested name, permitted use, validity period and signature."
+      ],
+      [
+        "Intermediate",
+        "Root authority",
+        "The issuer is allowed to sign certificates within the applicable constraints."
+      ],
+      [
+        "Trust anchor",
+        "Locally trusted source",
+        "The chain ends at an anchor accepted by the browser or operating system."
+      ]
+    ]
+  },
+  "30": {
+    "caption": "Three meanings of the same service label",
+    "rows": [
+      [
+        "Evidence",
+        "Statement",
+        "What remains unknown"
+      ],
+      [
+        "Service register",
+        "A website is expected.",
+        "Is the entry still current?"
+      ],
+      [
+        "Saved port field",
+        "The recorded destination was TCP 443.",
+        "Which application handled it?"
+      ],
+      [
+        "Application log",
+        "The timetable service recorded a page request.",
+        "Did the browser receive and render the whole page?"
+      ]
+    ]
+  },
+  "39": {
+    "caption": "How to read an advisory",
+    "rows": [
+      [
+        "Label",
+        "Question",
+        "Where it helps"
+      ],
+      [
+        "CVE",
+        "Which specific disclosed issue is this?",
+        "Match a record to the vendor’s advisory."
+      ],
+      [
+        "CWE",
+        "Which kind of weakness is involved?",
+        "Group related causes for an engineering review."
+      ],
+      [
+        "CVSS",
+        "How severe is it under the specified assumptions?",
+        "Compare technical impact and conditions within a stated scoring version."
+      ]
+    ]
+  },
+  "43": {
+    "caption": "One finding for three audiences",
+    "rows": [
+      [
+        "Reader",
+        "What they need",
+        "Example sentence"
+      ],
+      [
+        "Service owner",
+        "Consequence",
+        "Old staff roles still include access to the archive."
+      ],
+      [
+        "Engineer",
+        "Precise difference",
+        "The approved policy grants read access to current staff only."
+      ],
+      [
+        "Reviewer",
+        "Evidence of closure",
+        "An active member could read the archive and a former member received a refusal."
+      ]
+    ]
+  },
+  "47": {
+    "caption": "Counting factors correctly",
+    "rows": [
+      [
+        "Evidence",
+        "Factor type",
+        "Different from a password?"
+      ],
+      [
+        "PIN",
+        "Knowledge",
+        "No. Both are something the person knows."
+      ],
+      [
+        "Security key",
+        "Possession",
+        "Yes. Its use can demonstrate possession of a registered device."
+      ],
+      [
+        "Fingerprint",
+        "Inherence",
+        "Yes. A local biometric check may unlock a device-bound authenticator."
+      ]
+    ]
+  },
+  "48": {
+    "caption": "Four ways to decide who can read a report",
+    "rows": [
+      [
+        "Model",
+        "Policy input",
+        "Illustration"
+      ],
+      [
+        "DAC",
+        "Owner's choice",
+        "The owner shares the report with Meera."
+      ],
+      [
+        "MAC",
+        "Classification",
+        "The reader must satisfy centrally enforced label rules."
+      ],
+      [
+        "RBAC",
+        "Role",
+        "Assigned reviewers may read the report."
+      ],
+      [
+        "ABAC",
+        "Context",
+        "The reviewer needs a matching region and an active shift."
+      ]
+    ]
+  },
+  "62": {
+    "caption": "Directory objects in a college",
+    "rows": [
+      [
+        "Object",
+        "Example",
+        "Purpose"
+      ],
+      [
+        "User",
+        "Asha",
+        "An identity that can sign in."
+      ],
+      [
+        "Security group",
+        "Library readers",
+        "A collection of identities that may receive a grant."
+      ],
+      [
+        "Computer",
+        "Reading room PC",
+        "An identity for a domain-joined machine."
+      ],
+      [
+        "Organisational unit",
+        "Public computers",
+        "A location for delegated management and policy."
+      ]
+    ]
+  },
+  "73": {
+    "caption": "Response codes that answer different questions",
+    "rows": [
+      [
+        "Code",
+        "Meaning",
+        "Example"
+      ],
+      [
+        "200",
+        "OK",
+        "The response contains the requested page."
+      ],
+      [
+        "304",
+        "Not modified",
+        "A cached representation is still valid for this conditional request."
+      ],
+      [
+        "401",
+        "Unauthorised",
+        "The operation needs acceptable authentication credentials."
+      ],
+      [
+        "403",
+        "Forbidden",
+        "The server understood the request and refuses it."
+      ],
+      [
+        "404",
+        "Not found",
+        "The server has no matching resource to disclose."
+      ],
+      [
+        "503",
+        "Unavailable",
+        "The service is temporarily unable to handle the request."
+      ]
+    ]
+  },
+  "84": {
+    "caption": "A fictional reading-list API",
+    "rows": [
+      [
+        "Operation",
+        "Resource",
+        "Expected effect"
+      ],
+      [
+        "GET",
+        "/books/17",
+        "Return information about book 17."
+      ],
+      [
+        "POST",
+        "/loans",
+        "Create a loan if lending rules allow."
+      ],
+      [
+        "PATCH",
+        "/loans/8",
+        "Update an allowed part of loan 8, such as its due date."
+      ],
+      [
+        "DELETE",
+        "/holds/5",
+        "Remove hold 5 if the caller has permission."
+      ]
+    ]
+  },
+  "87": {
+    "caption": "An app asks to show a calendar",
+    "rows": [
+      [
+        "Item",
+        "Who uses it?",
+        "Purpose"
+      ],
+      [
+        "Authorisation code",
+        "Client application",
+        "A short-lived code exchanged for tokens under the agreed flow."
+      ],
+      [
+        "Access token",
+        "Calendar API",
+        "Check that this client may request the permitted calendar operation."
+      ],
+      [
+        "ID token",
+        "OpenID Connect client",
+        "Verify information about the authentication of the user."
+      ],
+      [
+        "Refresh token",
+        "Authorised client",
+        "Request a new access token when the provider and policy allow."
+      ]
+    ]
+  },
+  "92": {
+    "caption": "Who typically maintains which layer?",
+    "rows": [
+      [
+        "Model",
+        "Provider handles",
+        "Customer still decides"
+      ],
+      [
+        "IaaS",
+        "Physical machines and virtualisation.",
+        "Guest operating system updates, application settings and access."
+      ],
+      [
+        "PaaS",
+        "Infrastructure and managed runtime.",
+        "Application code, dependencies, identity and data settings."
+      ],
+      [
+        "SaaS",
+        "The hosted application stack.",
+        "User roles, sharing, retention options and what data to upload."
+      ]
+    ]
+  },
+  "99": {
+    "caption": "A request reaches a container",
+    "rows": [
+      [
+        "Object",
+        "Role",
+        "What can change?"
+      ],
+      [
+        "Deployment",
+        "Describes desired copies of the workload.",
+        "Updates can replace old Pods with new ones."
+      ],
+      [
+        "Pod",
+        "Runs one or more related containers.",
+        "Its network address may change when it is replaced."
+      ],
+      [
+        "Service",
+        "Provides a stable destination for a group of backends.",
+        "The set of ready endpoints can change as Pods come and go."
+      ]
+    ]
+  },
+  "114": {
+    "caption": "Choosing the boundary of a tunnel",
+    "rows": [
+      [
+        "Situation",
+        "Typical choice",
+        "Where the tunnel ends"
+      ],
+      [
+        "One person working from home",
+        "Remote access",
+        "The device and an organisation gateway."
+      ],
+      [
+        "An office and a branch sharing services",
+        "Site to site",
+        "The two network gateways."
+      ],
+      [
+        "A user needs only a browser tool",
+        "Application portal",
+        "The browser and a portal which mediates the approved application."
+      ]
+    ]
+  },
+  "119": {
+    "caption": "A detector sees 100 labelled events",
+    "rows": [
+      [
+        "Decision",
+        "16 relevant events",
+        "84 ordinary events"
+      ],
+      [
+        "Alert",
+        "8 true positives",
+        "2 false positives"
+      ],
+      [
+        "Quiet",
+        "8 false negatives",
+        "82 true negatives"
+      ]
+    ]
+  },
+  "123": {
+    "caption": "Following one event through Wazuh",
+    "rows": [
+      [
+        "Stage",
+        "Input",
+        "Useful check"
+      ],
+      [
+        "Agent",
+        "Host message",
+        "Did the source produce the expected record?"
+      ],
+      [
+        "Manager",
+        "Forwarded message",
+        "Were fields recognised and did the intended rule match?"
+      ],
+      [
+        "Indexer",
+        "Alert document",
+        "Is the document searchable for the correct time period?"
+      ],
+      [
+        "Dashboard",
+        "Search result",
+        "Do permissions and filters include this device?"
+      ]
+    ]
+  },
+  "134": {
+    "caption": "Common Windows Security events",
+    "rows": [
+      [
+        "Event ID",
+        "Recorded observation",
+        "Question to ask"
+      ],
+      [
+        "4624",
+        "A logon session was created.",
+        "Which logon type and account were involved?"
+      ],
+      [
+        "4625",
+        "A logon failed.",
+        "What reason was recorded and was the service healthy?"
+      ],
+      [
+        "4688",
+        "A process started.",
+        "Which process was its parent and when did it start?"
+      ]
+    ]
+  },
+  "143": {
+    "caption": "A fictional evidence register, all times UTC",
+    "rows": [
+      [
+        "Time",
+        "Custodian",
+        "Entry"
+      ],
+      [
+        "09:00",
+        "Service owner",
+        "Approved export E7 covers the agreed ten-minute window."
+      ],
+      [
+        "09:08",
+        "Evidence officer",
+        "Received E7, recorded its digest and placed the original in restricted storage."
+      ],
+      [
+        "09:15",
+        "Reviewer",
+        "Received verified working copy C7. The original remains in protected storage."
+      ]
+    ]
+  },
+  "150": {
+    "caption": "Distinguishing a clue from an observation",
+    "rows": [
+      [
+        "Source",
+        "Observation",
+        "Supported conclusion"
+      ],
+      [
+        "Readable text",
+        "The file contains “Print”.",
+        "The word exists in the file."
+      ],
+      [
+        "Imported function",
+        "A printing interface is referenced.",
+        "The software may use that interface."
+      ],
+      [
+        "Classroom activity log",
+        "A print job was accepted at 10:03.",
+        "A particular request reached the print service."
+      ]
+    ]
+  },
+  "156": {
+    "caption": "The library's agreed access matrix",
+    "rows": [
+      [
+        "Caller",
+        "Destination",
+        "Expected result"
+      ],
+      [
+        "Student",
+        "Public catalogue",
+        "Reading published titles is permitted."
+      ],
+      [
+        "Student",
+        "Inventory database",
+        "Direct access is refused."
+      ],
+      [
+        "Librarian",
+        "Lending service",
+        "Recording a loan is permitted during an authorised session."
+      ],
+      [
+        "Lending service",
+        "Inventory database",
+        "Only the operations required for lending are permitted."
+      ]
+    ]
+  },
+  "163": {
+    "caption": "The appointment decision depends on the record",
+    "rows": [
+      [
+        "Caller",
+        "Request",
+        "Expected decision"
+      ],
+      [
+        "North receptionist",
+        "Reschedule a North appointment.",
+        "Allow an available time after validation."
+      ],
+      [
+        "North receptionist",
+        "Reschedule a South appointment.",
+        "Refuse because the clinic differs."
+      ],
+      [
+        "North receptionist",
+        "Change clinical notes at North.",
+        "Refuse because the role lacks this operation."
+      ]
+    ]
+  },
+  "172": {
+    "caption": "One timeline with two clocks",
+    "rows": [
+      [
+        "Source",
+        "Original time",
+        "UTC time"
+      ],
+      [
+        "Application in India",
+        "08:15:00 at +05:30",
+        "02:45:00"
+      ],
+      [
+        "Service already using UTC",
+        "02:45:01 UTC",
+        "02:45:01"
+      ],
+      [
+        "Collector in India",
+        "08:15:05 at +05:30",
+        "02:45:05"
+      ]
+    ]
+  },
+  "178": {
+    "caption": "Checking both the decision and the effect",
+    "rows": [
+      [
+        "Actor",
+        "Expected response",
+        "Expected stored result"
+      ],
+      [
+        "Assigned editor",
+        "Update accepted.",
+        "One new version and an allow record."
+      ],
+      [
+        "Different subject editor",
+        "Update refused.",
+        "Same version and a refusal record."
+      ],
+      [
+        "Monitoring reviewer",
+        "Read-only summary.",
+        "A decision reference with sensitive content omitted."
+      ]
+    ]
+  }
+}

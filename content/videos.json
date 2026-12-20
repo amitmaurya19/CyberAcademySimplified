@@ -1,0 +1,3037 @@
+[
+  {
+    "id": "SBcDGb9l6yo",
+    "title": "The CIA Triad - CompTIA Security+ SY0-701 - 1.2",
+    "duration": "PT5M17S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/the-cia-triad-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=SBcDGb9l6yo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The privacy, record accuracy and uptime examples make the three effects easy to distinguish in a single file.",
+    "topics": [
+      "Computer & security basics"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "IhcZqUs1IF8",
+    "title": "Operating Systems Overview - CompTIA A+ 220-1202 - 1.1",
+    "duration": "PT12M59S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/operating-systems-overview-220-1202/",
+    "url": "https://www.youtube.com/watch?v=IhcZqUs1IF8",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Comparing the desktop systems and Linux distributions gives context for identifying the kernel’s role.",
+    "topics": [
+      "Operating systems"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "t2JrPrzRDLA",
+    "title": "Virtualization Vulnerabilities - CompTIA Security+ SY0-701 - 2.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/virtualization-vulnerabilities-sy0-701/",
+    "duration": "PT5M29S",
+    "url": "https://www.youtube.com/watch?v=t2JrPrzRDLA",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use the shared-memory example to see why a guest allocation must leave resources for the host.",
+    "topics": [
+      "Virtualization"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "ig0X_dR68Ac",
+    "title": "Linux Commands Part 1 - CompTIA A+ 220-1202 - 1.9",
+    "duration": "PT35M31S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/linux-commands-part-1-220-1202/",
+    "url": "https://www.youtube.com/watch?v=ig0X_dR68Ac",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Focus on the working-directory and listing demonstration, then pause to reconstruct the relative path.",
+    "topics": [
+      "Linux navigation"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "ig0X_dR68Ac",
+    "title": "Linux Commands Part 1 - CompTIA A+ 220-1202 - 1.9",
+    "duration": "PT35M31S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/linux-commands-part-1-220-1202/",
+    "url": "https://www.youtube.com/watch?v=ig0X_dR68Ac",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The long directory listing connects the owner and group columns to the permission exercise.",
+    "topics": [
+      "Linux access controls"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "nJKUP1twjbY",
+    "title": "Scripting Languages - CompTIA A+ 220-1202 - 4.8",
+    "duration": "PT6M00S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/scripting-languages-220-1202/",
+    "url": "https://www.youtube.com/watch?v=nJKUP1twjbY",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The comparison of shell scripts and other automation formats puts the inventory loop in context.",
+    "topics": [
+      "Shell scripting & tooling"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "iqjj4ZSPV08",
+    "title": "Networking Devices - CompTIA Network+ N10-009 - 1.2",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/networking-devices-n10-009/",
+    "duration": "PT14M31S",
+    "url": "https://www.youtube.com/watch?v=iqjj4ZSPV08",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The separate jobs of switches and routers help you predict whether a local print request leaves its segment.",
+    "topics": [
+      "Networking fundamentals"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "AYgXr1dynKU",
+    "title": "Understanding the OSI Model - CompTIA Network+ N10-009 - 1.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/understanding-the-osi-model-n10-009/",
+    "duration": "PT13M51S",
+    "url": "https://www.youtube.com/watch?v=AYgXr1dynKU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Layer-specific troubleshooting examples give each wrapper a practical purpose.",
+    "topics": [
+      "OSI model"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "ueth6WvFVMU",
+    "title": "Introduction to IP - CompTIA Network+ N10-009 - 1.4",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/introduction-to-ip-n10-009/",
+    "duration": "PT14M10S",
+    "url": "https://www.youtube.com/watch?v=ueth6WvFVMU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The packet breakdown shows where the transport header sits inside an IP packet.",
+    "topics": [
+      "TCP/IP model"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "94dcHJfEAIo",
+    "title": "Binary Math - CompTIA Network+ N10-009 - 1.7",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/binary-math-n10-009/",
+    "duration": "PT9M15S",
+    "url": "https://www.youtube.com/watch?v=94dcHJfEAIo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "An eight-position conversion chart demonstrates both directions before the interactive bit exercise.",
+    "topics": [
+      "IPv4 addressing"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "cYQOMifDlKI",
+    "title": "Calculating IPv4 Subnets and Hosts - CompTIA Network+ N10-009 - 1.7",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/calculating-ipv4-subnets-and-hosts-n10-009/",
+    "duration": "PT9M46S",
+    "url": "https://www.youtube.com/watch?v=cYQOMifDlKI",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The split between fixed and variable bits explains why each /26 block contains 64 addresses.",
+    "topics": [
+      "Subnetting & CIDR"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "CpLznUxkzg8",
+    "title": "IPv6 Addressing - CompTIA Network+ N10-009 - 1.8",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv6-addressing-n10-009/",
+    "duration": "PT13M50S",
+    "url": "https://www.youtube.com/watch?v=CpLznUxkzg8",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The stepwise removal of leading zeros and repeated groups makes the expansion exercise reversible.",
+    "topics": [
+      "IPv6"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "uwoD5YsGACg",
+    "title": "TCP vs UDP Comparison",
+    "channel": "PowerCert Animated Videos",
+    "source": "https://www.rfc-editor.org/rfc/rfc9293",
+    "reason": "Its side-by-side comparison introduces transport choices before the sequence-number exercise.",
+    "url": "https://www.youtube.com/watch?v=uwoD5YsGACg",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "TCP and UDP"
+    ]
+  },
+  {
+    "id": "ueth6WvFVMU",
+    "title": "Introduction to IP - CompTIA Network+ N10-009 - 1.4",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/introduction-to-ip-n10-009/",
+    "duration": "PT14M10S",
+    "url": "https://www.youtube.com/watch?v=ueth6WvFVMU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Follow the room analogy to separate the job of the IP address from that of the destination port.",
+    "topics": [
+      "ARP and ICMP"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "S4s3vgm4h84",
+    "title": "An Overview of DNS - CompTIA Network+ N10-009 - 3.4",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/an-overview-of-dns-n10-009/",
+    "duration": "PT16M54S",
+    "url": "https://www.youtube.com/watch?v=S4s3vgm4h84",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The resolver examples distinguish local answers from a recursive DNS lookup. Use the written notes for DHCP.",
+    "topics": [
+      "DNS and DHCP"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "ATbzbST_OIw",
+    "title": "VLANs and Trunking - CompTIA Network+ N10-009 - 2.2",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vlans-and-trunking-n10-009/",
+    "duration": "PT12M29S",
+    "url": "https://www.youtube.com/watch?v=ATbzbST_OIw",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The two-switch VLAN example makes tags on a shared uplink easier to trace.",
+    "topics": [
+      "Switches and VLANs"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "23a6_qexTvs",
+    "title": "Static Routing - CompTIA Network+ N10-009 - 2.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/static-routing-n10-009/",
+    "duration": "PT7M21S",
+    "url": "https://www.youtube.com/watch?v=23a6_qexTvs",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Watch the router consult its table as a packet crosses between hosts, then apply the supplied prefixes.",
+    "topics": [
+      "Routing"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "UILwCNOC5EI",
+    "title": "Network Address Translation - CompTIA Network+ N10-009 - 2.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-address-translation-n10-009/",
+    "duration": "PT7M02S",
+    "url": "https://www.youtube.com/watch?v=UILwCNOC5EI",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "A traced source address change explains why the return mapping matters.",
+    "topics": [
+      "NAT and ports"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "XZyapIKV3Rw",
+    "title": "HTTP in detail - How the web works",
+    "channel": "TryHackMe",
+    "reason": "The request and response chapter follows a single exchange before introducing methods.",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110",
+    "url": "https://www.youtube.com/watch?v=XZyapIKV3Rw",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "HTTP fundamentals"
+    ],
+    "start": 135,
+    "end": 507
+  },
+  {
+    "id": "cLa94BZH_9s",
+    "title": "Certificates - CompTIA Security+ SY0-701",
+    "duration": "PT14M38S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/certificates-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=cLa94BZH_9s",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The certificate fields support the identity check in the mismatched-name example.",
+    "topics": [
+      "HTTPS and TLS"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "FHO8SdKighY",
+    "title": "Getting Started With Wireshark - Initial Setup",
+    "channel": "Chris Greer",
+    "reason": "The display filter example explains why visible frame counts change. Interface details may differ.",
+    "source": "https://www.wireshark.org/docs/wsug_html_chunked/",
+    "url": "https://www.youtube.com/watch?v=FHO8SdKighY",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "Packet analysis"
+    ]
+  },
+  {
+    "id": "EcGmQjl6XEo",
+    "title": "Hashing and Digital Signatures - CompTIA Security+ SY0-701",
+    "duration": "PT10M24S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/hashing-and-digital-signatures-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=EcGmQjl6XEo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The file-download comparison makes integrity checks concrete before the signed manifest case.",
+    "topics": [
+      "Cryptography"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "xHAMEF7-inQ",
+    "title": "Public Key Infrastructure - CompTIA Security+",
+    "duration": "PT9M08S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/public-key-infrastructure-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=xHAMEF7-inQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The key-pair explanation clarifies why trust in a public key matters to a certificate holder.",
+    "topics": [
+      "PKI and certificates"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "CEZyq-fBn3w",
+    "title": "Network Documentation - CompTIA Network+ N10-009 - 3.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-documentation-n10-009/",
+    "url": "https://www.youtube.com/watch?v=CEZyq-fBn3w",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The mapping example links logical design to a reproducible record of physical connections.",
+    "topics": [
+      "Foundation projects"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "p5NJ5Jt6oJo",
+    "title": "IPv4 Subnet Masks - CompTIA Network+ N10-009 - 1.7",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/ipv4-subnet-masks-n10-009/",
+    "duration": "PT9M00S",
+    "url": "https://www.youtube.com/watch?v=p5NJ5Jt6oJo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Follow how the mask separates the network part of an address from its host part. Apply the same idea to the example in this review.",
+    "topics": [
+      "Module 1 assessment"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "uo2Yw720mv4",
+    "title": "Audits and Assessments - CompTIA Security+ SY0-701 - 5.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/audits-and-assessments-sy0-701/",
+    "duration": "PT2M49S",
+    "url": "https://www.youtube.com/watch?v=uo2Yw720mv4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The contrast between internal and independent audits explains why authority needs documenting.",
+    "topics": [
+      "Assessment methodology"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "WGXrbAh0LUI",
+    "title": "Privacy - CompTIA Security+ SY0-701 - 5.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/privacy-sy0-701/",
+    "duration": "PT5M21S",
+    "url": "https://www.youtube.com/watch?v=WGXrbAh0LUI",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The distinction between controllers and processors gives context for collecting only necessary ownership data.",
+    "topics": [
+      "Public information and privacy"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "BJ2UMB4a04g",
+    "title": "Asset Management - CompTIA Security+ SY0-701 - 4.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/asset-management-sy0-701/",
+    "duration": "PT8M37S",
+    "url": "https://www.youtube.com/watch?v=BJ2UMB4a04g",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Hardware tracking fields help distinguish an identifier from a mutable device label.",
+    "topics": [
+      "Asset inventory workflows"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "CEZyq-fBn3w",
+    "title": "Network Documentation - CompTIA Network+ N10-009 - 3.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-documentation-n10-009/",
+    "url": "https://www.youtube.com/watch?v=CEZyq-fBn3w",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare the logical map with the address register and identify the fields needed to reconcile a report.",
+    "topics": [
+      "Reading Nmap reports"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "jX1pobYmZdE",
+    "title": "Common Ports - CompTIA Network+ N10-009 - 1.4",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/common-ports-n10-009/",
+    "duration": "PT20M22S",
+    "url": "https://www.youtube.com/watch?v=jX1pobYmZdE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The service-to-port examples help distinguish a likely convention from an observed application identity.",
+    "topics": [
+      "Interpreting service records"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "R9ojg881dLs",
+    "title": "Scripting and Automation - CompTIA Security+ SY0-701 - 4.7",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/scripting-and-automation-sy0-701/",
+    "duration": "PT8M20S",
+    "url": "https://www.youtube.com/watch?v=R9ojg881dLs",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The automation examples explain why a repeatable parser helps avoid inconsistent manual conversion.",
+    "topics": [
+      "Offline inventory reporting"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "dovuPm3dGhc",
+    "title": "Network Troubleshooting Methodology - CompTIA Network+ N10-009 - 5.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-troubleshooting-methodology-n10-009/",
+    "duration": "PT8M04S",
+    "url": "https://www.youtube.com/watch?v=dovuPm3dGhc",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The layered troubleshooting method helps separate a capture gap from a service outage.",
+    "topics": [
+      "Packet evidence and uncertainty"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "qAyVND44jaE",
+    "title": "DNS Records - CompTIA Network+ N10-009 - 3.4",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/dns-records-n10-009/",
+    "duration": "PT9M04S",
+    "url": "https://www.youtube.com/watch?v=qAyVND44jaE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "An alias example shows why service names can share an address and still have different owners.",
+    "topics": [
+      "DNS and web service inventory"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "9NAKCyOtFH0",
+    "title": "Secure Protocols - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/secure-protocols-sy0-701/",
+    "duration": "PT4M47S",
+    "url": "https://www.youtube.com/watch?v=9NAKCyOtFH0",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The distinction between clear and protected transport motivates the legacy file service review.",
+    "topics": [
+      "SMB and FTP access review"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "We5MkaEJOs0",
+    "title": "SNMP - CompTIA Network+ N10-009 - 3.2",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/snmp-n10-009/",
+    "duration": "PT8M58S",
+    "url": "https://www.youtube.com/watch?v=We5MkaEJOs0",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The version comparison and authentication discussion support the monitoring policy decision.",
+    "topics": [
+      "SSH and SNMP policy"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "BJ2UMB4a04g",
+    "title": "Asset Management - CompTIA Security+ SY0-701 - 4.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/asset-management-sy0-701/",
+    "duration": "PT8M37S",
+    "url": "https://www.youtube.com/watch?v=BJ2UMB4a04g",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Follow one device through acquisition and retirement to decide when an inventory entry needs updating.",
+    "topics": [
+      "OpenVAS and Greenbone"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "eyVy1gKCuAU",
+    "title": "Analyzing Vulnerabilities - CompTIA Security+ SY0-701 - 4.3",
+    "duration": "PT10M29S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/analyzing-vulnerabilities-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=eyVy1gKCuAU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The discussion of scoring versions helps explain disagreements between otherwise similar reports.",
+    "topics": [
+      "Understanding vulnerability reports"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "P9xakfmX70c",
+    "title": "Vulnerability Remediation - CompTIA Security+ SY0-701 - 4.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/vulnerability-remediation-sy0-701/",
+    "duration": "PT8M45S",
+    "url": "https://www.youtube.com/watch?v=P9xakfmX70c",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The patching trade-off helps separate mitigation choices from the vendor evidence required for confirmation.",
+    "topics": [
+      "Interpreting OpenVAS"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "eyVy1gKCuAU",
+    "title": "Analyzing Vulnerabilities - CompTIA Security+ SY0-701 - 4.3",
+    "duration": "PT10M29S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/analyzing-vulnerabilities-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=eyVy1gKCuAU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use the naming and scoring overview as background before separating weakness classes from specific records.",
+    "topics": [
+      "CVE and CWE"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "Ykx7t54y-oo",
+    "title": "Risk Analysis - CompTIA Security+ SY0-701 - 5.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/risk-analysis-sy0-701/",
+    "duration": "PT9M13S",
+    "url": "https://www.youtube.com/watch?v=Ykx7t54y-oo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Examples of probability and loss add business context to a technical severity score.",
+    "topics": [
+      "CVSS and prioritization"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "BWPJD9Eb9iE",
+    "title": "Secure Baselines - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/secure-baselines-sy0-701/",
+    "duration": "PT4M11S",
+    "url": "https://www.youtube.com/watch?v=BWPJD9Eb9iE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The baseline development example explains why a concrete reference is needed to validate a report.",
+    "topics": [
+      "Validation"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "P9xakfmX70c",
+    "title": "Vulnerability Remediation - CompTIA Security+ SY0-701 - 4.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/vulnerability-remediation-sy0-701/",
+    "duration": "PT8M45S",
+    "url": "https://www.youtube.com/watch?v=P9xakfmX70c",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The discussion of patching and compensating controls helps define what the post-change check must establish.",
+    "topics": [
+      "Remediation and retest"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "LVNSo06uPqM",
+    "title": "Document Types - CompTIA A+ 220-1202 - 4.1",
+    "duration": "PT7M29S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/document-types-220-1202/",
+    "url": "https://www.youtube.com/watch?v=LVNSo06uPqM",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Look for where a service commitment becomes a documented responsibility before writing a recommendation.",
+    "topics": [
+      "Reporting"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "R9ojg881dLs",
+    "title": "Scripting and Automation - CompTIA Security+ SY0-701 - 4.7",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/scripting-and-automation-sy0-701/",
+    "duration": "PT8M20S",
+    "url": "https://www.youtube.com/watch?v=R9ojg881dLs",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The example of replacing repeated manual tasks motivates the parser tests.",
+    "topics": [
+      "Inventory automation"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "uo2Yw720mv4",
+    "title": "Audits and Assessments - CompTIA Security+ SY0-701 - 5.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/audits-and-assessments-sy0-701/",
+    "duration": "PT2M49S",
+    "url": "https://www.youtube.com/watch?v=uo2Yw720mv4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The internal audit comparison supplies context for an independent scope-to-report review.",
+    "topics": [
+      "Module 2 assessment"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "AhaZtj5P2a8",
+    "title": "Authentication, Authorization, and Accounting - CompTIA Security+",
+    "duration": "PT9M03S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/authentication-authorization-and-accounting-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=AhaZtj5P2a8",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The separate authentication, authorization and accounting examples map directly to the logged denial.",
+    "topics": [
+      "Identity and access"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "MpIzA4fNWew",
+    "title": "Multifactor Authentication - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/multifactor-authentication-sy0-701/",
+    "duration": "PT4M29S",
+    "url": "https://www.youtube.com/watch?v=MpIzA4fNWew",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The hardware-token example illustrates how possession adds a different factor to knowledge.",
+    "topics": [
+      "Authentication mechanisms"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "9ANHcZwJfdQ",
+    "title": "Access Controls - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/access-controls-sy0-701/",
+    "duration": "PT7M49S",
+    "url": "https://www.youtube.com/watch?v=9ANHcZwJfdQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Comparing role and rule models helps explain why an expense approver may still be refused.",
+    "topics": [
+      "Access control models"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "EcGmQjl6XEo",
+    "title": "Hashing and Digital Signatures - CompTIA Security+ SY0-701",
+    "duration": "PT10M24S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/hashing-and-digital-signatures-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=EcGmQjl6XEo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Separate what integrity evidence can show from what a protected password verifier needs.",
+    "topics": [
+      "Password storage"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "MpIzA4fNWew",
+    "title": "Multifactor Authentication - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/multifactor-authentication-sy0-701/",
+    "duration": "PT4M29S",
+    "url": "https://www.youtube.com/watch?v=MpIzA4fNWew",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare possession of a security key with knowledge of a password when assessing an authentication policy.",
+    "topics": [
+      "Offline password risk"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "MpIzA4fNWew",
+    "title": "Multifactor Authentication - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/multifactor-authentication-sy0-701/",
+    "duration": "PT4M29S",
+    "url": "https://www.youtube.com/watch?v=MpIzA4fNWew",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare possession of a security key with knowledge of a password when assessing an authentication policy.",
+    "topics": [
+      "Login protection"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "M_Af6_8JTuo",
+    "title": "On-path Attacks - CompTIA Security+ SY0-701 - 2.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/on-path-attacks-sy0-701/",
+    "duration": "PT5M30S",
+    "url": "https://www.youtube.com/watch?v=M_Af6_8JTuo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Identify the trust assumption in local address resolution and explain why the gateway identity needs verification.",
+    "topics": [
+      "Man-in-the-middle concepts"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "QhLQ6J4satw",
+    "title": "Port Security - CompTIA Security+ SY0-701 - 3.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/port-security-sy0-701/",
+    "duration": "PT3M50S",
+    "url": "https://www.youtube.com/watch?v=QhLQ6J4satw",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Follow the network admission decision from device to authenticator and distinguish it from ongoing neighbor integrity.",
+    "topics": [
+      "ARP spoofing concepts"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "uU3e_ntg-3g",
+    "title": "Secure Communication - CompTIA Security+ SY0-701 - 3.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/secure-communication-sy0-701/",
+    "duration": "PT9M55S",
+    "url": "https://www.youtube.com/watch?v=uU3e_ntg-3g",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The tunnel endpoint diagrams show where protected transit begins and ends.",
+    "topics": [
+      "MITM countermeasures"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "eyVy1gKCuAU",
+    "title": "Analyzing Vulnerabilities - CompTIA Security+ SY0-701 - 4.3",
+    "duration": "PT10M29S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/analyzing-vulnerabilities-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=eyVy1gKCuAU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use the business context examples to separate a technical rating from the decision to prioritize a finding.",
+    "topics": [
+      "Validation and evidence"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "48wRbMdHFVI",
+    "title": "Change Management - CompTIA Security+",
+    "duration": "PT11M22S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/change-management-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=48wRbMdHFVI",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The example change schedule helps identify time limits and missing approval steps.",
+    "topics": [
+      "Metasploit in context"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "uo2Yw720mv4",
+    "title": "Audits and Assessments - CompTIA Security+ SY0-701 - 5.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/audits-and-assessments-sy0-701/",
+    "duration": "PT2M49S",
+    "url": "https://www.youtube.com/watch?v=uo2Yw720mv4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Distinguish an internal review from independent assurance and record who can support a claim.",
+    "topics": [
+      "Interpreting a validation report"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "P9xakfmX70c",
+    "title": "Vulnerability Remediation - CompTIA Security+ SY0-701 - 4.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/vulnerability-remediation-sy0-701/",
+    "duration": "PT8M45S",
+    "url": "https://www.youtube.com/watch?v=P9xakfmX70c",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The patching and availability discussion prepares you to specify both positive and negative regression checks.",
+    "topics": [
+      "Remediation and assurance"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "4dpTyRM6BU8",
+    "title": "Operating System Security - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/operating-system-security-sy0-701/",
+    "duration": "PT3M22S",
+    "url": "https://www.youtube.com/watch?v=4dpTyRM6BU8",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The Linux mandatory policy example adds context beyond basic file ownership.",
+    "topics": [
+      "Linux security"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "SR7tw10W5YU",
+    "title": "Windows Security Settings - CompTIA A+ 220-1202 - 2.2",
+    "duration": "PT13M44S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/windows-security-settings-220-1202/",
+    "url": "https://www.youtube.com/watch?v=SR7tw10W5YU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The Windows user and group examples help distinguish an account from its effective file rights.",
+    "topics": [
+      "Windows security"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "9ANHcZwJfdQ",
+    "title": "Access Controls - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/access-controls-sy0-701/",
+    "duration": "PT7M49S",
+    "url": "https://www.youtube.com/watch?v=9ANHcZwJfdQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare job-based permissions with conditions on each action before drawing the case access matrix.",
+    "topics": [
+      "Privilege escalation concepts"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "GuWMKVTMD7k",
+    "title": "Active Directory - CompTIA A+ 220-1202 - 2.2",
+    "duration": "PT27M40S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/active-directory-220-1202/",
+    "url": "https://www.youtube.com/watch?v=GuWMKVTMD7k",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The domain membership walkthrough shows what changes when a computer joins a directory.",
+    "topics": [
+      "Active Directory basics"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "enyRd-8m8SI",
+    "title": "Authentication - CompTIA Network+ N10-009 - 4.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/authentication-n10-009/",
+    "duration": "PT12M46S",
+    "url": "https://www.youtube.com/watch?v=enyRd-8m8SI",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The single-sign-on example explains why several services can share an authentication event.",
+    "topics": [
+      "LDAP and Kerberos"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "enyRd-8m8SI",
+    "title": "Authentication - CompTIA Network+ N10-009 - 4.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/authentication-n10-009/",
+    "duration": "PT12M46S",
+    "url": "https://www.youtube.com/watch?v=enyRd-8m8SI",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Identify which system supplies an identity assertion and which system consumes it.",
+    "topics": [
+      "NTLM & domain security"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "9ANHcZwJfdQ",
+    "title": "Access Controls - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/access-controls-sy0-701/",
+    "duration": "PT7M49S",
+    "url": "https://www.youtube.com/watch?v=9ANHcZwJfdQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The permissions examples help separate job-related rights from broad grants in your matrix.",
+    "topics": [
+      "Directory access review"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "GuWMKVTMD7k",
+    "title": "Active Directory - CompTIA A+ 220-1202 - 2.2",
+    "duration": "PT27M40S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/active-directory-220-1202/",
+    "url": "https://www.youtube.com/watch?v=GuWMKVTMD7k",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The policy examples show how central settings affect users and why a directory relationship needs context.",
+    "topics": [
+      "BloodHound CE concepts"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "yDeDGCh_PDs",
+    "title": "Segmentation and Access Control - CompTIA Security+ SY0-701 - 2.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/segmentation-and-access-control-sy0-701/",
+    "duration": "PT6M06S",
+    "url": "https://www.youtube.com/watch?v=yDeDGCh_PDs",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Contrast a narrow allowlist with explicit denials when deciding which access should remain.",
+    "topics": [
+      "Privilege reduction"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "ZoOyyqhptik",
+    "title": "Identity and Access Management - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/identity-and-access-management-sy0-701/",
+    "duration": "PT12M46S",
+    "url": "https://www.youtube.com/watch?v=ZoOyyqhptik",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The account provisioning lifecycle explains why movers and leavers need follow-up checks.",
+    "topics": [
+      "Enterprise IAM"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "ZoOyyqhptik",
+    "title": "Identity and Access Management - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/identity-and-access-management-sy0-701/",
+    "duration": "PT12M46S",
+    "url": "https://www.youtube.com/watch?v=ZoOyyqhptik",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The provisioning and deprovisioning examples help identify stale access after a role change.",
+    "topics": [
+      "Identity hardening"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "AhaZtj5P2a8",
+    "title": "Authentication, Authorization, and Accounting - CompTIA Security+",
+    "duration": "PT9M03S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/authentication-authorization-and-accounting-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=AhaZtj5P2a8",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The three access stages give you a structure for explaining the final session decision.",
+    "topics": [
+      "Module 3 assessment"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "vVEL1LokboE",
+    "title": "Network Architectures- CompTIA Network+ N10-009 - 1.6",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-architectures-n10-009/",
+    "duration": "PT4M53S",
+    "url": "https://www.youtube.com/watch?v=vVEL1LokboE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Trace traffic across tiers and mark where it leaves the local environment.",
+    "topics": [
+      "Web architecture"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "fFvXy3WkLpA",
+    "title": "Application Security - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/application-security-sy0-701/",
+    "duration": "PT8M26S",
+    "url": "https://www.youtube.com/watch?v=fFvXy3WkLpA",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The input handling example bridges browser behavior and validation at the service.",
+    "topics": [
+      "HTML, CSS & JavaScript"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "XZyapIKV3Rw",
+    "title": "HTTP in detail - How the web works",
+    "channel": "TryHackMe",
+    "reason": "The chapters on methods, status codes and headers map directly to the invoice response exercise.",
+    "source": "https://www.rfc-editor.org/rfc/rfc9111",
+    "url": "https://www.youtube.com/watch?v=XZyapIKV3Rw",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "HTTP deep dive"
+    ],
+    "start": 507,
+    "end": 1090
+  },
+  {
+    "id": "batBFqHmMEI",
+    "title": "HTTP Cookies Explained 🔐 | Secure, HttpOnly & SameSite Cookies",
+    "channel": "Calm Programmer",
+    "reason": "All three flags needed for the cookie policy comparison are covered in the stated scope.",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+    "url": "https://www.youtube.com/watch?v=batBFqHmMEI",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "Cookies and sessions"
+    ]
+  },
+  {
+    "id": "WGXrbAh0LUI",
+    "title": "Privacy - CompTIA Security+ SY0-701 - 5.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/privacy-sy0-701/",
+    "duration": "PT5M21S",
+    "url": "https://www.youtube.com/watch?v=WGXrbAh0LUI",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The roles involved in handling personal data help explain why request evidence needs redaction.",
+    "topics": [
+      "Burp Suite concepts"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "fFvXy3WkLpA",
+    "title": "Application Security - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/application-security-sy0-701/",
+    "duration": "PT8M26S",
+    "url": "https://www.youtube.com/watch?v=fFvXy3WkLpA",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Focus on review of development findings and the boundary between test and production data.",
+    "topics": [
+      "Comparing HTTP responses"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "uo2Yw720mv4",
+    "title": "Audits and Assessments - CompTIA Security+ SY0-701 - 5.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/audits-and-assessments-sy0-701/",
+    "duration": "PT2M49S",
+    "url": "https://www.youtube.com/watch?v=uo2Yw720mv4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The audit scope comparison is useful background before defining roles in a web assessment.",
+    "topics": [
+      "Web assessment methodology"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "yGOXewm3DsA",
+    "title": "OWASP Top 10 Annoucement",
+    "channel": "OWASP Foundation",
+    "reason": "The project’s own 2025 overview supplies the correct edition for classifying examples.",
+    "source": "https://top10.owasp.org/2025/",
+    "url": "https://www.youtube.com/watch?v=yGOXewm3DsA",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "OWASP Top 10:2025"
+    ]
+  },
+  {
+    "id": "fFvXy3WkLpA",
+    "title": "Application Security - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/application-security-sy0-701/",
+    "duration": "PT8M26S",
+    "url": "https://www.youtube.com/watch?v=fFvXy3WkLpA",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Focus on review of development findings and the boundary between test and production data.",
+    "topics": [
+      "SQL injection prevention"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "fFvXy3WkLpA",
+    "title": "Application Security - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/application-security-sy0-701/",
+    "duration": "PT8M26S",
+    "url": "https://www.youtube.com/watch?v=fFvXy3WkLpA",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Focus on review of development findings and the boundary between test and production data.",
+    "topics": [
+      "Cross-site scripting prevention"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "aIcO1ZMj92U",
+    "title": "Browser Security - CompTIA A+ 220-1202 - 2.11",
+    "duration": "PT18M56S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/browser-security-220-1202/",
+    "url": "https://www.youtube.com/watch?v=aIcO1ZMj92U",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Watch how a browser communicates a trust problem and keep the application’s request checks separate.",
+    "topics": [
+      "Cross-site request forgery prevention"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "I_c0D49uCwQ",
+    "title": "Web Filtering - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/web-filtering-sy0-701/",
+    "duration": "PT10M00S",
+    "url": "https://www.youtube.com/watch?v=I_c0D49uCwQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Locate the enforcement point in proxy and name filtering examples before designing destination controls.",
+    "topics": [
+      "SSRF prevention"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "9ANHcZwJfdQ",
+    "title": "Access Controls - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/access-controls-sy0-701/",
+    "duration": "PT7M49S",
+    "url": "https://www.youtube.com/watch?v=9ANHcZwJfdQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The least privilege discussion provides the policy principle behind a per-record decision.",
+    "topics": [
+      "Object authorization"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "lsMQRaeKNDk",
+    "title": "What is a REST API?",
+    "channel": "IBM Technology",
+    "reason": "A short conceptual introduction connects resources to the JSON exercise.",
+    "source": "https://www.rfc-editor.org/rfc/rfc9110",
+    "url": "https://www.youtube.com/watch?v=lsMQRaeKNDk",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "API fundamentals"
+    ]
+  },
+  {
+    "id": "9ANHcZwJfdQ",
+    "title": "Access Controls - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/access-controls-sy0-701/",
+    "duration": "PT7M49S",
+    "url": "https://www.youtube.com/watch?v=9ANHcZwJfdQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The comparison of access models explains why a service needs multiple checks.",
+    "topics": [
+      "API access control"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "x5gLL8-M9Fo",
+    "title": "What are JSON Web Tokens? JWT Auth Explained [Tutorial]",
+    "channel": "freeCodeCamp.org",
+    "reason": "Use the token structure overview, then consult the security guidance below for modern validation.",
+    "source": "https://www.rfc-editor.org/rfc/rfc8725",
+    "url": "https://www.youtube.com/watch?v=x5gLL8-M9Fo",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "JWT and sessions"
+    ]
+  },
+  {
+    "id": "ZoOyyqhptik",
+    "title": "Identity and Access Management - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/identity-and-access-management-sy0-701/",
+    "duration": "PT12M46S",
+    "url": "https://www.youtube.com/watch?v=ZoOyyqhptik",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use the delegated access example to separate the person, application, authorization service and requested rights.",
+    "topics": [
+      "OAuth 2.0 and OIDC"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "NeTwL-040ds",
+    "title": "Wireless Networking - CompTIA Network+ N10-009 - 1.5",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-networking-n10-009/",
+    "duration": "PT6M36S",
+    "url": "https://www.youtube.com/watch?v=NeTwL-040ds",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The comparison of wireless standards and radio bands helps separate radio properties from network names.",
+    "topics": [
+      "Wireless fundamentals"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "YNcobcHXnnY",
+    "title": "Wireless Encryption - CompTIA Network+ N10-009 - 2.3",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/wireless-encryption-n10-009/",
+    "duration": "PT3M23S",
+    "url": "https://www.youtube.com/watch?v=YNcobcHXnnY",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The progression of Wi-Fi protection standards supplies context for evaluating compatibility.",
+    "topics": [
+      "WPA2 and WPA3"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "6AcRzyPuOL8",
+    "title": "Rogue Services - CompTIA Network+ N10-009 - 4.2",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/rogue-services-n10-009/",
+    "duration": "PT6M08S",
+    "url": "https://www.youtube.com/watch?v=6AcRzyPuOL8",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare approved and unrecognized access points before classifying a radio observation.",
+    "topics": [
+      "Rogue AP & wireless threats"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "KaqKoKNEKnE",
+    "title": "Wireless Security Settings - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/wireless-security-settings-sy0-701/",
+    "duration": "PT10M54S",
+    "url": "https://www.youtube.com/watch?v=KaqKoKNEKnE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The enterprise identity example ties a wireless connection decision to individual authentication.",
+    "topics": [
+      "Wireless security review"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "wI2x6eGF1Yg",
+    "title": "Cloud Models - CompTIA Network+ N10-009 - 1.3",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/cloud-models-n10-009/",
+    "duration": "PT5M23S",
+    "url": "https://www.youtube.com/watch?v=wI2x6eGF1Yg",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The examples compare exactly which layers a customer manages under each service model.",
+    "topics": [
+      "Cloud fundamentals"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "ZoOyyqhptik",
+    "title": "Identity and Access Management - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/identity-and-access-management-sy0-701/",
+    "duration": "PT12M46S",
+    "url": "https://www.youtube.com/watch?v=ZoOyyqhptik",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The identity lifecycle discussion helps frame how a role should be assigned to an automated workload.",
+    "topics": [
+      "Cloud IAM"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "V2DCYO-sWRQ",
+    "title": "Cloud-specific Vulnerabilities - CompTIA Security+ SY0-701 - 2.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/cloud-specific-vulnerabilities-sy0-701/",
+    "duration": "PT4M06S",
+    "url": "https://www.youtube.com/watch?v=V2DCYO-sWRQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Consider how configuration gaps affect hosted resources and list what the customer controls.",
+    "topics": [
+      "Cloud infrastructure defense"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "HzF7sg6Nx0c",
+    "title": "Designing the Cloud - CompTIA Network+ N10-009 - 1.3",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/designing-the-cloud-n10-009/",
+    "duration": "PT9M49S",
+    "url": "https://www.youtube.com/watch?v=HzF7sg6Nx0c",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The cloud architecture illustration helps you list the resources whose coverage must be reported.",
+    "topics": [
+      "Cloud assessment"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "8qpQ8Q6xxiU",
+    "title": "Cloud Infrastructures - CompTIA Security+ SY0-701 - 3.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/cloud-infrastructures-sy0-701/",
+    "duration": "PT9M56S",
+    "url": "https://www.youtube.com/watch?v=8qpQ8Q6xxiU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare separately managed functions and services before placing a workload in its environment.",
+    "topics": [
+      "Docker foundations"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "wXoC46Qr_9Q",
+    "title": "Hardening Techniques - CompTIA Security+ SY0-701 - 2.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/hardening-techniques-sy0-701/",
+    "duration": "PT12M11S",
+    "url": "https://www.youtube.com/watch?v=wXoC46Qr_9Q",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Review how removing unnecessary access and securing administration reduce a workload’s exposure.",
+    "topics": [
+      "Container security"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "WqvCJLpwExY",
+    "title": "Supply Chain Vulnerabilities - CompTIA Security+ SY0-701 - 2.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/supply-chain-vulnerabilities-sy0-701/",
+    "duration": "PT9M12S",
+    "url": "https://www.youtube.com/watch?v=WqvCJLpwExY",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use the supplier examples to explain why package origin matters alongside a finding count.",
+    "topics": [
+      "Trivy report review"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "aSrqRSk43lY",
+    "title": "Kubernetes Explained",
+    "channel": "IBM Technology",
+    "reason": "The architecture diagram provides context for the pod and service policy. Use the current documentation for settings.",
+    "source": "https://kubernetes.io/docs/concepts/",
+    "url": "https://www.youtube.com/watch?v=aSrqRSk43lY",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "Kubernetes concepts"
+    ]
+  },
+  {
+    "id": "WNWFV4r_6Wk",
+    "title": "Mobile Device Security - CompTIA A+ 220-1202 - 2.8",
+    "duration": "PT10M28S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/mobile-device-security-220-1202/",
+    "url": "https://www.youtube.com/watch?v=WNWFV4r_6Wk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare screen protection and backup choices to identify secondary copies of sensitive information.",
+    "topics": [
+      "Mobile fundamentals"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "DRfAwwdzYpU",
+    "title": "Mobile Device Vulnerabilities - CompTIA Security+ SY0-701 - 2.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/mobile-device-vulnerabilities-sy0-701/",
+    "duration": "PT3M23S",
+    "url": "https://www.youtube.com/watch?v=DRfAwwdzYpU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Review platform trust assumptions and how application origin affects their reliability.",
+    "topics": [
+      "Android application review"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "iAR6SgvtezY",
+    "title": "Securing Wireless and Mobile - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/securing-wireless-and-mobile-sy0-701/",
+    "duration": "PT8M58S",
+    "url": "https://www.youtube.com/watch?v=iAR6SgvtezY",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Identify where device ownership changes the policies a manager can enforce.",
+    "topics": [
+      "MobSF report interpretation"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "WNWFV4r_6Wk",
+    "title": "Mobile Device Security - CompTIA A+ 220-1202 - 2.8",
+    "duration": "PT10M28S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/mobile-device-security-220-1202/",
+    "url": "https://www.youtube.com/watch?v=WNWFV4r_6Wk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare screen protection and backup choices to identify secondary copies of sensitive information.",
+    "topics": [
+      "Mobile security testing"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "HDiNPPrGhzE",
+    "title": "Other Infrastructure Concepts- CompTIA Security+ SY0-701 - 3.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/other-infrastructure-concepts-sy0-701/",
+    "duration": "PT14M24S",
+    "url": "https://www.youtube.com/watch?v=HDiNPPrGhzE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use the embedded control example to distinguish time-sensitive local decisions from central management.",
+    "topics": [
+      "IoT architecture"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "HDiNPPrGhzE",
+    "title": "Other Infrastructure Concepts- CompTIA Security+ SY0-701 - 3.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/other-infrastructure-concepts-sy0-701/",
+    "duration": "PT14M24S",
+    "url": "https://www.youtube.com/watch?v=HDiNPPrGhzE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use the embedded control example to distinguish time-sensitive local decisions from central management.",
+    "topics": [
+      "IoT protocols"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "YQKbs0ug0XQ",
+    "title": "Hardening Targets - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/hardening-targets-sy0-701/",
+    "duration": "PT10M11S",
+    "url": "https://www.youtube.com/watch?v=YQKbs0ug0XQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The overview of device hardening connects configuration controls to ongoing maintenance.",
+    "topics": [
+      "IoT hardening"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "oofb6ROU7LM",
+    "title": "Managing AI - CompTIA A+ 220-1202 - 4.10",
+    "duration": "PT10M38S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/managing-ai-220-1202/",
+    "url": "https://www.youtube.com/watch?v=oofb6ROU7LM",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The examples of built-in AI features make it easier to identify where data crosses into a model.",
+    "topics": [
+      "AI and LLM security"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "oofb6ROU7LM",
+    "title": "Managing AI - CompTIA A+ 220-1202 - 4.10",
+    "duration": "PT10M38S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/managing-ai-220-1202/",
+    "url": "https://www.youtube.com/watch?v=oofb6ROU7LM",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Observe how an apparently plausible output can be incorrect and why private inputs require controls.",
+    "topics": [
+      "AI security lab"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "Ykx7t54y-oo",
+    "title": "Risk Analysis - CompTIA Security+ SY0-701 - 5.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/risk-analysis-sy0-701/",
+    "duration": "PT9M13S",
+    "url": "https://www.youtube.com/watch?v=Ykx7t54y-oo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare qualitative impact and the risk register to justify the next remediation decision.",
+    "topics": [
+      "Integrated application review"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "fFvXy3WkLpA",
+    "title": "Application Security - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/application-security-sy0-701/",
+    "duration": "PT8M26S",
+    "url": "https://www.youtube.com/watch?v=fFvXy3WkLpA",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Focus on review of development findings and the boundary between test and production data.",
+    "topics": [
+      "Module 4 assessment"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "VgNyh4HEqSU",
+    "title": "Firewalls - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/firewalls-sy0-701/",
+    "duration": "PT11M31S",
+    "url": "https://www.youtube.com/watch?v=VgNyh4HEqSU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The sample firewall rule fields map to the source, destination and service in the worksheet.",
+    "topics": [
+      "Firewall foundations"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "mq1HRM-zGtQ",
+    "title": "Firewall Types - CompTIA Security+ SY0-701 - 3.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/firewall-types-sy0-701/",
+    "duration": "PT8M00S",
+    "url": "https://www.youtube.com/watch?v=mq1HRM-zGtQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The distinction between network and application filtering helps explain why ports alone cannot express every rule.",
+    "topics": [
+      "Enterprise firewalls"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "ORRcLSS9_Ps",
+    "title": "Security Rules - CompTIA Network+ N10-009 - 4.3",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/security-rules-n10-009/",
+    "duration": "PT10M23S",
+    "url": "https://www.youtube.com/watch?v=ORRcLSS9_Ps",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The rule walkthrough shows why each address and service condition matters before you model the interface.",
+    "topics": [
+      "pfSense lab"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "tm7i0zEitPQ",
+    "title": "VPNs - CompTIA Network+ N10-009 - 3.5",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vpns-n10-009/",
+    "duration": "PT6M54S",
+    "url": "https://www.youtube.com/watch?v=tm7i0zEitPQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "Separate client and site diagrams show how the two kinds of tunnel have different trust boundaries.",
+    "topics": [
+      "VPN architecture"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "uU3e_ntg-3g",
+    "title": "Secure Communication - CompTIA Security+ SY0-701 - 3.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/secure-communication-sy0-701/",
+    "duration": "PT9M55S",
+    "url": "https://www.youtube.com/watch?v=uU3e_ntg-3g",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Trace which network segments a tunnel protects and mark each endpoint’s responsibility.",
+    "topics": [
+      "IPsec fundamentals"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "tm7i0zEitPQ",
+    "title": "VPNs - CompTIA Network+ N10-009 - 3.5",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/vpns-n10-009/",
+    "duration": "PT6M54S",
+    "url": "https://www.youtube.com/watch?v=tm7i0zEitPQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The remote client example anchors the contractor case before comparing split and full routes.",
+    "topics": [
+      "SSL/TLS VPN concepts"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "7QuYupuic3Q",
+    "title": "Intrusion Prevention - CompTIA Security+ SY0-701 - 3.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/intrusion-prevention-sy0-701/",
+    "duration": "PT5M14S",
+    "url": "https://www.youtube.com/watch?v=7QuYupuic3Q",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The traffic-copy example explains why passive detection can report a match without preventing delivery.",
+    "topics": [
+      "IDS and IPS"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "np2WI_rM-Ok",
+    "title": "Security Monitoring - CompTIA Security+ SY0-701 - 4.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/security-monitoring-sy0-701/",
+    "duration": "PT10M27S",
+    "url": "https://www.youtube.com/watch?v=np2WI_rM-Ok",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Distinguish an access report from a time-sensitive alert and specify the expected response.",
+    "topics": [
+      "Detection engineering"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "7QuYupuic3Q",
+    "title": "Intrusion Prevention - CompTIA Security+ SY0-701 - 3.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/intrusion-prevention-sy0-701/",
+    "duration": "PT5M14S",
+    "url": "https://www.youtube.com/watch?v=7QuYupuic3Q",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The comparison of passive and active monitoring explains which outcome belongs in a detector test.",
+    "topics": [
+      "Rule validation"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "7QuYupuic3Q",
+    "title": "Intrusion Prevention - CompTIA Security+ SY0-701 - 3.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/intrusion-prevention-sy0-701/",
+    "duration": "PT5M14S",
+    "url": "https://www.youtube.com/watch?v=7QuYupuic3Q",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Follow the inline placement example to understand when a device can actively block delivery.",
+    "topics": [
+      "Snort 3 basics"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "ZDJ-BLPLWq4",
+    "title": "Monitoring Data - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/monitoring-data-sy0-701/",
+    "duration": "PT7M25S",
+    "url": "https://www.youtube.com/watch?v=ZDJ-BLPLWq4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare inspection on a device with monitoring in transit and identify the evidence each can supply.",
+    "topics": [
+      "Suricata basics"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "7QuYupuic3Q",
+    "title": "Intrusion Prevention - CompTIA Security+ SY0-701 - 3.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/intrusion-prevention-sy0-701/",
+    "duration": "PT5M14S",
+    "url": "https://www.youtube.com/watch?v=7QuYupuic3Q",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Follow the inline placement example to understand when a device can actively block delivery.",
+    "topics": [
+      "Detection comparison"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "7A4AP9fhEas",
+    "title": "Wazuh - SIEM, EDR & HIDS in a unique solution",
+    "channel": "Wazuh · The Open Source Security Platform",
+    "reason": "The platform overview introduces where endpoint monitoring fits in the pipeline.",
+    "source": "https://documentation.wazuh.com/current/getting-started/architecture.html",
+    "url": "https://www.youtube.com/watch?v=7A4AP9fhEas",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "Wazuh architecture"
+    ]
+  },
+  {
+    "id": "EDru1LTYDJw",
+    "title": "Log Data - CompTIA Security+ SY0-701 - 4.9",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/log-data-sy0-701/",
+    "duration": "PT13M41S",
+    "url": "https://www.youtube.com/watch?v=EDru1LTYDJw",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The discussion of endpoint and network records prepares you to compare fields across platforms.",
+    "topics": [
+      "Wazuh log analysis"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "ZDJ-BLPLWq4",
+    "title": "Monitoring Data - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/monitoring-data-sy0-701/",
+    "duration": "PT7M25S",
+    "url": "https://www.youtube.com/watch?v=ZDJ-BLPLWq4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare inspection on a device with monitoring in transit and identify the evidence each can supply.",
+    "topics": [
+      "Wazuh detection"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "zC_Pndpg8-c",
+    "title": "Zero Trust - CompTIA Security+",
+    "duration": "PT10M04S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/zero-trust-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=zC_Pndpg8-c",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The control and data plane distinction gives context for applying a fresh access decision.",
+    "topics": [
+      "Zero Trust & segmentation"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "jlMwWL4yalM",
+    "title": "Zero Trust - CompTIA Network+ N10-009 - 1.8",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/zero-trust-n10-009/",
+    "duration": "PT6M41S",
+    "url": "https://www.youtube.com/watch?v=jlMwWL4yalM",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The help-desk resource example illustrates an application-specific entitlement.",
+    "topics": [
+      "ZTNA, SASE & SSE"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "I_c0D49uCwQ",
+    "title": "Web Filtering - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/web-filtering-sy0-701/",
+    "duration": "PT10M00S",
+    "url": "https://www.youtube.com/watch?v=I_c0D49uCwQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Locate the enforcement point in proxy and name filtering examples before designing destination controls.",
+    "topics": [
+      "Enterprise vendor concepts"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "DsOzQLX5cg4",
+    "title": "Segmentation Enforcement - CompTIA Network+ N10-009 - 4.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/segmentation-enforcement-n10-009/",
+    "duration": "PT6M09S",
+    "url": "https://www.youtube.com/watch?v=DsOzQLX5cg4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The industrial device example highlights how segmentation protects service continuity.",
+    "topics": [
+      "Defense integration"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "VgNyh4HEqSU",
+    "title": "Firewalls - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/firewalls-sy0-701/",
+    "duration": "PT11M31S",
+    "url": "https://www.youtube.com/watch?v=VgNyh4HEqSU",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The sample firewall rule table supports the paired allow and deny assessment.",
+    "topics": [
+      "Module 5 assessment"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "np2WI_rM-Ok",
+    "title": "Security Monitoring - CompTIA Security+ SY0-701 - 4.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/security-monitoring-sy0-701/",
+    "duration": "PT10M27S",
+    "url": "https://www.youtube.com/watch?v=np2WI_rM-Ok",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The varied log examples explain the collection problem facing a security operations team.",
+    "topics": [
+      "SOC operations"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "EDru1LTYDJw",
+    "title": "Log Data - CompTIA Security+ SY0-701 - 4.9",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/log-data-sy0-701/",
+    "duration": "PT13M41S",
+    "url": "https://www.youtube.com/watch?v=EDru1LTYDJw",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The log-source comparison shows why endpoint and network fields must be normalized before joining.",
+    "topics": [
+      "SIEM workflow"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "9MwHexC3Fkc",
+    "title": "Time Protocols - CompTIA Network+ N10-009 - 3.4",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/time-protocols-n10-009/",
+    "duration": "PT5M02S",
+    "url": "https://www.youtube.com/watch?v=9MwHexC3Fkc",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The time synchronization discussion helps identify a source of error before converting timestamps.",
+    "topics": [
+      "Security event context"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "EDru1LTYDJw",
+    "title": "Log Data - CompTIA Security+ SY0-701 - 4.9",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/log-data-sy0-701/",
+    "duration": "PT13M41S",
+    "url": "https://www.youtube.com/watch?v=EDru1LTYDJw",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The log-source comparison supplies context for linking sessions to events from one host.",
+    "topics": [
+      "Windows event analysis"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "EDru1LTYDJw",
+    "title": "Log Data - CompTIA Security+ SY0-701 - 4.9",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/log-data-sy0-701/",
+    "duration": "PT13M41S",
+    "url": "https://www.youtube.com/watch?v=EDru1LTYDJw",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The Linux log location example anchors the distinction between service and security evidence.",
+    "topics": [
+      "Linux log analysis"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "ZDJ-BLPLWq4",
+    "title": "Monitoring Data - CompTIA Security+ SY0-701 - 4.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/monitoring-data-sy0-701/",
+    "duration": "PT7M25S",
+    "url": "https://www.youtube.com/watch?v=ZDJ-BLPLWq4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare inspection on a device with monitoring in transit and identify the evidence each can supply.",
+    "topics": [
+      "Log querying & correlation"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "x72hG9GvkaQ",
+    "title": "Indicators of Compromise - CompTIA Security+ SY0-701 - 2.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/indicators-of-compromise-sy0-701/",
+    "duration": "PT10M59S",
+    "url": "https://www.youtube.com/watch?v=x72hG9GvkaQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Multiple simultaneous logins illustrate why an indicator needs an alternative explanation.",
+    "topics": [
+      "Threat hunting basics"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "Yxv1suJYMI8",
+    "title": "MITRE ATT&CK® Framework",
+    "channel": "mitrecorp (The MITRE Corporation)",
+    "reason": "The framework author explains the distinction between tactics, techniques and detections.",
+    "source": "https://attack.mitre.org/",
+    "url": "https://www.youtube.com/watch?v=Yxv1suJYMI8",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "MITRE ATT&CK"
+    ]
+  },
+  {
+    "id": "x72hG9GvkaQ",
+    "title": "Indicators of Compromise - CompTIA Security+ SY0-701 - 2.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/indicators-of-compromise-sy0-701/",
+    "duration": "PT10M59S",
+    "url": "https://www.youtube.com/watch?v=x72hG9GvkaQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use abnormal timing and service availability as leads that need corroboration before classification.",
+    "topics": [
+      "Threat hunting exercise"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "X2UiMLxRdhE",
+    "title": "Incident Response - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/incident-response-sy0-701/",
+    "duration": "PT9M14S",
+    "url": "https://www.youtube.com/watch?v=X2UiMLxRdhE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The preparation and isolation steps provide a sequence for the tabletop response.",
+    "topics": [
+      "Incident response"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "EzjHn6vvrsI",
+    "title": "Ticketing Systems - CompTIA A+ 220-1202 - 4.1",
+    "duration": "PT13M48S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/ticketing-systems-220-1202/",
+    "url": "https://www.youtube.com/watch?v=EzjHn6vvrsI",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The link between business disruption and priority is directly relevant to the escalation ticket.",
+    "topics": [
+      "Alert triage"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "CYFe16lCRMk",
+    "title": "Incident Planning - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/incident-planning-sy0-701/",
+    "duration": "PT6M50S",
+    "url": "https://www.youtube.com/watch?v=CYFe16lCRMk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The incident planning examples help test multiple hypotheses during a tabletop discussion.",
+    "topics": [
+      "Incident investigation"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "UtDWApdO8Zk",
+    "title": "Digital Forensics - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/digital-forensics-sy0-701/",
+    "duration": "PT9M54S",
+    "url": "https://www.youtube.com/watch?v=UtDWApdO8Zk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The custody and preservation discussion explains why matching bytes are only part of the evidence record.",
+    "topics": [
+      "Digital evidence handling"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "lwCu2rpXP1E",
+    "title": "File Systems - CompTIA A+ 220-1202 - 1.1",
+    "duration": "PT5M51S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/file-systems-220-1202/",
+    "url": "https://www.youtube.com/watch?v=lwCu2rpXP1E",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The range of filesystem formats gives context for interpreting metadata from different disk sources.",
+    "topics": [
+      "Disk and file forensics"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "UtDWApdO8Zk",
+    "title": "Digital Forensics - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/digital-forensics-sy0-701/",
+    "duration": "PT9M54S",
+    "url": "https://www.youtube.com/watch?v=UtDWApdO8Zk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Connect preservation and documented handling to the reliability of a live or stored observation.",
+    "topics": [
+      "Autopsy"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "UtDWApdO8Zk",
+    "title": "Digital Forensics - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/digital-forensics-sy0-701/",
+    "duration": "PT9M54S",
+    "url": "https://www.youtube.com/watch?v=UtDWApdO8Zk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Connect preservation and documented handling to the reliability of a live or stored observation.",
+    "topics": [
+      "Memory forensics fundamentals"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "UtDWApdO8Zk",
+    "title": "Digital Forensics - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/digital-forensics-sy0-701/",
+    "duration": "PT9M54S",
+    "url": "https://www.youtube.com/watch?v=UtDWApdO8Zk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Connect preservation and documented handling to the reliability of a live or stored observation.",
+    "topics": [
+      "Volatility 3"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "EDru1LTYDJw",
+    "title": "Log Data - CompTIA Security+ SY0-701 - 4.9",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/log-data-sy0-701/",
+    "duration": "PT13M41S",
+    "url": "https://www.youtube.com/watch?v=EDru1LTYDJw",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Separate metadata from system and firewall records when deciding what a timeline can establish.",
+    "topics": [
+      "Memory investigation"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "-eZs8wjjGGE",
+    "title": "An Overview of Malware - CompTIA Security+ SY0-701 - 2.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/an-overview-of-malware-sy0-701/",
+    "duration": "PT6M06S",
+    "url": "https://www.youtube.com/watch?v=-eZs8wjjGGE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The discussion of backups and prevention balances the incident indicators with concrete recovery measures.",
+    "topics": [
+      "Malware analysis basics"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "x72hG9GvkaQ",
+    "title": "Indicators of Compromise - CompTIA Security+ SY0-701 - 2.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/indicators-of-compromise-sy0-701/",
+    "duration": "PT10M59S",
+    "url": "https://www.youtube.com/watch?v=x72hG9GvkaQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use abnormal timing and service availability as leads that need corroboration before classification.",
+    "topics": [
+      "Static malware analysis"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "-eZs8wjjGGE",
+    "title": "An Overview of Malware - CompTIA Security+ SY0-701 - 2.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/an-overview-of-malware-sy0-701/",
+    "duration": "PT6M06S",
+    "url": "https://www.youtube.com/watch?v=-eZs8wjjGGE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Review the harm associated with harmful software categories and keep observed actions separate from inferred purpose.",
+    "topics": [
+      "Dynamic analysis concepts"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "9tZmSFjoOm4",
+    "title": "Reverse Engineering - Computerphile",
+    "channel": "Computerphile",
+    "source": "https://ghidra-sre.org/",
+    "reason": "A conceptual explanation connects the information left in a compiled program to the arithmetic example.",
+    "url": "https://www.youtube.com/watch?v=9tZmSFjoOm4",
+    "checked": "2026-12-19",
+    "fit": "Background",
+    "status": "metadata checked",
+    "language": "English",
+    "topics": [
+      "Reverse engineering with Ghidra"
+    ]
+  },
+  {
+    "id": "x72hG9GvkaQ",
+    "title": "Indicators of Compromise - CompTIA Security+ SY0-701 - 2.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/indicators-of-compromise-sy0-701/",
+    "duration": "PT10M59S",
+    "url": "https://www.youtube.com/watch?v=x72hG9GvkaQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Use abnormal timing and service availability as leads that need corroboration before classification.",
+    "topics": [
+      "YARA rules"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "XDkd0apNBgs",
+    "title": "DPDP Rules 2025 Notified!",
+    "channel": "PIB India",
+    "source": "https://www.meity.gov.in/documents/act-and-policies/enforcement-timeline-for-the-dpdp-act-2025-gDOxUjMtQWa",
+    "reason": "The government overview introduces the Rules. Use the official commencement notice for dates.",
+    "url": "https://www.youtube.com/watch?v=XDkd0apNBgs",
+    "checked": "2026-12-19",
+    "fit": "Topic",
+    "status": "metadata checked",
+    "language": "Language unconfirmed",
+    "topics": [
+      "Indian cyber law"
+    ]
+  },
+  {
+    "id": "UtDWApdO8Zk",
+    "title": "Digital Forensics - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/digital-forensics-sy0-701/",
+    "duration": "PT9M54S",
+    "url": "https://www.youtube.com/watch?v=UtDWApdO8Zk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The custody and legal-hold examples provide a check on the handoff requirements.",
+    "topics": [
+      "Module 6 assessment"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "HSZxjj1YAh8",
+    "title": "Agreement Types - CompTIA Security+ SY0-701 - 5.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/agreement-types-sy0-701/",
+    "duration": "PT5M19S",
+    "url": "https://www.youtube.com/watch?v=HSZxjj1YAh8",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The agreement examples help distinguish a written engagement from an informal request.",
+    "topics": [
+      "Integrated network assessment"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "CEZyq-fBn3w",
+    "title": "Network Documentation - CompTIA Network+ N10-009 - 3.1",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-documentation-n10-009/",
+    "url": "https://www.youtube.com/watch?v=CEZyq-fBn3w",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare the logical map with the address register and identify the fields needed to reconcile a report.",
+    "topics": [
+      "Network inventory review"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "Ykx7t54y-oo",
+    "title": "Risk Analysis - CompTIA Security+ SY0-701 - 5.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/risk-analysis-sy0-701/",
+    "duration": "PT9M13S",
+    "url": "https://www.youtube.com/watch?v=Ykx7t54y-oo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The risk probability examples provide a starting point for separating urgency from base severity.",
+    "topics": [
+      "Vulnerability assessment review"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "P9xakfmX70c",
+    "title": "Vulnerability Remediation - CompTIA Security+ SY0-701 - 4.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/vulnerability-remediation-sy0-701/",
+    "duration": "PT8M45S",
+    "url": "https://www.youtube.com/watch?v=P9xakfmX70c",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The operational cost of a patch motivates tests for recovery and legitimate access.",
+    "topics": [
+      "Network remediation"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "1mIkDOfjd_I",
+    "title": "Communication - CompTIA A+ 220-1202 - 4.7",
+    "duration": "PT7M00S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/communication-220-1202/",
+    "url": "https://www.youtube.com/watch?v=1mIkDOfjd_I",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The workplace communication examples help tailor findings to a nontechnical audience.",
+    "topics": [
+      "Network VAPT report"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "uo2Yw720mv4",
+    "title": "Audits and Assessments - CompTIA Security+ SY0-701 - 5.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/audits-and-assessments-sy0-701/",
+    "duration": "PT2M49S",
+    "url": "https://www.youtube.com/watch?v=uo2Yw720mv4",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Distinguish an internal review from independent assurance and record who can support a claim.",
+    "topics": [
+      "Web and API scope"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "fFvXy3WkLpA",
+    "title": "Application Security - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/application-security-sy0-701/",
+    "duration": "PT8M26S",
+    "url": "https://www.youtube.com/watch?v=fFvXy3WkLpA",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Focus on review of development findings and the boundary between test and production data.",
+    "topics": [
+      "Web protection review"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "9ANHcZwJfdQ",
+    "title": "Access Controls - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/access-controls-sy0-701/",
+    "duration": "PT7M49S",
+    "url": "https://www.youtube.com/watch?v=9ANHcZwJfdQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare job-based permissions with conditions on each action before drawing the case access matrix.",
+    "topics": [
+      "API protection review"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "fFvXy3WkLpA",
+    "title": "Application Security - CompTIA Security+ SY0-701 - 4.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/application-security-sy0-701/",
+    "duration": "PT8M26S",
+    "url": "https://www.youtube.com/watch?v=fFvXy3WkLpA",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Focus on review of development findings and the boundary between test and production data.",
+    "topics": [
+      "Application remediation"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "LVNSo06uPqM",
+    "title": "Document Types - CompTIA A+ 220-1202 - 4.1",
+    "duration": "PT7M29S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/document-types-220-1202/",
+    "url": "https://www.youtube.com/watch?v=LVNSo06uPqM",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Look for where a service commitment becomes a documented responsibility before writing a recommendation.",
+    "topics": [
+      "Web/API report"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "GuWMKVTMD7k",
+    "title": "Active Directory - CompTIA A+ 220-1202 - 2.2",
+    "duration": "PT27M40S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/active-directory-220-1202/",
+    "url": "https://www.youtube.com/watch?v=GuWMKVTMD7k",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The domain membership example helps separate managed devices from the scope of a role review.",
+    "topics": [
+      "AD scenario planning"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "9ANHcZwJfdQ",
+    "title": "Access Controls - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/access-controls-sy0-701/",
+    "duration": "PT7M49S",
+    "url": "https://www.youtube.com/watch?v=9ANHcZwJfdQ",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Compare job-based permissions with conditions on each action before drawing the case access matrix.",
+    "topics": [
+      "Directory relationship review"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "ZoOyyqhptik",
+    "title": "Identity and Access Management - CompTIA Security+ SY0-701 - 4.6",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/identity-and-access-management-sy0-701/",
+    "duration": "PT12M46S",
+    "url": "https://www.youtube.com/watch?v=ZoOyyqhptik",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The deprovisioning example reinforces the importance of removing old permissions.",
+    "topics": [
+      "Identity security review"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "yDeDGCh_PDs",
+    "title": "Segmentation and Access Control - CompTIA Security+ SY0-701 - 2.5",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/segmentation-and-access-control-sy0-701/",
+    "duration": "PT6M06S",
+    "url": "https://www.youtube.com/watch?v=yDeDGCh_PDs",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Contrast a narrow allowlist with explicit denials when deciding which access should remain.",
+    "topics": [
+      "AD remediation & retest"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "gxNi-04yP8Q",
+    "title": "Data Roles and Responsibilities - CompTIA Security+ SY0-701 - 5.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/data-roles-and-responsibilities-sy0-701/",
+    "duration": "PT2M27S",
+    "url": "https://www.youtube.com/watch?v=gxNi-04yP8Q",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The role of the data owner explains who should approve a temporary exception.",
+    "topics": [
+      "AD/IAM report"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "CYFe16lCRMk",
+    "title": "Incident Planning - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/incident-planning-sy0-701/",
+    "duration": "PT6M50S",
+    "url": "https://www.youtube.com/watch?v=CYFe16lCRMk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The planning exercises illustrate why an incident needs a hypothesis and decision owner.",
+    "topics": [
+      "SOC incident simulation"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "9MwHexC3Fkc",
+    "title": "Time Protocols - CompTIA Network+ N10-009 - 3.4",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/time-protocols-n10-009/",
+    "duration": "PT5M02S",
+    "url": "https://www.youtube.com/watch?v=9MwHexC3Fkc",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The clock synchronization example explains why two apparently aligned records may need a drift check.",
+    "topics": [
+      "Collect & correlate"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "86fruE9jkKk",
+    "title": "Threat Intelligence - CompTIA Security+ SY0-701 - 4.3",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/threat-intelligence-sy0-701/",
+    "duration": "PT4M46S",
+    "url": "https://www.youtube.com/watch?v=86fruE9jkKk",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Trace how a reported observation is evaluated before it becomes useful intelligence.",
+    "topics": [
+      "Threat hunting"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "X2UiMLxRdhE",
+    "title": "Incident Response - CompTIA Security+ SY0-701 - 4.8",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/incident-response-sy0-701/",
+    "duration": "PT9M14S",
+    "url": "https://www.youtube.com/watch?v=X2UiMLxRdhE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Topic",
+    "reason": "The incident preparation and containment examples help decide which service to pause in the tabletop.",
+    "topics": [
+      "Incident response"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "vJINnOZyQNg",
+    "title": "Security Procedures - CompTIA Security+ SY0-701 - 5.1",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/security-procedures-sy0-701/",
+    "duration": "PT7M02S",
+    "url": "https://www.youtube.com/watch?v=vJINnOZyQNg",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The documented procedure examples connect incident lessons to repeatable detection checks.",
+    "topics": [
+      "SOC closure"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "vVEL1LokboE",
+    "title": "Network Architectures- CompTIA Network+ N10-009 - 1.6",
+    "source": "https://www.professormesser.com/network-plus/n10-009/n10-009-video/network-architectures-n10-009/",
+    "duration": "PT4M53S",
+    "url": "https://www.youtube.com/watch?v=vVEL1LokboE",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-20",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "Trace traffic across tiers and mark where it leaves the local environment.",
+    "topics": [
+      "Capstone build"
+    ],
+    "evidence": "Reviewed teaching examples in sections of the educator’s linked companion lesson. Video playback and chapter timing untested."
+  },
+  {
+    "id": "Ykx7t54y-oo",
+    "title": "Risk Analysis - CompTIA Security+ SY0-701 - 5.2",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/risk-analysis-sy0-701/",
+    "duration": "PT9M13S",
+    "url": "https://www.youtube.com/watch?v=Ykx7t54y-oo",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The risk assessment examples give structure to comparing separate control failures.",
+    "topics": [
+      "Capstone assessment"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "IhT7Odu4xHc",
+    "title": "Recovery Testing - CompTIA Security+ SY0-701 - 3.4",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/recovery-testing-sy0-701/",
+    "duration": "PT5M18S",
+    "url": "https://www.youtube.com/watch?v=IhT7Odu4xHc",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The failover exercise demonstrates why restoration needs an observed result.",
+    "topics": [
+      "Capstone mitigation & SOC"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "1mIkDOfjd_I",
+    "title": "Communication - CompTIA A+ 220-1202 - 4.7",
+    "duration": "PT7M00S",
+    "source": "https://www.professormesser.com/free-a-plus-training/220-1202/220-1202-video/communication-220-1202/",
+    "url": "https://www.youtube.com/watch?v=1mIkDOfjd_I",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The communication examples help explain an uncertain technical diagnosis without overstating the evidence.",
+    "topics": [
+      "Technical interview & exam"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  },
+  {
+    "id": "cuTVyyS5C7M",
+    "title": "Gap Analysis - CompTIA Security+",
+    "duration": "PT6M44S",
+    "source": "https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/gap-analysis-sy0-701/",
+    "url": "https://www.youtube.com/watch?v=cuTVyyS5C7M",
+    "channel": "Professor Messer",
+    "language": "English",
+    "checked": "2026-12-19",
+    "status": "content reviewed",
+    "fit": "Background",
+    "reason": "The gap analysis breakdown gives a method for identifying missing evidence in a finished portfolio.",
+    "topics": [
+      "Final assessment & portfolio"
+    ],
+    "evidence": "Reviewed teaching examples in the educator’s accompanying written lesson. Playback untested."
+  }
+]

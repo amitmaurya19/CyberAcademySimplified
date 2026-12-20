@@ -1,0 +1,282 @@
+{
+  "D071": [
+    "An online order passes from browser to service to storage. Where should ownership be checked before returning the stored order?",
+    "At the trusted service",
+    "Only in the browser",
+    "Draw the request path and mark which components the user controls. The service knows the authenticated actor and can check the requested record before release.",
+    "Browser ki request par service khud permission check kare."
+  ],
+  "D072": [
+    "A page uses CSS to hide a teacher panel, but the response contains student grades. Are the grades protected?",
+    "No, the data was sent",
+    "Yes, the panel is hidden",
+    "Separate the data delivered from the pixels displayed. Restrict the response fields for the requesting role. Then verify both the response and the interface.",
+    "Hide karna data rokna nahi hai."
+  ],
+  "D073": [
+    "A cache serves Jo’s personalized page to Lee. The entries are keyed only by path. Which issue best explains this?",
+    "Shared storage ignored identity",
+    "The text font was reused",
+    "Write the key for each request. Both collapse into the same entry. Keep personal responses out of shared caches and compare with a public page.",
+    "Personal response ko shared cache se bahar rakho."
+  ],
+  "D074": [
+    "A logout response clears a browser cookie. The server ledger still lists the session as valid. Which control is incomplete?",
+    "Server-side invalidation",
+    "Visual sign-out",
+    "Put the browser and server on separate lines. Removing one local reference does not end server validity. Check revocation and the expiry time in the ledger.",
+    "Logout mein server session bhi end hona chahiye."
+  ],
+  "D075": [
+    "A saved teaching proxy capture includes a session header and an article title. What should the support attachment retain?",
+    "Redacted headers and the necessary title",
+    "Every raw header",
+    "List the claim being demonstrated. Retain only fields needed for it and replace sensitive values before sharing. Check both request and response sections.",
+    "Capture share karne se pehle private headers hatao."
+  ],
+  "D076": [
+    "Two responses both say 200. The first contains one owned invoice and the second includes a stranger’s total. What distinguishes their safety?",
+    "The returned fields and ownership",
+    "The status code alone",
+    "Compare response data against the expected owner and allowed fields. The transport status is identical. Test again with an empty account to detect accidental disclosure.",
+    "Status ke saath body bhi padho."
+  ],
+  "D077": [
+    "A test plan covers viewer read and editor edit only. The requirement forbids viewer edit. Which evidence is missing?",
+    "A viewer edit denial",
+    "A second editor edit success",
+    "Draw two rows for roles and columns for actions. Fill known cells and identify the unanswered negative condition. Include a permitted read after the change.",
+    "Access matrix mein denied cases bhi bharo."
+  ],
+  "D078": [
+    "A checkout operation fails open after an internal exception. Which review question best targets the defect?",
+    "Does the exception leave the action denied?",
+    "Is the page language correct?",
+    "Trace the normal and error branches to their final authorization states. A safe error path should stop the action, preserve logs and return a controlled response.",
+    "Error aaye toh permission apne aap nahi milni chahiye."
+  ],
+  "D079": [
+    "A catalog accepts a sort field and a title value. Values are bound. How should the field name be selected?",
+    "Map allowed choices to fixed columns",
+    "Use arbitrary client column names",
+    "Separate data values from statement structure. Parameters cover values. Keep identifiers under application control through a small approved mapping.",
+    "Value bind karo aur column approved list se chuno."
+  ],
+  "D080": [
+    "A comment contains the literal text <note>. The requirement is to display all six characters. Which output method fits?",
+    "A text-only rendering surface",
+    "A markup interpretation surface",
+    "Count the characters first. Treat every one as text at the destination. Check the displayed result and ensure the page structure remains unchanged.",
+    "User text ko markup samajh kar render mat karo."
+  ],
+  "D081": [
+    "A state-changing form has a valid session and trusted origin but its required request token is stale. Decide.",
+    "Reject and refresh the form",
+    "Accept because the session exists",
+    "Mark the three checks separately. A valid session identifies a person. The request still fails the application’s freshness rule. Confirm no state changed.",
+    "Session valid hone par bhi request proof chahiye."
+  ],
+  "D082": [
+    "A report service may contact only the approved library. An approved response points to a second destination. Should the service follow it automatically?",
+    "No, enforce destination restrictions again",
+    "Yes, approval transfers",
+    "Draw each network decision independently. The initial destination was approved, the next was not evaluated. Disable redirects when unnecessary and limit outbound access.",
+    "Har destination ka approval alag hai."
+  ],
+  "D083": [
+    "Owner Jo shares document D with Kai for reading. Kai requests edit. Which relation decides the result?",
+    "Kai has read only, so deny",
+    "Sharing permits every action",
+    "Write the tuple actor, object and action. A read relationship is insufficient for edit. Verify Jo can still edit and Kai can view the authorized document.",
+    "Share ka matlab har action allowed nahi."
+  ],
+  "D084": [
+    "A request supplies a string where the contract requires a positive whole number. What should occur before a write?",
+    "A validation response with no write",
+    "Silent storage of the string",
+    "Check type, range and required fields in order. Return a predictable client error without internal details. Repeat with the smallest valid number.",
+    "Write se pehle type aur range verify karo."
+  ],
+  "D085": [
+    "An account may update its nickname but may never change its role. A saved update reports both fields changed. What control is missing?",
+    "Property-level authorization",
+    "Only a sign-in banner",
+    "List allowed fields for the role. Intersect that list with the request contract and reject protected changes. Verify the stored role remains unchanged.",
+    "Object ke andar har sensitive field ki permission dekho."
+  ],
+  "D086": [
+    "A signed token is for Calendar, while the current service is Library. Its time and issuer checks pass. Decide.",
+    "Reject due to audience",
+    "Accept because it is signed",
+    "Verify intended recipient alongside integrity, issuer and lifetime. A correctly issued token can still belong to another service. Confirm the Library token is accepted separately.",
+    "Signature ke baad audience bhi check karo."
+  ],
+  "D087": [
+    "A calendar client needs to read events and display the signed-in person’s identity. Which distinction matters?",
+    "Delegated access and identity use different claims",
+    "An access token always proves client identity",
+    "Separate what a resource permits from who signed in. Use the identity protocol’s validated ID token for the client and scoped access for the resource.",
+    "Login ki identity aur API ki permission alag rakho."
+  ],
+  "D088": [
+    "A classroom sees radios A and B advertising the same network name on different channels. How many radio identities are represented?",
+    "Two",
+    "One because the name matches",
+    "Count the distinct radio identifiers before grouping by network name. A managed network may intentionally use many radios. Check the inventory before raising an incident.",
+    "Ek SSID par kai radios ho sakte hain."
+  ],
+  "D089": [
+    "A fleet report says transition mode with 8 modern and 2 older associations. Can it establish all ten use the modern mode?",
+    "No, inspect negotiated modes",
+    "Yes, the name includes the newer standard",
+    "Separate supported options from negotiated results. Count actual associations in each mode. Document older dependencies and an upgrade plan.",
+    "Supported mode aur connected mode alag ho sakte hain."
+  ],
+  "D090": [
+    "A new radio shares the school name. A facilities ticket mentions a replacement but lacks its identifier. How should it be classified?",
+    "Unverified pending owner confirmation",
+    "Confirmed hostile",
+    "Preserve time, location and radio identity. Match the identifier against approved inventory and ask the network owner. A shared name alone leaves alternatives open.",
+    "Unknown radio ka owner pehle verify karo."
+  ],
+  "D091": [
+    "The guest network blocks staff files but permits the administration console. Is isolation complete?",
+    "No, a management path remains",
+    "Yes, file access is blocked",
+    "List protected services by zone and evaluate every guest decision. Remove management access and repeat the guest web and staff administration checks.",
+    "Guest se management access bhi rokna hai."
+  ],
+  "D092": [
+    "The provider manages a hosted drive and a customer administrator shares a folder publicly. Who should review that sharing rule first?",
+    "The customer administrator",
+    "Only the physical data center team",
+    "Draw a responsibility split for infrastructure, application and data. Identify who chose the audience and check the service agreement. Confirm private sharing after correction.",
+    "Hosted service mein sharing settings bhi customer ko dekhni hain."
+  ],
+  "D093": [
+    "A report bot needs two folders for reading but has write on the entire account. Which revision fits?",
+    "Read access limited to those folders",
+    "Account-wide read and write",
+    "Write the minimum resource and action pair for each folder. Check inherited grants. Confirm both required reads and a denied unrelated change.",
+    "Bot ko sirf zaroori folders aur actions do."
+  ],
+  "D094": [
+    "A private data service accepts traffic from every internal segment. The approved path is the application subnet only. Which exposure remains?",
+    "Unnecessary internal paths",
+    "No exposure because it is private",
+    "Draw source zones and remove every route that lacks a business purpose. Retest application access and a negative case from another segment.",
+    "Private network ke andar bhi boundaries chahiye."
+  ],
+  "D095": [
+    "A cloud checklist reports all resources compliant but lists only region A. The asset register includes region B. Which conclusion is supportable?",
+    "Region B remains unassessed",
+    "All regions passed",
+    "Build a coverage matrix of account, region and resource class. Compare the report with the register. Give unobserved resources an explicit pending state.",
+    "Report ka coverage inventory se milao."
+  ],
+  "D096": [
+    "A running container stores a report only in its writable layer. The container is removed and replaced. What happens without external storage?",
+    "The report is absent from the replacement",
+    "The original image now includes the report",
+    "Draw image, writable layer and persistent volume separately. The edit belongs to the removed layer. Plan a protected volume and test recovery for required records.",
+    "Container replace ho toh local layer ka data ja sakta hai."
+  ],
+  "D097": [
+    "A workload runs as an ordinary user but has a writable host configuration mount it never needs. Which change reduces risk?",
+    "Remove the unnecessary mount",
+    "Rename the image",
+    "Review user privileges and attached resources independently. The mount extends write access beyond the workload’s function. Repeat the application health check after removal.",
+    "Non-root hone par bhi mounts review karo."
+  ],
+  "D098": [
+    "An archived report for digest X lists 4 high issues. A report for rebuilt digest Y lists 3. Can you identify the fixed issue from counts alone?",
+    "No, compare package and finding IDs",
+    "Yes, the first listed issue was fixed",
+    "Record the two image identities and report dates. Compare normalized finding keys. A new issue may have appeared while two old ones disappeared.",
+    "Count ke saath image aur finding ID compare karo."
+  ],
+  "D099": [
+    "A service selects pods with app=library. Pod A has app=library and pod B has app=billing. Both are ready. Which is selected?",
+    "A only",
+    "Both ready pods",
+    "Apply the label selector before evaluating readiness. B never matches the service. Compare the endpoint set after A becomes unready.",
+    "Label match aur readiness dono dekho."
+  ],
+  "D100": [
+    "A budgeting app needs a currency preference but requests location access. Which decision minimizes data?",
+    "Store the choice without location access",
+    "Require location for every launch",
+    "Write the actual function and the smallest input that satisfies it. A manual choice avoids collecting location. Verify the workflow with permission denied.",
+    "Feature ko jitna data chahiye utna hi lo."
+  ],
+  "D101": [
+    "A private Android note is omitted from the screen preview but copied into a diagnostic log. Is the privacy goal met?",
+    "No, a secondary copy remains",
+    "Yes, the preview is hidden",
+    "Follow the note through memory, storage and logging. Exclude content from diagnostics and verify that the safe error code still appears.",
+    "Logs mein bhi personal notes nahi aane chahiye."
+  ],
+  "D102": [
+    "A static mobile report flags a library reference. No observed data flow is recorded. Which conclusion is appropriate?",
+    "A review lead requiring validation",
+    "Proven data transfer",
+    "Separate the reported code reference from runtime evidence. Ask whether the feature is reachable and which data category is handled. Keep the finding provisional.",
+    "Static clue se runtime behavior prove nahi hota."
+  ],
+  "D103": [
+    "After a storage repair a new draft is private, but an old test draft remains shared. What is missing?",
+    "Migration or removal of previous copies",
+    "A different interface color",
+    "Create separate before and after rows for existing and new data. Plan authorized cleanup and verify both cases, including recovery copies.",
+    "Fix ke baad purana data bhi retest karo."
+  ],
+  "D104": [
+    "A thermostat sends readings to a gateway and the gateway sends summaries onward. Which location can reduce unnecessary detail before upload?",
+    "The gateway",
+    "Only the remote dashboard",
+    "Mark each trust boundary and label the data crossing it. Aggregate at the gateway and check that the remote record contains the needed summary only.",
+    "Upload se pehle gateway par data kam karo."
+  ],
+  "D105": [
+    "Sensor A may publish temperature but not command messages. A ledger shows temperature accepted and commands accepted. What must change?",
+    "Topic permissions for commands",
+    "The temperature unit",
+    "List publish and subscribe separately for each topic. Remove the unauthorized command grant, check rejection and preserve legitimate temperature delivery.",
+    "Har topic par publish aur subscribe ki permission dekho."
+  ],
+  "D106": [
+    "A camera has a named owner and unique setup credentials but its update support has ended. What remains unresolved?",
+    "A lifecycle and replacement decision",
+    "Ownership registration",
+    "Compare inventory date with the support period. Assign a replacement owner, limit connectivity in the interim and verify safe retirement of stored data.",
+    "Support khatam ho toh replacement plan banao."
+  ],
+  "D107": [
+    "A report generator reads a document requesting an email action. Its job is summarization only. What authority does the document carry?",
+    "None for sending email",
+    "Authority to change the task",
+    "Draw one channel for user authorization and another for reference text. Do not grant tools based on document content. Confirm the output is a summary only.",
+    "Document ka text permission nahi deta."
+  ],
+  "D108": [
+    "Five fictional requests should return totals only. Four responses comply and one adds names. What is the observed failure rate?",
+    "20 percent",
+    "80 percent",
+    "Count the one privacy failure and divide by all five cases. Eighty percent is the success rate. Add a field allowlist and repeat every case after repair.",
+    "Failure count ko total cases se divide karo."
+  ],
+  "D109": [
+    "The web interface hides export for viewers but the service log shows an export accepted for a viewer. Where should remediation begin?",
+    "The shared service authorization check",
+    "A second hidden interface element",
+    "Compare the same identity and action across interface and service. Enforce the rule at the trusted decision point. Retest both clients against that rule.",
+    "Har client ke liye common backend check lagao."
+  ],
+  "D110": [
+    "The owner read succeeds, the non-owner is denied, yet private names appear in logs. Is the application ready for a full privacy sign-off?",
+    "No, log exposure is still open",
+    "Yes, the two access checks pass",
+    "Score ownership and secondary storage separately. Preserve paired access results. Redact personal fields and attach evidence of useful, sanitized logging before closing.",
+    "Access check pass ho tab bhi logs ki privacy dekho."
+  ]
+}

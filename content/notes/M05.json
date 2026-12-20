@@ -1,0 +1,422 @@
+{
+  "D111": {
+    "lead": "Imagine a school where students can open the library website and only librarians can update its catalogue. A firewall controls which network conversations may cross a boundary. The website still decides who can edit a book.",
+    "types": [
+      [
+        "Packet filter",
+        "Each packet has a source, a destination and a protocol. TCP and UDP add ports. A stateless filter compares that information with rules for each packet independently."
+      ],
+      [
+        "Stateful filter",
+        "The device keeps a short-lived record of a permitted conversation. A reply matching that record can come back without a general rule opening the client network to new requests."
+      ],
+      [
+        "Zone and direction",
+        "A zone groups systems with similar needs. Ingress means entering the chosen interface, egress means leaving it. State the viewpoint before naming a direction."
+      ],
+      [
+        "Default deny",
+        "Anything outside the allowed cases is refused. Document essential dependencies such as name resolution so a narrow policy still supports normal use."
+      ]
+    ]
+  },
+  "D112": {
+    "lead": "Large organisations may need different treatment for browsing, backups and business applications even when all use HTTPS. A next-generation firewall (NGFW) adds context to the addresses and ports in a traditional policy.",
+    "types": [
+      [
+        "Application recognition",
+        "A classifier looks at protocol behaviour and available metadata to estimate which application is speaking. Encryption or a new application version can leave the classification uncertain."
+      ],
+      [
+        "Identity policy",
+        "A rule can refer to a group such as Payroll when a trusted identity source provides a current mapping. A shared device or an expired mapping may make that attribution unreliable."
+      ],
+      [
+        "Threat inspection",
+        "An integrated intrusion prevention system can flag or block traffic matching a known pattern. Inspection coverage varies with visibility and enabled features."
+      ],
+      [
+        "Rule order",
+        "In a first-match list, a broad permission above a narrow restriction can make the restriction unreachable. Read the effective order, including inherited policies and exceptions."
+      ]
+    ]
+  },
+  "D113": {
+    "lead": "A pfSense firewall connects networks through interfaces. Think of a fictional office diagram with an internet connection, an employee segment and a guest segment. A packet from a visitor reaches the guest interface first.",
+    "types": [
+      [
+        "Interface rules",
+        "Ordinary interface rules examine arriving traffic. A rule allowing visitors to reach the public timetable belongs to their inbound path. Traffic between devices on the same local segment may never reach the firewall."
+      ],
+      [
+        "Rule groups",
+        "Aliases give names to sets of hosts or ports. A changed alias can affect many policies. Floating and interface group rules can also influence the decision before the individual interface list."
+      ],
+      [
+        "Logs and states",
+        "A log records a selected decision. A state records an ongoing conversation. A new policy and an existing session can therefore appear to disagree."
+      ],
+      [
+        "Change safety",
+        "A protected configuration backup, a rollback plan and examples of required and forbidden paths make a review repeatable. Configuration files can contain secrets."
+      ]
+    ]
+  },
+  "D114": {
+    "lead": "A virtual private network (VPN) carries traffic through a protected tunnel between two endpoints. To picture encapsulation, imagine an inner envelope addressed to an office computer inside an outer envelope addressed to the office gateway.",
+    "types": [
+      [
+        "Remote access",
+        "One device connects to a gateway. The organisation needs to establish which person and device are connecting and what resources they may use."
+      ],
+      [
+        "Site to site",
+        "Two gateways carry selected traffic between networks. A branch employee might use the connection without having a VPN client on their laptop."
+      ],
+      [
+        "Tunnel boundary",
+        "The outer addresses guide delivery. The inner traffic becomes available at the far end. Application encryption can keep content protected beyond that point."
+      ],
+      [
+        "Privacy",
+        "A local network can still observe timing and volume. The gateway operator may see destinations and some traffic. Websites may recognise signed-in visitors through their accounts."
+      ]
+    ]
+  },
+  "D115": {
+    "lead": "IP security (IPsec) protects traffic at the network layer. Applications can continue to send ordinary IP packets while hosts or gateways apply an agreed policy. Separate the decision about which traffic needs protection from how the peers establish it.",
+    "types": [
+      [
+        "Selectors",
+        "A policy describes relevant address ranges, protocols and sometimes ports. Traffic may be protected, passed without IPsec or discarded. The two ends need compatible policies."
+      ],
+      [
+        "IKE",
+        "Internet Key Exchange authenticates peers and negotiates the settings needed to protect traffic. A peer might prove its identity using a certificate. This identifies the peer at the tunnel boundary."
+      ],
+      [
+        "Security association",
+        "An association contains the agreed protection state for one direction of traffic. Encapsulating Security Payload (ESP) commonly supplies confidentiality and integrity."
+      ],
+      [
+        "Transport and tunnel",
+        "Transport mode protects the payload of the original IP packet. Tunnel mode places the whole original packet inside a new one, as in a gateway link between offices."
+      ]
+    ]
+  },
+  "D116": {
+    "lead": "The label SSL VPN survives in product names. Modern remote access should use supported versions of Transport Layer Security (TLS). The browser or client checks the gateway identity before a user relies on the connection.",
+    "types": [
+      [
+        "Portal access",
+        "A web portal may present selected applications through a browser. Its reach depends on which services the gateway publishes for the signed-in person."
+      ],
+      [
+        "Client tunnel",
+        "A client can carry traffic for several applications. A full tunnel routes most or all traffic through the gateway. A split tunnel directs selected routes through it and lets other traffic leave locally."
+      ],
+      [
+        "Trust checks",
+        "A trusted certificate chain and a matching host name establish the named server. A client certificate can also identify a device. User authentication and access policy remain separate decisions."
+      ],
+      [
+        "Routing details",
+        "Name resolution, IPv6 and internal exceptions affect what really traverses the tunnel. A connected indicator alone cannot describe every path."
+      ]
+    ]
+  },
+  "D117": {
+    "lead": "An intrusion detection system (IDS) reports observations that deserve attention. An intrusion prevention system (IPS) can intervene as traffic or activity occurs. Both need a definition of suspicious behaviour and a way to explain a decision.",
+    "types": [
+      [
+        "Network visibility",
+        "A sensor on a mirrored connection sees a copy of traffic crossing that point. It can describe the conversation but may have little visibility into encrypted content or the process responsible."
+      ],
+      [
+        "Host visibility",
+        "A sensor on a machine can associate events with users, files or processes. It covers that machine while its collection service is healthy."
+      ],
+      [
+        "Passive and inline",
+        "A passive sensor can raise an alert. An inline control can stop traffic, so an incorrect judgement can interrupt a legitimate service."
+      ],
+      [
+        "Errors",
+        "A false positive is a warning about benign activity. A false negative is a missed case. A quiet console could reflect a healthy environment or a silent sensor."
+      ]
+    ]
+  },
+  "D118": {
+    "lead": "A detection rule turns a security question into a condition on observable events. Begin with a sentence such as “A staff account has repeated sign-in failures in a short period.” Decide what counts as one event and who should review a match.",
+    "types": [
+      [
+        "Signature",
+        "A specified pattern looks for a known combination of fields. It is easy to explain when the data exists and the wording stays stable."
+      ],
+      [
+        "Anomaly",
+        "A baseline describes ordinary activity for a comparable group and time period. A large departure is a reason to look closer. An annual enrolment period can be unusual and legitimate."
+      ],
+      [
+        "Threshold",
+        "A count needs a grouping key and a time window. Five failures across a whole school tell a different story from five affecting one account."
+      ],
+      [
+        "Tuning",
+        "Compare confirmed warnings with ordinary events, check what a proposed exception would hide and give each exception a review date."
+      ]
+    ]
+  },
+  "D119": {
+    "lead": "A useful detector should recognise intended examples and leave ordinary activity alone. A small collection of labelled fictional records makes the meaning of a match visible before anyone relies on a dashboard.",
+    "types": [
+      [
+        "Positive cases",
+        "A test record that ought to match measures one aspect of coverage. Include boundary values, such as exactly three events when the rule says at least three."
+      ],
+      [
+        "Negative cases",
+        "An ordinary event that should stay quiet reveals overbroad conditions. Duplicate copies of the same record should not count as separate actions."
+      ],
+      [
+        "Precision",
+        "If eight of ten warnings really need attention, precision is 8 ÷ 10, or 80%. It answers how often a warning is useful."
+      ],
+      [
+        "Recall",
+        "If those eight belong to a set of sixteen known relevant events, recall is 8 ÷ 16, or 50%. Accurate warnings can still miss important cases."
+      ]
+    ]
+  },
+  "D120": {
+    "lead": "Snort 3 is a network inspection engine. Imagine a fictional classroom sensor receiving a recording of a normal web request. The engine interprets the packets, compares the available information with its policy and produces a record if a rule matches.",
+    "types": [
+      [
+        "Acquisition",
+        "The data acquisition layer (DAQ) supplies packets from a source such as a saved capture or network interface. A recording contains only what the original sensor could collect."
+      ],
+      [
+        "Inspection",
+        "Decoders interpret packet headers and inspectors make sense of protocols. Stream processing can put related pieces together before interpretation."
+      ],
+      [
+        "Rules",
+        "A rule identifies a relevant kind of traffic and the conditions of interest. A rule identifier and revision help reviewers identify exactly which definition was used."
+      ],
+      [
+        "Output",
+        "A configured logger records selected fields. An alert message describes why a condition matched. Confirm the actual disposition separately when reviewing a prevention decision."
+      ]
+    ]
+  },
+  "D121": {
+    "lead": "Suricata can describe a network conversation in several records. Its EVE output uses JSON, a text format containing named fields and values. A reader can use those names to separate a detection from ordinary network activity.",
+    "types": [
+      [
+        "Alert record",
+        "The event type identifies a rule match. The alert section can include a signature, category, severity and action. Severity expresses the rule author's estimate."
+      ],
+      [
+        "Flow record",
+        "A flow summarises a conversation with characteristics such as duration, packet counts and bytes in each direction. A large transfer may have a routine explanation."
+      ],
+      [
+        "Protocol record",
+        "Depending on configuration and visibility, an event may describe a DNS question, HTTP transaction or TLS connection."
+      ],
+      [
+        "Joining records",
+        "A flow identifier helps group related observations from the same sensor. Check the time range and sensor identity too, especially when several collectors write to one index."
+      ]
+    ]
+  },
+  "D122": {
+    "lead": "Two sensors watching the same fictional transfer can produce different totals. Snort and Suricata each have their own parsing, policy and output choices. A fair comparison starts with the question an analyst must answer.",
+    "types": [
+      [
+        "Equivalent input",
+        "Use the same approved sample, time interval and observation point in a comparison. Note any missing packets and whether both engines saw both directions."
+      ],
+      [
+        "Equivalent policy",
+        "Rule language has similarities across engines, but defaults, supported features and revisions differ. Compare intended behaviour with the same labelled examples."
+      ],
+      [
+        "Capacity",
+        "Throughput measures volume per second. Latency measures delay. Dropped packets describe incomplete observation. A high throughput number means little without the associated loss and workload."
+      ],
+      [
+        "Usability",
+        "Consider the context available to reviewers, the cost of storing it and the effort required to explain false alarms. More messages may simply mean more event types are enabled."
+      ]
+    ]
+  },
+  "D123": {
+    "lead": "Wazuh brings information from many machines into a central place for analysis. Follow one ordinary sign-in record through the system to understand why an event on a laptop might take time to appear in a dashboard.",
+    "types": [
+      [
+        "Agent",
+        "A small service on a monitored endpoint gathers configured log or file information and forwards it. Some equipment sends supported logs without an installed agent."
+      ],
+      [
+        "Server",
+        "The manager receives events. A decoder turns recognised text into fields and rules examine those fields to decide which observations merit alerts."
+      ],
+      [
+        "Indexer",
+        "The indexer stores searchable documents. Storage depends on event volume, selected fields, retention and replication. A backlog can delay the newest results."
+      ],
+      [
+        "Dashboard",
+        "The dashboard queries indexed information and shows charts and records. Its time range and access permissions affect what the viewer sees. A missing entry could originate at any earlier stage."
+      ]
+    ]
+  },
+  "D124": {
+    "lead": "Windows and Linux can describe similar events in different ways. A central dashboard is useful because it can present both together, provided the original meaning of each source survives processing.",
+    "types": [
+      [
+        "Original event",
+        "A Windows record has a provider and event identifier. A Linux authentication message might instead contain a service name, account and result in text. Keep a reference to the source when explaining either."
+      ],
+      [
+        "Decoded fields",
+        "A decoder may extract the account name and machine. An absent field can mean the message format was unrecognised. Unknown and successful are different outcomes."
+      ],
+      [
+        "Rule level",
+        "A Wazuh level indicates the significance assigned by a rule. A moderate alert on a payroll server may need quicker attention than a louder one on an isolated demo machine."
+      ],
+      [
+        "Dashboard scope",
+        "Check the agent, rule, time zone, time range and filters before comparing counts between hosts."
+      ]
+    ]
+  },
+  "D125": {
+    "lead": "File integrity monitoring (FIM) compares a file with a previous description of it. A change to a policy file can be expected during an approved update or important when no change was planned.",
+    "types": [
+      [
+        "Baseline",
+        "The first trusted record can include a digest of file contents, size, owner and permissions. A digest helps check whether two copies contain the same bytes."
+      ],
+      [
+        "Monitoring mode",
+        "Scheduled checks compare snapshots at intervals. Real-time observation can report a change closer to the moment it happens. Coverage varies by platform and configuration."
+      ],
+      [
+        "Attribution",
+        "An authentication record shows that a session began. Additional audit information may connect a particular process and account to the change. Time proximity alone leaves the author uncertain."
+      ],
+      [
+        "Validation",
+        "In a fictional test set, compare an approved update, an unexplained change and an unchanged file. Each should yield a decision that a reviewer can justify."
+      ]
+    ]
+  },
+  "D126": {
+    "lead": "Zero trust is an approach to deciding access to a specific resource. A computer inside the office still needs to establish its identity, meet device requirements and request an action its user is allowed to perform.",
+    "types": [
+      [
+        "Policy decision",
+        "The decision considers the user, device condition, requested action and context. A policy enforcement point applies the decision at a gateway, service or endpoint."
+      ],
+      [
+        "Reassessment",
+        "Changes such as a disabled account or unhealthy device can trigger a new decision. Short sessions and revocation support limit the life of an outdated grant."
+      ],
+      [
+        "Network access control",
+        "NAC can place a device into an appropriate network segment based on identity and posture. A visitor may receive internet access only."
+      ],
+      [
+        "Microsegmentation",
+        "Smaller boundaries restrict which workloads can communicate. A website might reach its own database through a defined service while another application has no route to it."
+      ]
+    ]
+  },
+  "D127": {
+    "lead": "Remote work involves two common paths. An employee may need a private payroll application or a public file-sharing service. Security services can apply different policies to each destination even when both open in one browser.",
+    "types": [
+      [
+        "ZTNA",
+        "Zero Trust Network Access brokers a connection to an approved private application using identity and context. The employee can receive access to one application without general access to its network."
+      ],
+      [
+        "SWG",
+        "A secure web gateway checks web use against policy, such as permitted destinations and download categories. Its visibility depends on how traffic reaches it."
+      ],
+      [
+        "CASB",
+        "A cloud access security broker helps control how cloud applications handle data. It may inspect activity through an application interface or mediate traffic directly."
+      ],
+      [
+        "SSE and SASE",
+        "Security Service Edge groups cloud-delivered security services. Secure Access Service Edge combines those functions with wide-area networking, including software-defined routing between locations."
+      ]
+    ]
+  },
+  "D128": {
+    "lead": "Product names are easier to understand by placing each product on a diagram. Picture a worker opening an internal finance tool and later reading a public help page. Different controls may record these two actions.",
+    "types": [
+      [
+        "Palo Alto Networks NGFW",
+        "A firewall policy can consider zones, the identified application and identity information when available. A traffic record can show the matching policy and disposition at that firewall."
+      ],
+      [
+        "Zscaler Internet Access",
+        "ZIA concerns internet and public cloud access. A web policy may allow a help site and restrict a particular type of upload. A record can describe the web decision."
+      ],
+      [
+        "Zscaler Private Access",
+        "ZPA mediates access to selected private applications. A decision may depend on the user, device posture and the application definition."
+      ],
+      [
+        "Common vocabulary",
+        "For each product, identify the requester, protected resource, policy, enforcement location and recorded evidence. Specific fields vary with configuration and licensing."
+      ]
+    ]
+  },
+  "D129": {
+    "lead": "Consider a remote teacher viewing a class list. Several controls participate in the same visit, each with its own decision. Combining their records can explain a failure much more precisely than a single red warning.",
+    "types": [
+      [
+        "Connection",
+        "The VPN gateway authenticates the device or user and creates a protected route. A successful connection says the tunnel exists."
+      ],
+      [
+        "Reachability",
+        "A firewall checks whether that route can reach the application. A permitted conversation can still end in an application error or an access refusal."
+      ],
+      [
+        "Inspection",
+        "An IDS may report a pattern in the visible traffic. An inline IPS may take action. Verify which device handled this particular path."
+      ],
+      [
+        "Application and review",
+        "The application records the authorised action and result. A shared request identifier or a well-supported time correlation helps an analyst link the records, assign a cause and check the correction."
+      ]
+    ]
+  },
+  "D130": {
+    "lead": "A defensible design explains what ordinary users need, where a refusal should occur and how anyone would know. Take a clinic with a check-in desk, a records service and a separate guest network.",
+    "types": [
+      [
+        "Permitted path",
+        "A receptionist needs check-in access through the application. The application may need a narrow connection to its database. These permissions belong to different identities."
+      ],
+      [
+        "Denied path",
+        "Visitors need internet access. A boundary can keep visitor devices away from the records network while the application independently enforces patient privacy."
+      ],
+      [
+        "Observation",
+        "An expected refusal in a firewall log demonstrates one enforcement decision. A separate sign-in alert needs context from the identity system. Neither record alone implies lost data."
+      ],
+      [
+        "Continuity",
+        "If a protective change disrupts check-in, an authorised rollback and a monitored temporary procedure can preserve care. Retest routine work and the intended restriction together."
+      ]
+    ]
+  }
+}

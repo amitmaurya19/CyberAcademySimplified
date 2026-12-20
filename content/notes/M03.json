@@ -1,0 +1,430 @@
+{
+  "D046": {
+    "lead": "Identity describes an actor in a system. An actor could be a person, an application or a background service. A user name is a claim about identity. The system needs separate evidence for who is present and what they may do.",
+    "types": [
+      [
+        "Identification and authentication",
+        "A user supplies an identifier. A verifier checks evidence associated with that identity, such as a registered authenticator. Successful authentication establishes a session under that account."
+      ],
+      [
+        "Authorization",
+        "A policy compares the subject, resource, requested action and context. A teacher may view a class list but need a separate grant to export it. The service should check each sensitive operation."
+      ],
+      [
+        "Accounting",
+        "A protected log records the actor, action, time, resource reference and outcome. Keep secrets and unnecessary personal details out of it. Logs help reconstruct what happened and support access reviews."
+      ]
+    ]
+  },
+  "D047": {
+    "lead": "An authentication factor is a kind of evidence. Adding a second check helps when it is independent of the first. Consider what a person would need to replace if their device were lost.",
+    "types": [
+      [
+        "Knowledge",
+        "A password or PIN is something the user knows. Asking for two memorized answers still draws on one kind of evidence. Password managers help users maintain distinct credentials."
+      ],
+      [
+        "Possession",
+        "A registered physical key or trusted device can demonstrate possession. A passkey uses a cryptographic credential bound to a relying party. A compatible authenticator can check a local PIN or biometric before use."
+      ],
+      [
+        "Inherence",
+        "A fingerprint or face measurement is something a person is. Biometric comparison is probabilistic, with false accept and false reject rates. Devices commonly use this check locally to unlock a credential."
+      ]
+    ],
+    "detail": "A session carries the result of authentication forward. Sensitive changes may require a fresh check. Enrollment, device replacement and recovery must receive as much attention as normal sign-in."
+  },
+  "D048": {
+    "lead": "Access control answers whether a subject may perform an action on a resource. Policies differ in who defines rights and what information the decision uses. Multiple models can coexist.",
+    "types": [
+      [
+        "Discretionary and mandatory",
+        "Discretionary access control lets an authorized owner share an object with named users. Mandatory access control uses centrally governed labels and rules. A file owner cannot simply override a required classification restriction."
+      ],
+      [
+        "Role-based access control",
+        "RBAC assigns rights to roles such as reader, reviewer and publisher. People gain rights through assigned roles. A role makes repeated decisions easier to manage, but overly broad roles can give every member extra access."
+      ],
+      [
+        "Attribute-based access control",
+        "ABAC evaluates attributes such as department, resource sensitivity, device status and time. A policy might require a matching region and an active shift. Missing attributes need a defined safe outcome."
+      ]
+    ],
+    "detail": "Least privilege limits access to what the task requires. Separation of duties can require different people to prepare and approve one payment. Check the final effective policy, including any explicit denial rules."
+  },
+  "D049": {
+    "lead": "A sign-in service needs a way to check a password without retaining a readable copy. A password verifier is a record derived by a specialized library for that purpose. Only authorized service components should be able to access it.",
+    "types": [
+      [
+        "Salt",
+        "A fresh random value for each password record allows identical passwords to produce different stored results. The salt is stored with the record so that verification can be repeated. It does not need to be a shared secret."
+      ],
+      [
+        "Password hashing",
+        "A maintained password hashing library manages the algorithm, salt and comparison. Algorithms designed for passwords, such as Argon2id, include tunable resource costs. Use established guidance and supported implementations for the deployment environment."
+      ],
+      [
+        "Cost and migration",
+        "A cost setting balances protection against the time and memory available for legitimate sign-ins. Store algorithm and parameter versions. A service can upgrade older records after a successful sign-in using its library’s supported rehash path."
+      ]
+    ],
+    "detail": "Never put passwords into logs, support tickets or demonstration files. A reset mechanism can issue a new credential without revealing an old one."
+  },
+  "D050": {
+    "lead": "Offline password risk concerns what happens if a copy of authentication records leaves its protected environment. The application’s live sign-in controls cannot govern every copy stored elsewhere. The defensive task is to reduce exposure and have a recovery plan.",
+    "types": [
+      [
+        "Live controls",
+        "Rate limits, additional factors and suspicious sign-in alerts apply to the running service. They can limit misuse of an account but do not control who reads an exported database."
+      ],
+      [
+        "Stored records",
+        "Protect primary storage, backups, discarded snapshots and diagnostic exports. Limit administrative access and track approved copies, retention and deletion. Use specialized salted password verifiers throughout the system."
+      ],
+      [
+        "Assessment evidence",
+        "Names such as Hashcat or John the Ripper may appear in a risk discussion. The management question is whether storage policy and exposure controls are adequate. Use a written configuration review and synthetic evidence, without collecting anyone’s credentials."
+      ]
+    ]
+  },
+  "D051": {
+    "lead": "A login service should allow legitimate users back in while responding to suspicious patterns. The balance involves prevention, detection and recovery. A single account lockout counter cannot make all three decisions.",
+    "types": [
+      [
+        "Throttling",
+        "A rate limit bounds repeated requests over time. Progressive delays slow repeated failures. A temporary lock can allow a pause but may also interrupt a legitimate person. Use controlled classroom logs to check the intended policy."
+      ],
+      [
+        "Additional verification",
+        "A step-up check asks for stronger proof before an unusually sensitive action. A phishing-resistant authenticator helps bind a sign-in to the intended service. Account recovery should have equivalent safeguards."
+      ],
+      [
+        "Monitoring",
+        "Look at outcomes by account, time window and service. Distinguish a recurring client error from a broad incident. Product names such as Hydra only identify an automated sign-in risk in this course. Avoid collecting passwords in event data."
+      ]
+    ]
+  },
+  "D052": {
+    "lead": "An on-path threat occurs when an intermediary can observe or influence messages between two parties. The familiar term man-in-the-middle describes this position. A network path can also include legitimate relays, such as an organization’s approved web gateway.",
+    "types": [
+      [
+        "Confidentiality",
+        "An exposed message can reveal data to an unintended reader. Encryption protects content across the segment where it is applied. Endpoints and authorized termination points still handle readable data."
+      ],
+      [
+        "Integrity and authentication",
+        "Integrity checks help detect changes to protected messages. Authentication helps a client establish that it is talking to the intended service. Accepting an unverified identity defeats that assurance."
+      ],
+      [
+        "Trust boundaries",
+        "Draw a separate line for each connection. If a proxy ends one encrypted connection and starts another, verify the protection, identity checks and logging policy on each side."
+      ]
+    ]
+  },
+  "D053": {
+    "lead": "Address Resolution Protocol provides local IPv4-to-hardware address mappings. Ordinary ARP messages do not contain strong proof of the sender’s identity. An incorrect mapping can interrupt communication or direct traffic through an unintended device.",
+    "types": [
+      [
+        "Normal change",
+        "A replaced gateway, a redundancy event or a moved device can alter an address mapping. Compare owner-approved maintenance records, device inventory and recorded times before deciding whether a change is expected."
+      ],
+      [
+        "Warning signs",
+        "Repeated inconsistent entries for a critical gateway, duplicate-address warnings or a sudden local connectivity problem justify investigation. Any one observation may also have an ordinary cause."
+      ],
+      [
+        "Protective controls",
+        "Managed switches may check ARP information against trusted address bindings. Segmentation reduces the affected area. Correct certificate validation and protected application traffic provide another independent layer of assurance."
+      ]
+    ]
+  },
+  "D054": {
+    "lead": "Protection against an untrusted intermediary works best when several layers have independent responsibilities. Start at the device, follow its connection through the local network and identify where the application’s protection begins and ends.",
+    "types": [
+      [
+        "Endpoint and application",
+        "Maintain a trusted certificate store and accurate time. Applications should verify the intended hostname and certificate path and stop safely on validation errors. An approved support procedure should resolve the cause."
+      ],
+      [
+        "Access network",
+        "Use managed Wi-Fi profiles that validate the expected identity where supported. Limit guest reachability, control network admission and review unexpected address changes against authoritative records."
+      ],
+      [
+        "Enterprise gateway",
+        "Where inspection is authorized, document the purpose, affected traffic, data handling and who can administer the gateway. Check the upstream certificate too. Minimize retained content while keeping useful operational events."
+      ]
+    ]
+  },
+  "D055": {
+    "lead": "The confidence of a security claim depends on how closely the available evidence matches its prerequisites. Think of an advisory as a set of required conditions. A mismatch changes what can be claimed even when the headline sounds relevant.",
+    "types": [
+      [
+        "Necessary conditions",
+        "Product family, edition, release, enabled feature and deployment mode may all matter. Write the conditions separately so that a matching version cannot hide a missing feature requirement."
+      ],
+      [
+        "Evidence ranking",
+        "A current owner-attested record may be stronger than a historical label. Compare the collection time and stable asset ID. Preserve both sources when they conflict and state who can resolve the difference."
+      ],
+      [
+        "Verdict",
+        "Confirmed means the relevant conditions are supported. Pending means evidence is incomplete. Excluded means a required condition is absent under the stated circumstances. Each verdict needs a date and a reason to revisit it."
+      ]
+    ]
+  },
+  "D056": {
+    "lead": "Security teams sometimes cite a validation framework such as Metasploit in a report. A framework is a collection of capabilities and conventions. Naming the software does not establish authorization, successful validation or impact. The useful skill here is judging the existing documentation.",
+    "types": [
+      [
+        "Before a review",
+        "Look for the business objective, scope, accountable owner, time window and approved limits. A stop condition defines when the team must halt and inform the owner."
+      ],
+      [
+        "Evidence during review",
+        "An acceptable classroom report identifies the fictional asset, known state, expected decision, observed result and any uncertainty. A product logo or screenshot without context has little evidentiary value."
+      ],
+      [
+        "After the review",
+        "Look for recovery confirmation, unresolved changes, evidence retention rules and the responsible person. A rollback plan should describe how a known good state is identified and who can authorize the return."
+      ]
+    ]
+  },
+  "D057": {
+    "lead": "A validation report tests a claim by comparing a prediction with an observation. Read it in two passes. First find what actually happened. Then judge whether the explanation goes beyond the recorded facts.",
+    "types": [
+      [
+        "Expectation",
+        "Write the policy in plain words. For example, a reader may view an assigned document and may never publish it. These are two requirements and need two independent observations."
+      ],
+      [
+        "Observation",
+        "A useful row names the release, role, action, object class, time and outcome. A saved decision record is more specific than a broad statement such as access looked correct."
+      ],
+      [
+        "Scope of inference",
+        "One denied request establishes a result for that case. A stronger conclusion needs representative roles, actions and versions. A blank test result should remain openly pending."
+      ]
+    ]
+  },
+  "D058": {
+    "lead": "A repair has two jobs. It must remove or reduce the security problem, and it must leave the required service usable. Assurance means having enough trustworthy evidence to explain why the change meets both conditions.",
+    "types": [
+      [
+        "Patch management",
+        "Record the installed release and the intended supported release. A downloaded update, an installed update and an active updated service are separate states. Restart requirements can affect the final state."
+      ],
+      [
+        "Service restriction",
+        "If a permanent change must wait, limit access to the necessary users and paths. Give temporary controls an owner and review date. Explain any remaining exposure."
+      ],
+      [
+        "Recovery evidence",
+        "Compare current health, access decisions and monitoring with an approved baseline. Include a representative legitimate operation, a disallowed operation and the recovery owner’s decision."
+      ]
+    ]
+  },
+  "D059": {
+    "lead": "Linux security combines the identity running each process with the resources it can access. A service account may have no interactive desktop and still be able to modify important data.",
+    "types": [
+      [
+        "Accounts and privileges",
+        "Human accounts should be individually attributable. A system service commonly has a dedicated account. Review who can change its settings, restart it or obtain administrative privileges through sudo."
+      ],
+      [
+        "Files and processes",
+        "Check the owning account and group, directory traversal, file permissions and any additional access policies. Consider configuration files and parent directories as well as the program’s own files."
+      ],
+      [
+        "Maintenance and monitoring",
+        "Compare enabled services with the machine’s purpose. Review package support, effective update state and logs for authentication or service changes. A disabled unused service reduces maintenance obligations as well as exposure."
+      ]
+    ]
+  },
+  "D060": {
+    "lead": "Windows represents users, groups and service identities as security principals. When a user signs in, Windows constructs an access token containing identity and group information. An application’s effective token helps determine what it may do.",
+    "types": [
+      [
+        "NTFS permissions",
+        "An access control list records allowed and denied operations. Entries can apply directly or be inherited from a parent directory. Use effective access for the intended user because multiple groups can affect the decision."
+      ],
+      [
+        "Elevation",
+        "User Account Control (UAC) helps distinguish ordinary activity from actions requiring elevated permission. An elevation prompt is a decision to review the operation and publisher. Routine work should use ordinary rights."
+      ],
+      [
+        "Protection and records",
+        "Endpoint protection such as Microsoft Defender can report suspicious behavior and protection status. Windows event logs can record sign-ins, policy decisions and service actions when relevant auditing is enabled. Check collection coverage before relying on silence."
+      ]
+    ]
+  },
+  "D061": {
+    "lead": "A privilege boundary separates actions that an ordinary identity may perform from more sensitive actions. Privilege escalation describes an unintended increase in effective authority. It can arise from excessive rights, defective software or unsafe delegation.",
+    "types": [
+      [
+        "Vertical and horizontal",
+        "Vertical escalation means gaining a more powerful capability. Horizontal access crosses between users or records at the same apparent level. Both can reveal gaps between expected and effective authorization."
+      ],
+      [
+        "Trusted inputs",
+        "A privileged service depends on its settings, update mechanism and administrative decisions. The people who can alter those inputs must be appropriately authorized. Record ownership and approval responsibilities explicitly."
+      ],
+      [
+        "Prevention",
+        "Keep elevated work separate, apply supported updates, remove unused permissions and protect service configuration. Compare ordinary and administrative outcomes using reviewed classroom records and confirm that required actions still work."
+      ]
+    ]
+  },
+  "D062": {
+    "lead": "Active Directory Domain Services is a directory and identity system used to organize users, computers and policy. A directory is a structured collection of named objects with attributes and relationships.",
+    "types": [
+      [
+        "Domains and forests",
+        "A domain groups objects under a shared administrative and naming context. A domain controller stores directory data and provides identity services. A forest contains domains sharing common directory definitions and trust relationships."
+      ],
+      [
+        "Organizational units",
+        "An organizational unit (OU) groups objects for administration and can receive delegated management or linked policy. Moving a user to an OU can change applied policy. Resource access is normally granted through permissions and groups."
+      ],
+      [
+        "Groups and Group Policy",
+        "Security groups collect principals for granting access. Group Policy Objects contain settings that can apply to users or computers according to scope. Group membership and policy application answer different questions, even when the names look similar."
+      ]
+    ]
+  },
+  "D063": {
+    "lead": "LDAP and Kerberos often appear together in enterprise environments. Lightweight Directory Access Protocol provides a way to interact with directory objects. Kerberos supplies a ticket-based authentication protocol for proving identities to participating services.",
+    "types": [
+      [
+        "Directory lookup",
+        "A directory entry can describe a person, group or service. A permitted lookup returns attributes such as department or group reference. The directory separately controls who may read or change each entry."
+      ],
+      [
+        "Ticket-granting ticket",
+        "After initial authentication a client can receive a time-limited ticket enabling requests for service tickets. The trusted key distribution center has roles for initial authentication and ticket granting."
+      ],
+      [
+        "Service ticket",
+        "A ticket for a named service helps that service authenticate the client. The application still decides what the user may do. Correct service identity, trusted time and lifetime checks matter when interpreting success or failure."
+      ]
+    ]
+  },
+  "D064": {
+    "lead": "NTLM is a family of Windows challenge-response authentication protocols. Legacy applications and compatibility conditions can keep it present in a modern environment. A safe migration begins by understanding required applications, owners and recorded protocol choices.",
+    "types": [
+      [
+        "Protocol records",
+        "Separate Kerberos events from NTLM events and distinguish the client, target service and time. An older protocol entry may indicate a compatibility dependency or a service configuration problem."
+      ],
+      [
+        "Service accounts",
+        "An identity used by software needs an owner, a documented purpose, minimum rights and managed credential rotation. Prefer a supported managed identity where the platform and application allow it."
+      ],
+      [
+        "Policy transition",
+        "Define the preferred protocol, identify approved exceptions and plan compatibility testing and recovery. Compare authentication success and service health before and after the change. Review exceptions periodically."
+      ]
+    ]
+  },
+  "D065": {
+    "lead": "Directory access can come from membership, an explicit permission, a delegated responsibility or a combination. A careful review starts with the business action and works backward to the identities allowed to perform it.",
+    "types": [
+      [
+        "Direct and nested",
+        "A direct member belongs to a group immediately. A nested member belongs through another group. Removing a direct grant may leave access through a different path. List all applicable paths before changing anything."
+      ],
+      [
+        "Delegation",
+        "Permission to manage an object or a group is distinct from using its resources. A delegated owner needs a limited administrative scope and a review of which assignments they can approve."
+      ],
+      [
+        "Effective result",
+        "Compare the actual permissions with the person’s assigned duties. Record justified exceptions, expiry dates and the positive and negative outcomes expected after correction."
+      ]
+    ]
+  },
+  "D066": {
+    "lead": "A graph is a way to reason about connections. In a fictional directory graph, nodes represent users, groups or resources. An edge describes a specific relationship. A BloodHound Community Edition diagram is one example of a graph view that a defender might receive.",
+    "types": [
+      [
+        "Edge meaning",
+        "Read the label and direction before following a connection. A membership edge describes belonging to a group. A permission edge describes what that group is allowed to do. They are different relationships."
+      ],
+      [
+        "Path meaning",
+        "A sequence of compatible edges can suggest an inherited entitlement. A second path can preserve it after one grant is removed. Compare the two paths with the authoritative policy record."
+      ],
+      [
+        "Limitations",
+        "A diagram may combine observations from different times or omit a restriction. Record the date, scope and missing evidence. Confirm current effective permissions before asking an owner to correct a grant."
+      ]
+    ]
+  },
+  "D067": {
+    "lead": "Privilege reduction begins with the work a person must still be able to do. The goal is to remove unjustified authority while keeping the approved task possible. A documented baseline makes the change measurable.",
+    "types": [
+      [
+        "Scope reduction",
+        "Replace broad access with the specific resource and action required. Read access to one team folder may satisfy a job that previously had edit permission across the department."
+      ],
+      [
+        "Time reduction",
+        "An administrative duty that occurs occasionally may be better served by temporary, approved elevation. Expiry and an audit trail reduce forgotten permanent grants."
+      ],
+      [
+        "Verification",
+        "Check direct grants, nested membership and existing sessions after a change. A user should retain essential access and lose the removed capability. If both fail, the change introduced a functional regression."
+      ]
+    ]
+  },
+  "D068": {
+    "lead": "Enterprise identity and access management coordinates how accounts are created, used, reviewed and retired across many applications. A central identity provider can reduce duplicated sign-in systems, but every application must still enforce its own access rules.",
+    "types": [
+      [
+        "Federation and SSO",
+        "Federation lets one system accept identity evidence from another under an agreed trust arrangement. Single sign-on lets a person reuse an authenticated session across participating services. These concepts often work together."
+      ],
+      [
+        "SAML and OIDC",
+        "Security Assertion Markup Language commonly carries signed XML assertions in enterprise sign-in. OpenID Connect uses an ID token and defined identity checks on top of OAuth. Applications must validate the message for the intended recipient."
+      ],
+      [
+        "PAM and IGA",
+        "Privileged access management governs powerful identities, approval and session controls. Identity governance and administration covers access requests, certification, role changes and removal. Both rely on reliable ownership records."
+      ]
+    ]
+  },
+  "D069": {
+    "lead": "Identity hardening reduces the number of ways an account can receive, retain or misuse unnecessary authority. A useful review covers enrollment, normal work, account recovery and exceptional access.",
+    "types": [
+      [
+        "Preventive checks",
+        "Prefer phishing-resistant sign-in for sensitive duties. Separate ordinary and privileged identities, limit permanent group memberships and require independent approval for sensitive changes."
+      ],
+      [
+        "Monitoring and review",
+        "Look for unexpected role assignments, inactive privileged accounts and changes outside approved windows. A periodic certification asks the resource owner whether access is still required. A prior approval can expire."
+      ],
+      [
+        "Emergency access",
+        "An organization needs a carefully controlled way to recover if normal authentication fails. Assign custodians, protect recovery material separately, alert on use and review every emergency action afterward."
+      ]
+    ]
+  },
+  "D070": {
+    "lead": "Consider a tutor who moves from a publishing team to a reading role. A complete identity review connects the official role change, directory membership, live sessions and decisions by applications on different operating systems.",
+    "types": [
+      [
+        "Before the change",
+        "List the approved old and new duties, the groups providing each right and any direct exceptions. Identify active sessions and applications that cache role information."
+      ],
+      [
+        "After the change",
+        "Verify both a fresh session and an existing session. Require a successful authorized read and a denied publish decision. Check directory records, local permissions and application authorization separately."
+      ],
+      [
+        "Assurance",
+        "Record who approved the change, when each policy took effect and which systems supplied the evidence. Keep any unverified path open for review. A successful sign-in alone gives no evidence about permission to publish."
+      ]
+    ]
+  }
+}

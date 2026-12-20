@@ -1,0 +1,142 @@
+{
+  "D111": [
+    "First matching rule wins. Rule 1 permits Staff to Archive, rule 2 denies everyone to Archive, default deny. How is a staff request handled?",
+    "Allowed by rule 1",
+    "Denied by rule 2",
+    "Test source and destination on the first row. Both match so evaluation stops. Swap the rules on paper and predict the effect on staff and guests.",
+    "First match par decision rukta hai."
+  ],
+  "D112": [
+    "Two applications use the same destination port. Company policy permits only the managed payroll application. Can the port alone prove compliance?",
+    "No, application context is needed",
+    "Yes, a shared port identifies purpose",
+    "Write both flows in adjacent rows. The port is identical and the business purpose differs. Require appropriate service and identity evidence before granting access.",
+    "Same port ka matlab same application nahi."
+  ],
+  "D113": [
+    "The worksheet lists a guest-originating request, no guest ingress allow and a staff-interface allow. On which interface should the simulated rule be reviewed first?",
+    "Guest ingress",
+    "Staff egress only",
+    "Mark where the new traffic enters the firewall. Compare its source and destination with the incoming interface rules. Check existing state separately from new flows.",
+    "Traffic firewall mein jahan aata hai wahan se trace karo."
+  ],
+  "D114": [
+    "A remote employee connects through an encrypted tunnel but is denied the finance dashboard. Does the tunnel guarantee application access?",
+    "No, resource authorization is separate",
+    "Yes, connection grants every service",
+    "Draw authentication at the tunnel and a second gate at Finance. Check the assigned route and the employee’s approved role. Preserve denial for unrelated users.",
+    "VPN connect hona finance ki permission nahi hai."
+  ],
+  "D115": [
+    "Two simulated VPN peers agree on protection settings. One lists subnet A to B and the other lists B to C. Which mismatch explains the missing protected flow?",
+    "Traffic selectors",
+    "The display labels",
+    "Reverse local and remote perspectives. A to B requires B to A on the peer. Mark the agreed ranges and compare both directions after correction.",
+    "Dono peers ke local aur remote ranges ulte milne chahiye."
+  ],
+  "D116": [
+    "A contractor needs one web application. The portal profile also grants full internal network access. Which approach better matches the requirement?",
+    "Restrict the profile to the named application",
+    "Grant all internal routes",
+    "List the required destinations and remove unrelated reachability. Verify sign-in, application access and denial of unrelated services, including after logout.",
+    "Contractor ko sirf approved app tak access do."
+  ],
+  "D117": [
+    "A monitor sees a copied stream and reports a policy violation. The receiving application still gets the message. What role was demonstrated?",
+    "Detection",
+    "Inline blocking",
+    "Trace the original flow separately from its copy. An observer can alert without stopping delivery. Verify any prevention claim against disposition evidence.",
+    "Alert aur actual block ka evidence alag hai."
+  ],
+  "D118": [
+    "A rule should alert on three distinct failures per account in one minute. A fails twice and B fails once. Is an alert expected?",
+    "No",
+    "Yes, three events arrived",
+    "Partition by account before counting unique events inside the interval. The largest group contains two. Change B to A to make a positive control.",
+    "Rule ka grouping key pehle padho."
+  ],
+  "D119": [
+    "A detector finds 8 of 10 labelled events and raises 2 additional benign alerts. How many missed detections are there?",
+    "2",
+    "4",
+    "Subtract the eight recognized positives from ten known positives. Count the two benign alerts in a separate false-positive column. Calculate recall as eight tenths.",
+    "Missed events aur false alerts ko alag gino."
+  ],
+  "D120": [
+    "A classroom alert contains rule 42 revision 3. Documentation covers rule 42 revision 2. What should be retrieved before interpreting it?",
+    "The matching revision",
+    "Any rule with a similar message",
+    "Identify the rule number first and then compare revision. A condition may have changed. Preserve the original alert and attach the matching rule notes.",
+    "Rule ID ke saath revision bhi dekho."
+  ],
+  "D121": [
+    "A saved EVE flow and alert share identifier 88 but come from different sensors. Is the join conclusive?",
+    "No, sensor context differs",
+    "Yes, the number matches",
+    "Write keys as sensor plus flow and compare the event windows. Require additional evidence to connect observations across sensors. Keep unmatched rows visible.",
+    "Flow ID ko sensor ke saath jodo."
+  ],
+  "D122": [
+    "Detector A produces 12 alerts from 4 cases and B produces 5 from the same 4. Can volume alone establish higher coverage?",
+    "No, compare unique labelled cases",
+    "Yes, more alerts means better coverage",
+    "Normalize repeated alerts to case IDs. Compare true detections, misses and noise on the same labels. Count analyst workload separately.",
+    "Zyada alerts ka matlab zyada coverage nahi."
+  ],
+  "D123": [
+    "An agent emits 14 records, manager receives 14, index has 14 and dashboard shows 9. Where should the first review focus?",
+    "Dashboard filters and time range",
+    "Agent connectivity",
+    "Compare counts in pipeline order. The first difference occurs after storage. Check view permissions and filters before declaring five records lost.",
+    "Pipeline mein pehla difference dhundo."
+  ],
+  "D124": [
+    "A normalized log shows time 09:00 and the raw log shows 14:30 in India. Can they describe the same instant if the normalized view uses UTC?",
+    "Yes",
+    "No, they differ by hours",
+    "Subtract five hours and thirty minutes from the original record and compare the dates. Preserve the raw value to explain the conversion.",
+    "Raw time ko zone ke saath rakho."
+  ],
+  "D125": [
+    "After a threshold change, 30 duplicate warnings become one alert, but a labelled critical case vanishes. Is the change accepted?",
+    "No, the required case is missed",
+    "Yes, the inbox is quieter",
+    "Evaluate noise reduction and required detection separately. Restore coverage of the labelled case and repeat both positive and benign fixtures.",
+    "Noise kam karte waqt real cases bachao."
+  ],
+  "D126": [
+    "A trusted office device changes to an unmanaged state during access. Which decision follows continuous verification?",
+    "Re-evaluate the session",
+    "Trust the original office location forever",
+    "List the identity, device and resource inputs at approval and after the change. Apply current policy and require renewed evidence where needed.",
+    "Device state badle toh access dobara check karo."
+  ],
+  "D127": [
+    "A user needs access to one private application and inspection of public web traffic. Are those one identical decision?",
+    "No, separate access and inspection policies",
+    "Yes, a private application grant covers both",
+    "Draw a private application path and an internet path. Label the identity-aware access decision and the web security decision separately, even when provided together.",
+    "Private app aur web browsing ki policy alag likho."
+  ],
+  "D128": [
+    "Two vendors call a policy secure mode but one only logs and the other denies. What should the comparison record?",
+    "Actual enforcement and evidence",
+    "The feature label alone",
+    "Translate the requirement into expected disposition. Compare observed results, logging and rollback in identical classroom cases. Keep licensing assumptions outside the test result.",
+    "Naam se zyada actual decision dekho."
+  ],
+  "D129": [
+    "A gateway records denial G9 and the monitoring view reports no events. Which integration check should follow?",
+    "Track G9 through each collection stage",
+    "Treat silence as permission",
+    "Use the stable event label to compare gateway, forwarding, storage and display. Record the first absent stage and repeat with a known delivered event.",
+    "Ek event ko source se dashboard tak trace karo."
+  ],
+  "D130": [
+    "A staff service works, a guest request is denied, and neither decision is visible to monitoring. Which part of the acceptance packet remains open?",
+    "Observability",
+    "Access outcome testing",
+    "Record both successful policy tests, then require a correlated log for each. Verify timestamps, action and source in monitoring before claiming complete defense coverage.",
+    "Allow aur deny dono ka log proof do."
+  ]
+}

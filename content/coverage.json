@@ -1,0 +1,4414 @@
+{
+  "version": 4,
+  "edition": "Tutorial",
+  "tutorial": {
+    "modules": 7,
+    "chapters": 42,
+    "expandedTopics": 180,
+    "comparisonTables": 30,
+    "explainedTerms": 634,
+    "workedExamples": 366,
+    "topicsWithReadings": 180,
+    "topicsWithVideo": 180,
+    "directFit": 147,
+    "backgroundOnly": [
+      "D024",
+      "D025",
+      "D026",
+      "D029",
+      "D030",
+      "D032",
+      "D036",
+      "D045",
+      "D050",
+      "D053",
+      "D056",
+      "D057",
+      "D061",
+      "D066",
+      "D070",
+      "D075",
+      "D082",
+      "D095",
+      "D102",
+      "D110",
+      "D122",
+      "D129",
+      "D130",
+      "D139",
+      "D148",
+      "D152",
+      "D153",
+      "D159",
+      "D161",
+      "D170",
+      "D176",
+      "D177",
+      "D178"
+    ],
+    "distinctVideos": 188,
+    "videoAssignments": 290,
+    "playback": "Not tested. Sources selected from published metadata or educator companion notes.",
+    "primaryReadings": 70
+  },
+  "days": [
+    {
+      "id": "D001",
+      "sourcePage": 4,
+      "topicNotes": [
+        "Hardware",
+        "Software",
+        "Processor",
+        "Memory",
+        "Storage"
+      ],
+      "recommendations": [
+        {
+          "id": "DKGZlaPlVLY",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "SBcDGb9l6yo",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D002",
+      "sourcePage": 4,
+      "topicNotes": [
+        "Kernel and user mode",
+        "Processes and threads",
+        "Services and drivers",
+        "Windows and Linux"
+      ],
+      "recommendations": [
+        {
+          "id": "xnyFYiK2rSY",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "IhcZqUs1IF8",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://learn.microsoft.com/en-us/windows/win32/procthread/processes-and-threads"
+      ]
+    },
+    {
+      "id": "D003",
+      "sourcePage": 4,
+      "topicNotes": [
+        "Type 1 hypervisor",
+        "Type 2 hypervisor",
+        "Disk and snapshot",
+        "Network modes"
+      ],
+      "recommendations": [
+        {
+          "id": "LMAEbB2a50M",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "t2JrPrzRDLA",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/125/a/r1/final"
+      ]
+    },
+    {
+      "id": "D004",
+      "sourcePage": 4,
+      "topicNotes": [
+        "Absolute paths",
+        "Relative paths",
+        "Moving and reading",
+        "Input and output"
+      ],
+      "recommendations": [
+        {
+          "id": "ig0X_dR68Ac",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://man7.org/linux/man-pages/man7/inode.7.html",
+        "https://ubuntu.com/tutorials/command-line-for-beginners"
+      ]
+    },
+    {
+      "id": "D005",
+      "sourcePage": 4,
+      "topicNotes": [
+        "Read, write, execute",
+        "Owner, group, others",
+        "Numeric notation",
+        "Administrative rights"
+      ],
+      "recommendations": [
+        {
+          "id": "4e669hSjaX8",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ig0X_dR68Ac",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://man7.org/linux/man-pages/man7/inode.7.html"
+      ]
+    },
+    {
+      "id": "D006",
+      "sourcePage": 4,
+      "topicNotes": [
+        "Variables and conditions",
+        "Loops and pipes",
+        "Finding information",
+        "Tool maintenance"
+      ],
+      "recommendations": [
+        {
+          "id": "tK9Oc6AEnR4",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "nJKUP1twjbY",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.python.org/3/library/csv.html",
+        "https://ubuntu.com/tutorials/command-line-for-beginners"
+      ]
+    },
+    {
+      "id": "D007",
+      "sourcePage": 4,
+      "topicNotes": [
+        "LAN and WAN",
+        "Wired and wireless",
+        "Hub and switch",
+        "Router and gateway"
+      ],
+      "recommendations": [
+        {
+          "id": "iqjj4ZSPV08",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc1122"
+      ]
+    },
+    {
+      "id": "D008",
+      "sourcePage": 4,
+      "topicNotes": [
+        "7 · Application",
+        "6 · Presentation",
+        "5 · Session",
+        "4 · Transport",
+        "3 · Network",
+        "2 · Data link",
+        "1 · Physical"
+      ],
+      "recommendations": [
+        {
+          "id": "AYgXr1dynKU",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc1122"
+      ]
+    },
+    {
+      "id": "D009",
+      "sourcePage": 4,
+      "topicNotes": [
+        "Application layer",
+        "Transport layer",
+        "Internet layer",
+        "Link layer"
+      ],
+      "recommendations": [
+        {
+          "id": "ueth6WvFVMU",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc1122"
+      ]
+    },
+    {
+      "id": "D010",
+      "sourcePage": 5,
+      "topicNotes": [
+        "Place value",
+        "Why 255 is the maximum",
+        "Whole address",
+        "Address families"
+      ],
+      "recommendations": [
+        {
+          "id": "94dcHJfEAIo",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc4632"
+      ]
+    },
+    {
+      "id": "D011",
+      "sourcePage": 5,
+      "topicNotes": [
+        "Prefix and mask",
+        "Block size",
+        "Usable range",
+        "VLSM planning"
+      ],
+      "recommendations": [
+        {
+          "id": "cYQOMifDlKI",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc4632"
+      ]
+    },
+    {
+      "id": "D012",
+      "sourcePage": 5,
+      "topicNotes": [
+        "Shortening addresses",
+        "Scope",
+        "Delivery types"
+      ],
+      "recommendations": [
+        {
+          "id": "CpLznUxkzg8",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc5952"
+      ]
+    },
+    {
+      "id": "D013",
+      "sourcePage": 5,
+      "topicNotes": [
+        "Connection setup",
+        "Reliable stream",
+        "Datagrams",
+        "Ports"
+      ],
+      "recommendations": [
+        {
+          "id": "uwoD5YsGACg",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc9293"
+      ]
+    },
+    {
+      "id": "D014",
+      "sourcePage": 5,
+      "topicNotes": [
+        "ARP request and reply",
+        "Neighbor cache",
+        "ICMP messages"
+      ],
+      "recommendations": [
+        {
+          "id": "cn8Zxh9bPio",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ueth6WvFVMU",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc826"
+      ]
+    },
+    {
+      "id": "D015",
+      "sourcePage": 5,
+      "topicNotes": [
+        "Lease process",
+        "Resolver roles",
+        "Record types"
+      ],
+      "recommendations": [
+        {
+          "id": "e6-TaH5bkjo",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "S4s3vgm4h84",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc1034"
+      ]
+    },
+    {
+      "id": "D016",
+      "sourcePage": 5,
+      "topicNotes": [
+        "Known unicast",
+        "Unknown and broadcast",
+        "Access and trunk"
+      ],
+      "recommendations": [
+        {
+          "id": "jC6MJTh9fRE",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ATbzbST_OIw",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.netgate.com/pfsense/en/latest/vlan/index.html"
+      ]
+    },
+    {
+      "id": "D017",
+      "sourcePage": 5,
+      "topicNotes": [
+        "Connected and default",
+        "Static and dynamic",
+        "Route choice"
+      ],
+      "recommendations": [
+        {
+          "id": "23a6_qexTvs",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc1122"
+      ]
+    },
+    {
+      "id": "D018",
+      "sourcePage": 6,
+      "topicNotes": [
+        "Source translation",
+        "Port translation",
+        "Destination translation"
+      ],
+      "recommendations": [
+        {
+          "id": "UILwCNOC5EI",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc3022"
+      ]
+    },
+    {
+      "id": "D019",
+      "sourcePage": 6,
+      "topicNotes": [
+        "Request parts",
+        "Methods",
+        "Response classes"
+      ],
+      "recommendations": [
+        {
+          "id": "XZyapIKV3Rw",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc9110"
+      ]
+    },
+    {
+      "id": "D020",
+      "sourcePage": 6,
+      "topicNotes": [
+        "Negotiation",
+        "Authentication",
+        "Protected records"
+      ],
+      "recommendations": [
+        {
+          "id": "cLa94BZH_9s",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://datatracker.ietf.org/doc/html/rfc8446"
+      ]
+    },
+    {
+      "id": "D021",
+      "sourcePage": 6,
+      "topicNotes": [
+        "Capture context",
+        "Reading a frame",
+        "Summary views"
+      ],
+      "recommendations": [
+        {
+          "id": "FHO8SdKighY",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://www.wireshark.org/docs/wsug_html_chunked/"
+      ]
+    },
+    {
+      "id": "D022",
+      "sourcePage": 6,
+      "topicNotes": [
+        "Symmetric encryption",
+        "Asymmetric methods",
+        "Hash and salt",
+        "MAC and signature"
+      ],
+      "recommendations": [
+        {
+          "id": "EcGmQjl6XEo",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cryptography.io/en/latest/fernet/"
+      ]
+    },
+    {
+      "id": "D023",
+      "sourcePage": 6,
+      "topicNotes": [
+        "Leaf certificate",
+        "Intermediate authority",
+        "Root of trust"
+      ],
+      "recommendations": [
+        {
+          "id": "xHAMEF7-inQ",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc5280"
+      ]
+    },
+    {
+      "id": "D024",
+      "sourcePage": 6,
+      "topicNotes": [
+        "Network diagram",
+        "Packet summary",
+        "File protection"
+      ],
+      "recommendations": [
+        {
+          "id": "CEZyq-fBn3w",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cryptography.io/en/latest/fernet/"
+      ]
+    },
+    {
+      "id": "D025",
+      "sourcePage": 6,
+      "topicNotes": [
+        "Local decisions",
+        "Remote conversation",
+        "Endpoint decisions"
+      ],
+      "recommendations": [
+        {
+          "id": "p5NJ5Jt6oJo",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D026",
+      "sourcePage": 7,
+      "topicNotes": [
+        "Review types",
+        "Scope record",
+        "Evidence boundaries"
+      ],
+      "recommendations": [
+        {
+          "id": "uo2Yw720mv4",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D027",
+      "sourcePage": 7,
+      "topicNotes": [
+        "Primary and secondary",
+        "Personal and operational",
+        "Confidence and retention"
+      ],
+      "recommendations": [
+        {
+          "id": "WGXrbAh0LUI",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/privacy-framework"
+      ]
+    },
+    {
+      "id": "D028",
+      "sourcePage": 7,
+      "topicNotes": [
+        "Asset classes",
+        "Identifiers",
+        "Reconciliation"
+      ],
+      "recommendations": [
+        {
+          "id": "BJ2UMB4a04g",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D029",
+      "sourcePage": 7,
+      "topicNotes": [
+        "Open and closed",
+        "Filtered and uncertain",
+        "Host and service"
+      ],
+      "recommendations": [
+        {
+          "id": "CEZyq-fBn3w",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D030",
+      "sourcePage": 7,
+      "topicNotes": [
+        "Convention",
+        "Observed label",
+        "Confirmed component"
+      ],
+      "recommendations": [
+        {
+          "id": "jX1pobYmZdE",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+        "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml"
+      ]
+    },
+    {
+      "id": "D031",
+      "sourcePage": 7,
+      "topicNotes": [
+        "CSV",
+        "JSON and XML",
+        "Validation"
+      ],
+      "recommendations": [
+        {
+          "id": "q5uM4VKywbA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "R9ojg881dLs",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.python.org/3/library/csv.html"
+      ]
+    },
+    {
+      "id": "D032",
+      "sourcePage": 7,
+      "topicNotes": [
+        "Visibility",
+        "Loss and limits",
+        "Time and corroboration"
+      ],
+      "recommendations": [
+        {
+          "id": "dovuPm3dGhc",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.wireshark.org/docs/wsug_html_chunked/"
+      ]
+    },
+    {
+      "id": "D033",
+      "sourcePage": 7,
+      "topicNotes": [
+        "Name layer",
+        "Service layer",
+        "Ownership"
+      ],
+      "recommendations": [
+        {
+          "id": "qAyVND44jaE",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc1034"
+      ]
+    },
+    {
+      "id": "D034",
+      "sourcePage": 7,
+      "topicNotes": [
+        "Share and file rules",
+        "Guests and groups",
+        "Protected transfer"
+      ],
+      "recommendations": [
+        {
+          "id": "p0Ty00aG1ag",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9NAKCyOtFH0",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security"
+      ]
+    },
+    {
+      "id": "D035",
+      "sourcePage": 7,
+      "topicNotes": [
+        "SSH identity",
+        "SNMP roles",
+        "Version controls"
+      ],
+      "recommendations": [
+        {
+          "id": "We5MkaEJOs0",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc4251"
+      ]
+    },
+    {
+      "id": "D036",
+      "sourcePage": 8,
+      "topicNotes": [
+        "Components",
+        "Coverage",
+        "Lifecycle"
+      ],
+      "recommendations": [
+        {
+          "id": "RE6_Lo2wSIg",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "BJ2UMB4a04g",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D037",
+      "sourcePage": 8,
+      "topicNotes": [
+        "True and false positives",
+        "True and false negatives",
+        "Duplicates"
+      ],
+      "recommendations": [
+        {
+          "id": "RE6_Lo2wSIg",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "eyVy1gKCuAU",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D038",
+      "sourcePage": 8,
+      "topicNotes": [
+        "Detection quality",
+        "Affected component",
+        "Repair status"
+      ],
+      "recommendations": [
+        {
+          "id": "P9xakfmX70c",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D039",
+      "sourcePage": 8,
+      "topicNotes": [
+        "CVE",
+        "CWE",
+        "Advisories"
+      ],
+      "recommendations": [
+        {
+          "id": "1dw1rcs_NGI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "eyVy1gKCuAU",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cwe.mitre.org/"
+      ]
+    },
+    {
+      "id": "D040",
+      "sourcePage": 8,
+      "topicNotes": [
+        "Base metrics",
+        "Threat and environment",
+        "Business priority"
+      ],
+      "recommendations": [
+        {
+          "id": "d5CdaSVqmwI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "Ykx7t54y-oo",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.first.org/cvss/v4.0/specification-document"
+      ]
+    },
+    {
+      "id": "D041",
+      "sourcePage": 8,
+      "topicNotes": [
+        "Product match",
+        "Configuration match",
+        "Confidence levels"
+      ],
+      "recommendations": [
+        {
+          "id": "xQNfXMxAb4Q",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "BWPJD9Eb9iE",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D042",
+      "sourcePage": 8,
+      "topicNotes": [
+        "Permanent correction",
+        "Compensating control",
+        "Retest"
+      ],
+      "recommendations": [
+        {
+          "id": "P9xakfmX70c",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D043",
+      "sourcePage": 8,
+      "topicNotes": [
+        "Executive summary",
+        "Technical finding",
+        "Action plan"
+      ],
+      "recommendations": [
+        {
+          "id": "9xPXilD2JQA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "LVNSo06uPqM",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "id": "D044",
+      "sourcePage": 8,
+      "topicNotes": [
+        "Read and normalize",
+        "Count and compare",
+        "Export and verify"
+      ],
+      "recommendations": [
+        {
+          "id": "q5uM4VKywbA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "R9ojg881dLs",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.python.org/3/library/csv.html"
+      ]
+    },
+    {
+      "id": "D045",
+      "sourcePage": 8,
+      "topicNotes": [
+        "Coverage decision",
+        "Priority decision",
+        "Closure decision"
+      ],
+      "recommendations": [
+        {
+          "id": "uo2Yw720mv4",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D046",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Identification and authentication",
+        "Authorization",
+        "Accounting"
+      ],
+      "recommendations": [
+        {
+          "id": "AhaZtj5P2a8",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      ]
+    },
+    {
+      "id": "D047",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Knowledge",
+        "Possession",
+        "Inherence"
+      ],
+      "recommendations": [
+        {
+          "id": "MpIzA4fNWew",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      ]
+    },
+    {
+      "id": "D048",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Discretionary and mandatory",
+        "Role-based access control",
+        "Attribute-based access control"
+      ],
+      "recommendations": [
+        {
+          "id": "rvZ35YW4t5k",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9ANHcZwJfdQ",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D049",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Salt",
+        "Password hashing",
+        "Cost and migration"
+      ],
+      "recommendations": [
+        {
+          "id": "RjHwocJNwtM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "EcGmQjl6XEo",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      ]
+    },
+    {
+      "id": "D050",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Live controls",
+        "Stored records",
+        "Assessment evidence"
+      ],
+      "recommendations": [
+        {
+          "id": "RjHwocJNwtM",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "MpIzA4fNWew",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      ]
+    },
+    {
+      "id": "D051",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Throttling",
+        "Additional verification",
+        "Monitoring"
+      ],
+      "recommendations": [
+        {
+          "id": "lDrbZx99TfU",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "MpIzA4fNWew",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      ]
+    },
+    {
+      "id": "D052",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Confidentiality",
+        "Integrity and authentication",
+        "Trust boundaries"
+      ],
+      "recommendations": [
+        {
+          "id": "M_Af6_8JTuo",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://datatracker.ietf.org/doc/html/rfc8446"
+      ]
+    },
+    {
+      "id": "D053",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Normal change",
+        "Warning signs",
+        "Protective controls"
+      ],
+      "recommendations": [
+        {
+          "id": "cn8Zxh9bPio",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "QhLQ6J4satw",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc826"
+      ]
+    },
+    {
+      "id": "D054",
+      "sourcePage": 9,
+      "topicNotes": [
+        "Endpoint and application",
+        "Access network",
+        "Enterprise gateway"
+      ],
+      "recommendations": [
+        {
+          "id": "uU3e_ntg-3g",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://datatracker.ietf.org/doc/html/rfc8446"
+      ]
+    },
+    {
+      "id": "D055",
+      "sourcePage": 10,
+      "topicNotes": [
+        "Necessary conditions",
+        "Evidence ranking",
+        "Verdict"
+      ],
+      "recommendations": [
+        {
+          "id": "xQNfXMxAb4Q",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "eyVy1gKCuAU",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D056",
+      "sourcePage": 10,
+      "topicNotes": [
+        "Before a review",
+        "Evidence during review",
+        "After the review"
+      ],
+      "recommendations": [
+        {
+          "id": "48wRbMdHFVI",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "id": "D057",
+      "sourcePage": 10,
+      "topicNotes": [
+        "Expectation",
+        "Observation",
+        "Scope of inference"
+      ],
+      "recommendations": [
+        {
+          "id": "uo2Yw720mv4",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D058",
+      "sourcePage": 10,
+      "topicNotes": [
+        "Patch management",
+        "Service restriction",
+        "Recovery evidence"
+      ],
+      "recommendations": [
+        {
+          "id": "P9xakfmX70c",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D059",
+      "sourcePage": 10,
+      "topicNotes": [
+        "Accounts and privileges",
+        "Files and processes",
+        "Maintenance and monitoring"
+      ],
+      "recommendations": [
+        {
+          "id": "4dpTyRM6BU8",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://man7.org/linux/man-pages/man7/inode.7.html"
+      ]
+    },
+    {
+      "id": "D060",
+      "sourcePage": 10,
+      "topicNotes": [
+        "NTFS permissions",
+        "Elevation",
+        "Protection and records"
+      ],
+      "recommendations": [
+        {
+          "id": "SR7tw10W5YU",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "id": "D061",
+      "sourcePage": 10,
+      "topicNotes": [
+        "Vertical and horizontal",
+        "Trusted inputs",
+        "Prevention"
+      ],
+      "recommendations": [
+        {
+          "id": "VQMAg0sa_lE",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9ANHcZwJfdQ",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D062",
+      "sourcePage": 10,
+      "topicNotes": [
+        "Domains and forests",
+        "Organizational units",
+        "Groups and Group Policy"
+      ],
+      "recommendations": [
+        {
+          "id": "OfXJlmuoc20",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "GuWMKVTMD7k",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"
+      ]
+    },
+    {
+      "id": "D063",
+      "sourcePage": 11,
+      "topicNotes": [
+        "Directory lookup",
+        "Ticket-granting ticket",
+        "Service ticket"
+      ],
+      "recommendations": [
+        {
+          "id": "5N242XcKAsM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "enyRd-8m8SI",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc4120"
+      ]
+    },
+    {
+      "id": "D064",
+      "sourcePage": 11,
+      "topicNotes": [
+        "Protocol records",
+        "Service accounts",
+        "Policy transition"
+      ],
+      "recommendations": [
+        {
+          "id": "PDmgG8hE2os",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "enyRd-8m8SI",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      ]
+    },
+    {
+      "id": "D065",
+      "sourcePage": 11,
+      "topicNotes": [
+        "Direct and nested",
+        "Delegation",
+        "Effective result"
+      ],
+      "recommendations": [
+        {
+          "id": "ehKkPRR6PmI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9ANHcZwJfdQ",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D066",
+      "sourcePage": 11,
+      "topicNotes": [
+        "Edge meaning",
+        "Path meaning",
+        "Limitations"
+      ],
+      "recommendations": [
+        {
+          "id": "GuWMKVTMD7k",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"
+      ]
+    },
+    {
+      "id": "D067",
+      "sourcePage": 11,
+      "topicNotes": [
+        "Scope reduction",
+        "Time reduction",
+        "Verification"
+      ],
+      "recommendations": [
+        {
+          "id": "VQMAg0sa_lE",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "yDeDGCh_PDs",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D068",
+      "sourcePage": 11,
+      "topicNotes": [
+        "Federation and SSO",
+        "SAML and OIDC",
+        "PAM and IGA"
+      ],
+      "recommendations": [
+        {
+          "id": "ZoOyyqhptik",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "id": "D069",
+      "sourcePage": 11,
+      "topicNotes": [
+        "Preventive checks",
+        "Monitoring and review",
+        "Emergency access"
+      ],
+      "recommendations": [
+        {
+          "id": "odJLJH8jfTU",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ZoOyyqhptik",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      ]
+    },
+    {
+      "id": "D070",
+      "sourcePage": 11,
+      "topicNotes": [
+        "Before the change",
+        "After the change",
+        "Assurance"
+      ],
+      "recommendations": [
+        {
+          "id": "AhaZtj5P2a8",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D071",
+      "sourcePage": 12,
+      "topicNotes": [
+        "Browser and network",
+        "Gateway and application",
+        "Data layer"
+      ],
+      "recommendations": [
+        {
+          "id": "kBXQZMmiA4s",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "vVEL1LokboE",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+      ]
+    },
+    {
+      "id": "D072",
+      "sourcePage": 12,
+      "topicNotes": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "recommendations": [
+        {
+          "id": "krfUjg0S2uI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "fFvXy3WkLpA",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+      ]
+    },
+    {
+      "id": "D073",
+      "sourcePage": 12,
+      "topicNotes": [
+        "Status codes",
+        "Content negotiation",
+        "Caching"
+      ],
+      "recommendations": [
+        {
+          "id": "XZyapIKV3Rw",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc9110"
+      ]
+    },
+    {
+      "id": "D074",
+      "sourcePage": 12,
+      "topicNotes": [
+        "Session and persistent cookies",
+        "Secure and HttpOnly",
+        "SameSite"
+      ],
+      "recommendations": [
+        {
+          "id": "G1T0nhIIPLw",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "batBFqHmMEI",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+      ]
+    },
+    {
+      "id": "D075",
+      "sourcePage": 12,
+      "topicNotes": [
+        "Forward and reverse",
+        "History view",
+        "Privacy"
+      ],
+      "recommendations": [
+        {
+          "id": "XZyapIKV3Rw",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        },
+        {
+          "id": "WGXrbAh0LUI",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc9110"
+      ]
+    },
+    {
+      "id": "D076",
+      "sourcePage": 12,
+      "topicNotes": [
+        "Comparable conditions",
+        "What to compare",
+        "Repeatability"
+      ],
+      "recommendations": [
+        {
+          "id": "9mMDcf_W2yU",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "fFvXy3WkLpA",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc9110"
+      ]
+    },
+    {
+      "id": "D077",
+      "sourcePage": 12,
+      "topicNotes": [
+        "Scope and roles",
+        "Control groups",
+        "Evidence quality"
+      ],
+      "recommendations": [
+        {
+          "id": "BnP2vls88fw",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "uo2Yw720mv4",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://owasp.org/www-project-application-security-verification-standard/"
+      ]
+    },
+    {
+      "id": "D078",
+      "sourcePage": 12,
+      "topicNotes": [
+        "A01 · Broken Access Control",
+        "A02 · Security Misconfiguration",
+        "A03 · Software Supply Chain Failures",
+        "A04 · Cryptographic Failures",
+        "A05 · Injection",
+        "A06 · Insecure Design",
+        "A07 · Authentication Failures",
+        "A08 · Software or Data Integrity Failures",
+        "A09 · Security Logging and Alerting Failures",
+        "A10 · Mishandling of Exceptional Conditions"
+      ],
+      "recommendations": [
+        {
+          "id": "yGOXewm3DsA",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://owasp.org/Top10/2025/"
+      ]
+    },
+    {
+      "id": "D079",
+      "sourcePage": 12,
+      "topicNotes": [
+        "Bound parameters",
+        "Dynamic choices",
+        "Layered controls"
+      ],
+      "recommendations": [
+        {
+          "id": "qdVsNZdzWwY",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "fFvXy3WkLpA",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D080",
+      "sourcePage": 12,
+      "topicNotes": [
+        "Reflected and stored",
+        "DOM-based",
+        "Output contexts"
+      ],
+      "recommendations": [
+        {
+          "id": "5UvhrrjYISM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "fFvXy3WkLpA",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D081",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Safe request design",
+        "Request proof",
+        "Origin and cookies"
+      ],
+      "recommendations": [
+        {
+          "id": "WUJrKw05YfI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "aIcO1ZMj92U",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D082",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Fixed destination",
+        "Destination policy",
+        "Network controls"
+      ],
+      "recommendations": [
+        {
+          "id": "I_c0D49uCwQ",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D083",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Ownership",
+        "Sharing",
+        "IDOR"
+      ],
+      "recommendations": [
+        {
+          "id": "5ethvBQqRkg",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9ANHcZwJfdQ",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D084",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Endpoint and method",
+        "JSON and schema",
+        "Contract and risk"
+      ],
+      "recommendations": [
+        {
+          "id": "lsMQRaeKNDk",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc9110"
+      ]
+    },
+    {
+      "id": "D085",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Function level",
+        "Object level",
+        "Property level"
+      ],
+      "recommendations": [
+        {
+          "id": "5ethvBQqRkg",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9ANHcZwJfdQ",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D086",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Header and payload",
+        "Validation",
+        "Lifetime"
+      ],
+      "recommendations": [
+        {
+          "id": "x5gLL8-M9Fo",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc8725"
+      ]
+    },
+    {
+      "id": "D087",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Participants",
+        "Authorization code and PKCE",
+        "Token purposes"
+      ],
+      "recommendations": [
+        {
+          "id": "t18YB3xDfXI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ZoOyyqhptik",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://openid.net/specs/openid-connect-core-1_0.html"
+      ]
+    },
+    {
+      "id": "D088",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Bands and channels",
+        "SSID and BSSID",
+        "Association"
+      ],
+      "recommendations": [
+        {
+          "id": "NeTwL-040ds",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/153/final"
+      ]
+    },
+    {
+      "id": "D089",
+      "sourcePage": 13,
+      "topicNotes": [
+        "WPA2 Personal",
+        "WPA3 Personal",
+        "Enterprise mode"
+      ],
+      "recommendations": [
+        {
+          "id": "l71GBlds0Rs",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "YNcobcHXnnY",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/153/final"
+      ]
+    },
+    {
+      "id": "D090",
+      "sourcePage": 13,
+      "topicNotes": [
+        "Inventory evidence",
+        "Client protection",
+        "Response"
+      ],
+      "recommendations": [
+        {
+          "id": "fdoHB08VZQU",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "6AcRzyPuOL8",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/153/final"
+      ]
+    },
+    {
+      "id": "D091",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Configuration",
+        "Separation",
+        "Monitoring limits"
+      ],
+      "recommendations": [
+        {
+          "id": "KaqKoKNEKnE",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/153/final"
+      ]
+    },
+    {
+      "id": "D092",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Infrastructure as a service",
+        "Platform as a service",
+        "Software as a service"
+      ],
+      "recommendations": [
+        {
+          "id": "phLPKVx3Cl4",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "wI2x6eGF1Yg",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "id": "D093",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Human identities",
+        "Workload identities",
+        "Policy evaluation"
+      ],
+      "recommendations": [
+        {
+          "id": "Ul6FW4UANGc",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ZoOyyqhptik",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html"
+      ]
+    },
+    {
+      "id": "D094",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Virtual network",
+        "Storage and secrets",
+        "Telemetry"
+      ],
+      "recommendations": [
+        {
+          "id": "V2DCYO-sWRQ",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "id": "D095",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Inventory",
+        "Configuration comparison",
+        "Retest"
+      ],
+      "recommendations": [
+        {
+          "id": "HzF7sg6Nx0c",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://aws.amazon.com/compliance/shared-responsibility-model/"
+      ]
+    },
+    {
+      "id": "D096",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Image and registry",
+        "Running container",
+        "Volumes and networks"
+      ],
+      "recommendations": [
+        {
+          "id": "yE50k0RhaIA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "8qpQ8Q6xxiU",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.docker.com/engine/security/"
+      ]
+    },
+    {
+      "id": "D097",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Image provenance",
+        "Runtime identity",
+        "Secrets and lifecycle"
+      ],
+      "recommendations": [
+        {
+          "id": "gV9nSU54BOk",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "wXoC46Qr_9Q",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.docker.com/engine/security/"
+      ]
+    },
+    {
+      "id": "D098",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Finding fields",
+        "Report scope",
+        "Resolution"
+      ],
+      "recommendations": [
+        {
+          "id": "KUmUoc4_vqg",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "WqvCJLpwExY",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://trivy.dev/"
+      ]
+    },
+    {
+      "id": "D099",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Pod and deployment",
+        "Service and namespace",
+        "Access and data"
+      ],
+      "recommendations": [
+        {
+          "id": "aSrqRSk43lY",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://kubernetes.io/docs/concepts/"
+      ]
+    },
+    {
+      "id": "D100",
+      "sourcePage": 14,
+      "topicNotes": [
+        "Package and signing",
+        "Lifecycle",
+        "Permissions and storage"
+      ],
+      "recommendations": [
+        {
+          "id": "UV0lOV6sL6A",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "WNWFV4r_6Wk",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://mas.owasp.org/MASVS/"
+      ]
+    },
+    {
+      "id": "D101",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Manifest",
+        "Inspection evidence",
+        "Storage boundaries"
+      ],
+      "recommendations": [
+        {
+          "id": "P8-q01rLbxA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "DRfAwwdzYpU",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://mas.owasp.org/MASVS/"
+      ]
+    },
+    {
+      "id": "D102",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Static analysis",
+        "Dynamic analysis",
+        "Triage"
+      ],
+      "recommendations": [
+        {
+          "id": "3DW14eEOvn0",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "iAR6SgvtezY",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://mas.owasp.org/MASVS/"
+      ]
+    },
+    {
+      "id": "D103",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Data protection",
+        "Identity and platform",
+        "Change verification"
+      ],
+      "recommendations": [
+        {
+          "id": "3DW14eEOvn0",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "WNWFV4r_6Wk",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://mas.owasp.org/MASVS/"
+      ]
+    },
+    {
+      "id": "D104",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Sensor and actuator",
+        "Gateway and edge",
+        "Cloud and user interface"
+      ],
+      "recommendations": [
+        {
+          "id": "uuzbZcQmsgI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "HDiNPPrGhzE",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/ir/8259/a/final"
+      ]
+    },
+    {
+      "id": "D105",
+      "sourcePage": 15,
+      "topicNotes": [
+        "MQTT",
+        "HTTP",
+        "Bluetooth Low Energy"
+      ],
+      "recommendations": [
+        {
+          "id": "jTeJxQFD8Ak",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "HDiNPPrGhzE",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://mqtt.org/mqtt-specification/"
+      ]
+    },
+    {
+      "id": "D106",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Startup and updates",
+        "Network and identity",
+        "Inventory and retirement"
+      ],
+      "recommendations": [
+        {
+          "id": "7gwqO7MpNB0",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "YQKbs0ug0XQ",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/ir/8259/a/final"
+      ]
+    },
+    {
+      "id": "D107",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Prompt injection",
+        "Data leakage",
+        "Tool authority"
+      ],
+      "recommendations": [
+        {
+          "id": "jrHRe9lSqqA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "oofb6ROU7LM",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/itl/ai-risk-management-framework"
+      ]
+    },
+    {
+      "id": "D108",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Define the contract",
+        "Compare cases",
+        "Measure change"
+      ],
+      "recommendations": [
+        {
+          "id": "5ZA1lTxTH3c",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "oofb6ROU7LM",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/itl/ai-risk-management-framework"
+      ]
+    },
+    {
+      "id": "D109",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Trace the record",
+        "Group findings",
+        "Prioritize and verify"
+      ],
+      "recommendations": [
+        {
+          "id": "BnP2vls88fw",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "Ykx7t54y-oo",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://owasp.org/www-project-application-security-verification-standard/"
+      ]
+    },
+    {
+      "id": "D110",
+      "sourcePage": 15,
+      "topicNotes": [
+        "Device to cloud",
+        "Cloud to application",
+        "Summary to reader"
+      ],
+      "recommendations": [
+        {
+          "id": "BnP2vls88fw",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "fFvXy3WkLpA",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework",
+        "https://owasp.org/www-project-application-security-verification-standard/"
+      ]
+    },
+    {
+      "id": "D111",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Packet filter",
+        "Stateful filter",
+        "Zone and direction",
+        "Default deny"
+      ],
+      "recommendations": [
+        {
+          "id": "VgNyh4HEqSU",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.netgate.com/pfsense/en/latest/firewall/"
+      ]
+    },
+    {
+      "id": "D112",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Application recognition",
+        "Identity policy",
+        "Threat inspection",
+        "Rule order"
+      ],
+      "recommendations": [
+        {
+          "id": "mq1HRM-zGtQ",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.netgate.com/pfsense/en/latest/firewall/"
+      ]
+    },
+    {
+      "id": "D113",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Interface rules",
+        "Rule groups",
+        "Logs and states",
+        "Change safety"
+      ],
+      "recommendations": [
+        {
+          "id": "bjr0rm93uVA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ORRcLSS9_Ps",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.netgate.com/pfsense/en/latest/firewall/"
+      ]
+    },
+    {
+      "id": "D114",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Remote access",
+        "Site to site",
+        "Tunnel boundary",
+        "Privacy"
+      ],
+      "recommendations": [
+        {
+          "id": "tm7i0zEitPQ",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.netgate.com/pfsense/en/latest/vpn/index.html"
+      ]
+    },
+    {
+      "id": "D115",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Selectors",
+        "IKE",
+        "Security association",
+        "Transport and tunnel"
+      ],
+      "recommendations": [
+        {
+          "id": "tuDVWQOG0C0",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "uU3e_ntg-3g",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.rfc-editor.org/rfc/rfc4301"
+      ]
+    },
+    {
+      "id": "D116",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Portal access",
+        "Client tunnel",
+        "Trust checks",
+        "Routing details"
+      ],
+      "recommendations": [
+        {
+          "id": "L4nP3TiDHoo",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "tm7i0zEitPQ",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://datatracker.ietf.org/doc/html/rfc8446"
+      ]
+    },
+    {
+      "id": "D117",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Network visibility",
+        "Host visibility",
+        "Passive and inline",
+        "Errors"
+      ],
+      "recommendations": [
+        {
+          "id": "K7VmwhdIYx4",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "7QuYupuic3Q",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.suricata.io/en/latest/what-is-suricata.html"
+      ]
+    },
+    {
+      "id": "D118",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Signature",
+        "Anomaly",
+        "Threshold",
+        "Tuning"
+      ],
+      "recommendations": [
+        {
+          "id": "1o2I-xRg934",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "np2WI_rM-Ok",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.suricata.io/en/latest/what-is-suricata.html"
+      ]
+    },
+    {
+      "id": "D119",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Positive cases",
+        "Negative cases",
+        "Precision",
+        "Recall"
+      ],
+      "recommendations": [
+        {
+          "id": "hSlhXaVYMXU",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "7QuYupuic3Q",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.suricata.io/en/latest/what-is-suricata.html"
+      ]
+    },
+    {
+      "id": "D120",
+      "sourcePage": 16,
+      "topicNotes": [
+        "Acquisition",
+        "Inspection",
+        "Rules",
+        "Output"
+      ],
+      "recommendations": [
+        {
+          "id": "eSpWOWDqONc",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "7QuYupuic3Q",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.snort.org/"
+      ]
+    },
+    {
+      "id": "D121",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Alert record",
+        "Flow record",
+        "Protocol record",
+        "Joining records"
+      ],
+      "recommendations": [
+        {
+          "id": "qBDD6Xq3OTE",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ZDJ-BLPLWq4",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.suricata.io/en/latest/output/eve/eve-json-output.html"
+      ]
+    },
+    {
+      "id": "D122",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Equivalent input",
+        "Equivalent policy",
+        "Capacity",
+        "Usability"
+      ],
+      "recommendations": [
+        {
+          "id": "7QuYupuic3Q",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.suricata.io/en/latest/output/eve/eve-json-output.html"
+      ]
+    },
+    {
+      "id": "D123",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Agent",
+        "Server",
+        "Indexer",
+        "Dashboard"
+      ],
+      "recommendations": [
+        {
+          "id": "7A4AP9fhEas",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://documentation.wazuh.com/current/getting-started/architecture.html"
+      ]
+    },
+    {
+      "id": "D124",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Original event",
+        "Decoded fields",
+        "Rule level",
+        "Dashboard scope"
+      ],
+      "recommendations": [
+        {
+          "id": "24661tgPwRU",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "EDru1LTYDJw",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://documentation.wazuh.com/current/getting-started/architecture.html"
+      ]
+    },
+    {
+      "id": "D125",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Baseline",
+        "Monitoring mode",
+        "Attribution",
+        "Validation"
+      ],
+      "recommendations": [
+        {
+          "id": "BgYra9rNrD0",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ZDJ-BLPLWq4",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://documentation.wazuh.com/current/getting-started/architecture.html"
+      ]
+    },
+    {
+      "id": "D126",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Policy decision",
+        "Reassessment",
+        "Network access control",
+        "Microsegmentation"
+      ],
+      "recommendations": [
+        {
+          "id": "yn6CPQ9RioA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "zC_Pndpg8-c",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/207/final"
+      ]
+    },
+    {
+      "id": "D127",
+      "sourcePage": 17,
+      "topicNotes": [
+        "ZTNA",
+        "SWG",
+        "CASB",
+        "SSE and SASE"
+      ],
+      "recommendations": [
+        {
+          "id": "Y8DBQ2dSZag",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "jlMwWL4yalM",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/207/final"
+      ]
+    },
+    {
+      "id": "D128",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Palo Alto Networks NGFW",
+        "Zscaler Internet Access",
+        "Zscaler Private Access",
+        "Common vocabulary"
+      ],
+      "recommendations": [
+        {
+          "id": "w0E7xFG-hA8",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "I_c0D49uCwQ",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/215/final"
+      ]
+    },
+    {
+      "id": "D129",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Connection",
+        "Reachability",
+        "Inspection",
+        "Application and review"
+      ],
+      "recommendations": [
+        {
+          "id": "DsOzQLX5cg4",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://docs.netgate.com/pfsense/en/latest/firewall/"
+      ]
+    },
+    {
+      "id": "D130",
+      "sourcePage": 17,
+      "topicNotes": [
+        "Permitted path",
+        "Denied path",
+        "Observation",
+        "Continuity"
+      ],
+      "recommendations": [
+        {
+          "id": "VgNyh4HEqSU",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D131",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Event",
+        "Alert",
+        "Incident",
+        "People and tools"
+      ],
+      "recommendations": [
+        {
+          "id": "dBAXwA979hM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "np2WI_rM-Ok",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/92/final"
+      ]
+    },
+    {
+      "id": "D132",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Collection",
+        "Normalisation",
+        "Correlation",
+        "Retention"
+      ],
+      "recommendations": [
+        {
+          "id": "9RfsRn7m7OE",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "EDru1LTYDJw",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/92/final"
+      ]
+    },
+    {
+      "id": "D133",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Time",
+        "Principal and host",
+        "Process and connection",
+        "Outcome"
+      ],
+      "recommendations": [
+        {
+          "id": "9MwHexC3Fkc",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/92/final"
+      ]
+    },
+    {
+      "id": "D134",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Logons",
+        "Accounts",
+        "Processes",
+        "Sysmon"
+      ],
+      "recommendations": [
+        {
+          "id": "uitU7vzHy9o",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "EDru1LTYDJw",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624"
+      ]
+    },
+    {
+      "id": "D135",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Authentication",
+        "Journal",
+        "Privilege use",
+        "Audit"
+      ],
+      "recommendations": [
+        {
+          "id": "Eo6DC3m2U7o",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "EDru1LTYDJw",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.freedesktop.org/software/systemd/man/latest/systemd.journal-fields.html"
+      ]
+    },
+    {
+      "id": "D136",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Filter",
+        "Group",
+        "Join",
+        "Validate"
+      ],
+      "recommendations": [
+        {
+          "id": "SC1SjgakXIk",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ZDJ-BLPLWq4",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/92/final"
+      ]
+    },
+    {
+      "id": "D137",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Hypothesis",
+        "Indicator",
+        "Behaviour",
+        "Bias and coverage"
+      ],
+      "recommendations": [
+        {
+          "id": "VNp35Uw_bSM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "x72hG9GvkaQ",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D138",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Tactic",
+        "Technique",
+        "Sub-technique",
+        "Coverage"
+      ],
+      "recommendations": [
+        {
+          "id": "Yxv1suJYMI8",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://attack.mitre.org/"
+      ]
+    },
+    {
+      "id": "D139",
+      "sourcePage": 18,
+      "topicNotes": [
+        "Order",
+        "Pattern",
+        "Corroboration",
+        "Conclusion"
+      ],
+      "recommendations": [
+        {
+          "id": "x72hG9GvkaQ",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D140",
+      "sourcePage": 19,
+      "topicNotes": [
+        "Prepare",
+        "Detect and analyse",
+        "Respond",
+        "Recover and improve"
+      ],
+      "recommendations": [
+        {
+          "id": "Jk79QJCxPkM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "X2UiMLxRdhE",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D141",
+      "sourcePage": 19,
+      "topicNotes": [
+        "Severity",
+        "Confidence",
+        "Priority",
+        "Escalation"
+      ],
+      "recommendations": [
+        {
+          "id": "bc6wdMfrMGM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "EzjHn6vvrsI",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D142",
+      "sourcePage": 19,
+      "topicNotes": [
+        "Trigger",
+        "Contributing factors",
+        "Scope",
+        "Learning"
+      ],
+      "recommendations": [
+        {
+          "id": "7t3lTYEd_PM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "CYFe16lCRMk",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D143",
+      "sourcePage": 19,
+      "topicNotes": [
+        "Authority",
+        "Custody",
+        "Integrity",
+        "Working copy"
+      ],
+      "recommendations": [
+        {
+          "id": "AwxcBA29yfA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "UtDWApdO8Zk",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/86/final"
+      ]
+    },
+    {
+      "id": "D144",
+      "sourcePage": 19,
+      "topicNotes": [
+        "Content",
+        "Metadata",
+        "Deletion",
+        "Artifacts"
+      ],
+      "recommendations": [
+        {
+          "id": "lwCu2rpXP1E",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/86/final"
+      ]
+    },
+    {
+      "id": "D145",
+      "sourcePage": 19,
+      "topicNotes": [
+        "Data source",
+        "Ingest modules",
+        "Search and timeline",
+        "Report"
+      ],
+      "recommendations": [
+        {
+          "id": "o6boK9dG-Lc",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "UtDWApdO8Zk",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/86/final"
+      ]
+    },
+    {
+      "id": "D146",
+      "sourcePage": 19,
+      "topicNotes": [
+        "Volatility",
+        "Processes",
+        "Connections",
+        "Limitations"
+      ],
+      "recommendations": [
+        {
+          "id": "BIdF3jA0M4Y",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "UtDWApdO8Zk",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/86/final"
+      ]
+    },
+    {
+      "id": "D147",
+      "sourcePage": 19,
+      "topicNotes": [
+        "Layers",
+        "Symbols",
+        "Plugins",
+        "Interpretation"
+      ],
+      "recommendations": [
+        {
+          "id": "Uk3DEgY5Ue8",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "UtDWApdO8Zk",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/86/final"
+      ]
+    },
+    {
+      "id": "D148",
+      "sourcePage": 20,
+      "topicNotes": [
+        "Identity",
+        "Timing",
+        "Alternatives",
+        "Confidence"
+      ],
+      "recommendations": [
+        {
+          "id": "Uk3DEgY5Ue8",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "EDru1LTYDJw",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/86/final"
+      ]
+    },
+    {
+      "id": "D149",
+      "sourcePage": 20,
+      "topicNotes": [
+        "Spread",
+        "Effect",
+        "File format",
+        "Safe handling"
+      ],
+      "recommendations": [
+        {
+          "id": "-eZs8wjjGGE",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/83/r1/final"
+      ]
+    },
+    {
+      "id": "D150",
+      "sourcePage": 20,
+      "topicNotes": [
+        "Digest",
+        "Strings",
+        "Imports",
+        "Metadata"
+      ],
+      "recommendations": [
+        {
+          "id": "cGS-1vWH_WI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "x72hG9GvkaQ",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/83/r1/final"
+      ]
+    },
+    {
+      "id": "D151",
+      "sourcePage": 20,
+      "topicNotes": [
+        "Process events",
+        "File events",
+        "Network events",
+        "Boundaries"
+      ],
+      "recommendations": [
+        {
+          "id": "cGS-1vWH_WI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "-eZs8wjjGGE",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/83/r1/final"
+      ]
+    },
+    {
+      "id": "D152",
+      "sourcePage": 20,
+      "topicNotes": [
+        "Disassembly",
+        "Decompilation",
+        "Functions and symbols",
+        "Control flow"
+      ],
+      "recommendations": [
+        {
+          "id": "9tZmSFjoOm4",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://github.com/NationalSecurityAgency/ghidra"
+      ]
+    },
+    {
+      "id": "D153",
+      "sourcePage": 20,
+      "topicNotes": [
+        "Metadata",
+        "Strings",
+        "Condition",
+        "Evaluation"
+      ],
+      "recommendations": [
+        {
+          "id": "x72hG9GvkaQ",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://yara.readthedocs.io/"
+      ]
+    },
+    {
+      "id": "D154",
+      "sourcePage": 20,
+      "topicNotes": [
+        "IT Act, 2000",
+        "BNS, 2023",
+        "DPDP framework",
+        "Timing"
+      ],
+      "recommendations": [
+        {
+          "id": "XDkd0apNBgs",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "metadata checked"
+        }
+      ],
+      "reading": [
+        "https://www.meity.gov.in/documents/act-and-policies/enforcement-timeline-for-the-dpdp-act-2025-gDOxUjMtQWa"
+      ]
+    },
+    {
+      "id": "D155",
+      "sourcePage": 20,
+      "topicNotes": [
+        "Triage",
+        "Preservation",
+        "Interpretation",
+        "Closure"
+      ],
+      "recommendations": [
+        {
+          "id": "20fdE4aJyDI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "UtDWApdO8Zk",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D156",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Assets",
+        "Boundary",
+        "Expected service",
+        "Acceptance criteria"
+      ],
+      "recommendations": [
+        {
+          "id": "wZuS_jawlyA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "HSZxjj1YAh8",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D157",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Identity",
+        "Service labels",
+        "Coverage",
+        "Freshness"
+      ],
+      "recommendations": [
+        {
+          "id": "oEhwwurcYMk",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "CEZyq-fBn3w",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D158",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Technical severity",
+        "Applicability",
+        "Priority",
+        "Status"
+      ],
+      "recommendations": [
+        {
+          "id": "RE6_Lo2wSIg",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "Ykx7t54y-oo",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D159",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Patch",
+        "Configuration",
+        "Boundary control",
+        "Retest"
+      ],
+      "recommendations": [
+        {
+          "id": "P9xakfmX70c",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/40/r4/final"
+      ]
+    },
+    {
+      "id": "D160",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Executive summary",
+        "Technical evidence",
+        "Recommendation",
+        "Residual risk"
+      ],
+      "recommendations": [
+        {
+          "id": "9xPXilD2JQA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "1mIkDOfjd_I",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D161",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Endpoint",
+        "Identities",
+        "Trust boundary",
+        "Scope table"
+      ],
+      "recommendations": [
+        {
+          "id": "BnP2vls88fw",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "uo2Yw720mv4",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://owasp.org/www-project-application-security-verification-standard/"
+      ]
+    },
+    {
+      "id": "D162",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Access control",
+        "Input and output",
+        "Session",
+        "Browser policy"
+      ],
+      "recommendations": [
+        {
+          "id": "WUJrKw05YfI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "fFvXy3WkLpA",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://owasp.org/www-project-application-security-verification-standard/"
+      ]
+    },
+    {
+      "id": "D163",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Token validation",
+        "Function and object",
+        "Property",
+        "Errors and logs"
+      ],
+      "recommendations": [
+        {
+          "id": "5ethvBQqRkg",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9ANHcZwJfdQ",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D164",
+      "sourcePage": 21,
+      "topicNotes": [
+        "Policy",
+        "Implementation",
+        "Regression example",
+        "Side effects"
+      ],
+      "recommendations": [
+        {
+          "id": "eQA8ZPu8Aac",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "fFvXy3WkLpA",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://owasp.org/www-project-application-security-verification-standard/"
+      ]
+    },
+    {
+      "id": "D165",
+      "sourcePage": 22,
+      "topicNotes": [
+        "Observation",
+        "Impact",
+        "Correction",
+        "Closure"
+      ],
+      "recommendations": [
+        {
+          "id": "9xPXilD2JQA",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "LVNSo06uPqM",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://owasp.org/www-project-application-security-verification-standard/"
+      ]
+    },
+    {
+      "id": "D166",
+      "sourcePage": 22,
+      "topicNotes": [
+        "Directory structure",
+        "Organisation",
+        "Policy",
+        "Lifecycle"
+      ],
+      "recommendations": [
+        {
+          "id": "ehKkPRR6PmI",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "GuWMKVTMD7k",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview"
+      ]
+    },
+    {
+      "id": "D167",
+      "sourcePage": 22,
+      "topicNotes": [
+        "Nodes and edges",
+        "Direct and inherited",
+        "Effective access",
+        "Priority"
+      ],
+      "recommendations": [
+        {
+          "id": "5ethvBQqRkg",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9ANHcZwJfdQ",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D168",
+      "sourcePage": 22,
+      "topicNotes": [
+        "Authentication",
+        "Authorisation",
+        "Lifecycle",
+        "Monitoring"
+      ],
+      "recommendations": [
+        {
+          "id": "odJLJH8jfTU",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "ZoOyyqhptik",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D169",
+      "sourcePage": 22,
+      "topicNotes": [
+        "Cause",
+        "Change",
+        "Propagation",
+        "Retest"
+      ],
+      "recommendations": [
+        {
+          "id": "VQMAg0sa_lE",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "yDeDGCh_PDs",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+      ]
+    },
+    {
+      "id": "D170",
+      "sourcePage": 22,
+      "topicNotes": [
+        "Scope",
+        "Evidence",
+        "Recommendation",
+        "Remaining risk"
+      ],
+      "recommendations": [
+        {
+          "id": "gxNi-04yP8Q",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D171",
+      "sourcePage": 22,
+      "topicNotes": [
+        "Known facts",
+        "Possible explanations",
+        "Impact",
+        "Decision"
+      ],
+      "recommendations": [
+        {
+          "id": "bc6wdMfrMGM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "CYFe16lCRMk",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D172",
+      "sourcePage": 22,
+      "topicNotes": [
+        "Time alignment",
+        "Source relationship",
+        "Network view",
+        "Host artifact"
+      ],
+      "recommendations": [
+        {
+          "id": "SC1SjgakXIk",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "9MwHexC3Fkc",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/92/final"
+      ]
+    },
+    {
+      "id": "D173",
+      "sourcePage": 23,
+      "topicNotes": [
+        "Prediction",
+        "Alternative",
+        "Mapping",
+        "Coverage"
+      ],
+      "recommendations": [
+        {
+          "id": "uYJAoedpJkQ",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "86fruE9jkKk",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D174",
+      "sourcePage": 23,
+      "topicNotes": [
+        "Containment",
+        "Preservation",
+        "Recovery",
+        "Communication"
+      ],
+      "recommendations": [
+        {
+          "id": "X2UiMLxRdhE",
+          "fit": "Topic",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D175",
+      "sourcePage": 23,
+      "topicNotes": [
+        "Cause and contributors",
+        "Detection improvement",
+        "Validation",
+        "Follow-up"
+      ],
+      "recommendations": [
+        {
+          "id": "7t3lTYEd_PM",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "vJINnOZyQNg",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D176",
+      "sourcePage": 23,
+      "topicNotes": [
+        "Zones",
+        "Roles",
+        "Boundaries",
+        "Observation"
+      ],
+      "recommendations": [
+        {
+          "id": "vVEL1LokboE",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D177",
+      "sourcePage": 23,
+      "topicNotes": [
+        "Network",
+        "Web and API",
+        "Identity",
+        "Monitoring"
+      ],
+      "recommendations": [
+        {
+          "id": "xQNfXMxAb4Q",
+          "fit": "Background",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "Ykx7t54y-oo",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D178",
+      "sourcePage": 23,
+      "topicNotes": [
+        "Positive case",
+        "Negative case",
+        "Monitoring case",
+        "Conclusion"
+      ],
+      "recommendations": [
+        {
+          "id": "IhT7Odu4xHc",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+      ]
+    },
+    {
+      "id": "D179",
+      "sourcePage": 23,
+      "topicNotes": [
+        "Networking",
+        "Identity and cloud",
+        "Assessment",
+        "Operations and evidence"
+      ],
+      "recommendations": [
+        {
+          "id": "j06Kg7OkoR0",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "1mIkDOfjd_I",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    },
+    {
+      "id": "D180",
+      "sourcePage": 23,
+      "topicNotes": [
+        "Choose a question",
+        "Show evidence",
+        "Choose a direction",
+        "Build depth"
+      ],
+      "recommendations": [
+        {
+          "id": "Nhe3h52j7xg",
+          "fit": "Topic",
+          "checked": "2026-12-20",
+          "status": "metadata checked"
+        },
+        {
+          "id": "cuTVyyS5C7M",
+          "fit": "Background",
+          "checked": "2026-12-19",
+          "status": "content reviewed"
+        }
+      ],
+      "reading": [
+        "https://www.nist.gov/cyberframework"
+      ]
+    }
+  ]
+}

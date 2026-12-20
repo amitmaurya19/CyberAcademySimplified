@@ -1,0 +1,527 @@
+{
+  "D131": {
+    "lead": "A security operations centre (SOC) is the team that watches for possible harm and coordinates a response. Imagine a library service reporting a burst of failed logins during exam week. The team needs to decide what happened and who can help.",
+    "types": [
+      [
+        "Event",
+        "A source records something it observed, such as a rejected login. Most events describe ordinary operation."
+      ],
+      [
+        "Alert",
+        "A rule or analyst flags one or more events for review. A warning can be technically correct even when the underlying cause is harmless."
+      ],
+      [
+        "Incident",
+        "An organisation applies its criteria to decide whether an occurrence threatens operations or information and needs a coordinated response."
+      ],
+      [
+        "People and tools",
+        "A first reviewer checks context, an investigator examines scope and a specialist may improve detections. SIEM software organises event data. SOAR software coordinates playbooks, approvals and actions. Smaller teams often share these responsibilities."
+      ]
+    ]
+  },
+  "D132": {
+    "lead": "Security information and event management (SIEM) systems help a team ask the same question across different log sources. The journey from a raw event to a chart involves several decisions that can change how the result looks.",
+    "types": [
+      [
+        "Collection",
+        "Agents, forwarders and service integrations bring in records. A source health check distinguishes a quiet service from a broken feed."
+      ],
+      [
+        "Normalisation",
+        "A parser maps different names for the same idea into common fields, such as user and outcome. Keeping the original record lets a reviewer investigate parsing errors."
+      ],
+      [
+        "Correlation",
+        "Related events may trigger one alert. Grouping by account and a short interval can connect several failures to a later success. A shared address alone is a weak connection."
+      ],
+      [
+        "Retention",
+        "Frequently searched records may stay in a fast index while older records move to a protected archive. Define a purpose, permitted readers and deletion schedule for each category."
+      ]
+    ]
+  },
+  "D133": {
+    "lead": "An event is a statement made by a particular system. “Sign-in succeeded” becomes more useful when you know which service said it, whose session began, when it happened and what that account was allowed to do.",
+    "types": [
+      [
+        "Time",
+        "Event time records the underlying activity. Ingestion time records when a collector received the message. A delay or a drifting clock can reverse the apparent order."
+      ],
+      [
+        "Principal and host",
+        "A principal is an identity such as a person, service or machine account. The computer writing the record can differ from the computer where the request began."
+      ],
+      [
+        "Process and connection",
+        "A process is a running instance of a program. Its host, start time and identifier help distinguish it from later processes using the same number. A connection also has endpoints and a protocol."
+      ],
+      [
+        "Outcome",
+        "A requested action, an allowed action and a completed action are distinct facts. Look for a result at the system responsible for completion."
+      ]
+    ]
+  },
+  "D134": {
+    "lead": "Windows event logs are organised into channels. A provider writes an event with a number, time, computer name and structured fields. The provider and channel give the number its meaning.",
+    "types": [
+      [
+        "Logons",
+        "In the Windows Security log, 4624 describes a successful logon and 4625 describes a failure. The logon type helps distinguish an interactive desktop session from a network or service logon."
+      ],
+      [
+        "Accounts",
+        "The subject can be the security context requesting a logon, while the new logon fields describe the resulting session. Read the field labels before attributing activity."
+      ],
+      [
+        "Processes",
+        "When process creation auditing is enabled, event 4688 records a new process. A parent relationship can help explain why it started."
+      ],
+      [
+        "Sysmon",
+        "System Monitor is a separately configured source that can add process and connection detail. Its event identifiers belong to its own provider. Missing records require a check of the collection policy."
+      ]
+    ]
+  },
+  "D135": {
+    "lead": "Linux systems can record the same activity in a service log, a system journal and a central collector. The exact files vary between distributions. The first question is which component observed the action.",
+    "types": [
+      [
+        "Authentication",
+        "A sign-in service may record an account, source and result. A successful authentication is one stage in creating a session."
+      ],
+      [
+        "Journal",
+        "The systemd journal stores messages with structured metadata such as the originating unit and boot identifier. The boot identifier helps separate events from different restarts of one host."
+      ],
+      [
+        "Privilege use",
+        "A sudo record can describe a request to run something with another identity. Its outcome and later service records help explain what actually changed."
+      ],
+      [
+        "Audit",
+        "The Linux audit subsystem can capture selected system activity under an audit policy. Two forwarded copies of one original message still describe a single observation."
+      ]
+    ]
+  },
+  "D136": {
+    "lead": "A log query selects records to answer a question. Imagine twelve authentication records in an hour. Nine failures might belong to one device with an outdated setting or to nine people experiencing a service problem.",
+    "types": [
+      [
+        "Filter",
+        "Choose a source, time interval and outcome. A half-open interval includes the first instant and excludes the next boundary so adjacent windows do not double-count a record."
+      ],
+      [
+        "Group",
+        "Counting by account measures the distribution across identities. Counting by device measures the distribution across machines. Distinct session counts help reveal duplicate messages."
+      ],
+      [
+        "Join",
+        "A shared request or session identifier can link two datasets. If one side contains several matching rows, a join may multiply the apparent number of events."
+      ],
+      [
+        "Validate",
+        "Compare a handful of original messages with the grouped result and a similar period from normal operation. State which sources had gaps."
+      ]
+    ]
+  },
+  "D137": {
+    "lead": "Threat hunting is a focused investigation of a question that existing alerts may not answer. It starts with a prediction about the evidence one would expect to see and includes a way for that prediction to be wrong.",
+    "types": [
+      [
+        "Hypothesis",
+        "“An old service account is still used after retirement” predicts successful sessions after the retirement time. A stale inventory could also explain the discrepancy."
+      ],
+      [
+        "Indicator",
+        "An indicator of compromise (IOC) is an observable detail associated with a prior case, such as a particular file digest. Its relevance depends on context, age and source quality."
+      ],
+      [
+        "Behaviour",
+        "A sequence of actions, such as a retired account obtaining a new session, can be informative even when identifiers change."
+      ],
+      [
+        "Bias and coverage",
+        "Seek an ordinary explanation as actively as a concerning one. If the retained records omit a relevant service, describe that limit before reporting an absence of evidence."
+      ]
+    ]
+  },
+  "D138": {
+    "lead": "MITRE ATT&CK is a vocabulary for observed adversary behaviour. It helps teams describe what they are trying to recognise and compare that with the evidence they actually collect. A matrix is a reference organised by goals, not a timeline.",
+    "types": [
+      [
+        "Tactic",
+        "A tactic describes a goal, such as maintaining access. The same observable action can serve different goals, so intent may remain uncertain."
+      ],
+      [
+        "Technique",
+        "A technique describes a general way of pursuing a goal. The use of valid accounts is an example. A successful login alone does not establish misuse."
+      ],
+      [
+        "Sub-technique",
+        "A more specific entry distinguishes a particular form of the behaviour. Choose one only when the available evidence supports that detail."
+      ],
+      [
+        "Coverage",
+        "For a proposed mapping, identify the relevant records, which machines supply them and whether a labelled example produces a useful review. A coloured cell alone cannot demonstrate coverage."
+      ]
+    ]
+  },
+  "D139": {
+    "lead": "At 09:00 a fictional office moves its document service. At 09:03 three workstations report repeated authentication failures. At 09:10 a new sign-in succeeds. A timeline helps separate an observation from an explanation.",
+    "types": [
+      [
+        "Order",
+        "Keep the time zone and source of each event. A collector receiving an old batch at 09:12 should not move the original events to that minute."
+      ],
+      [
+        "Pattern",
+        "If only machines using an older configuration fail, the migration becomes a plausible cause. Check whether unaffected machines share the same account or service."
+      ],
+      [
+        "Corroboration",
+        "A change record and a service health record are independent clues. A dashboard and a report copied from that dashboard are two views of the same clue."
+      ],
+      [
+        "Conclusion",
+        "A verified configuration correction followed by normal logins increases confidence in the service explanation. Keep an unrelated success open if its identity or device still differs."
+      ]
+    ]
+  },
+  "D140": {
+    "lead": "Incident response is the organised work of reducing harm and restoring trustworthy service. Preparation happens before a warning arrives, and lessons from one incident change how the team prepares for the next.",
+    "types": [
+      [
+        "Prepare",
+        "Name decision makers, identify critical services and dependencies, protect backups and agree on communication channels. Practising a fictional incident reveals gaps before a real interruption."
+      ],
+      [
+        "Detect and analyse",
+        "Validate the report, identify affected people and services, and preserve observations. Record what remains uncertain so another responder can continue."
+      ],
+      [
+        "Respond",
+        "Containment limits immediate harm. Eradication addresses the cause, such as a faulty permission. Decisions should consider evidence preservation and service impact."
+      ],
+      [
+        "Recover and improve",
+        "Restore from an appropriate trusted state, check normal operation and monitor for recurrence. Capture specific improvements with owners. These activities may overlap as new evidence arrives."
+      ]
+    ]
+  },
+  "D141": {
+    "lead": "Triage means deciding which report needs attention first and what should happen next. An alert about one shared medical workstation may be more urgent than hundreds of harmless warnings from a training room.",
+    "types": [
+      [
+        "Severity",
+        "Estimate the possible impact on people, confidentiality, accuracy and service availability. Use the affected asset and consequences to refine a tool's label."
+      ],
+      [
+        "Confidence",
+        "Consider how reliable the observations are and whether independent evidence agrees. A potentially severe but uncertain report may justify rapid checking and a reversible precaution."
+      ],
+      [
+        "Priority",
+        "Combine harm, confidence and time sensitivity. An ongoing interruption and a historical anomaly with the same nominal severity may require different deadlines."
+      ],
+      [
+        "Escalation",
+        "Send the designated owner the known facts, time range, affected service, immediate decision needed and next update time. Share sensitive evidence only with authorised recipients."
+      ]
+    ]
+  },
+  "D142": {
+    "lead": "A good investigation distinguishes what set the incident in motion from conditions that allowed its impact to spread. Consider a routine release that accidentally gives temporary staff access to an internal report.",
+    "types": [
+      [
+        "Trigger",
+        "The release changed an access rule. A comparison with the previous approved policy can show when the behaviour changed."
+      ],
+      [
+        "Contributing factors",
+        "A missing role check and a review process covering only normal staff explain why the change was accepted. Each calls for a different improvement."
+      ],
+      [
+        "Scope",
+        "List the identities that could reach the report separately from those shown to have opened it. A gap in records leaves some outcomes unknown."
+      ],
+      [
+        "Learning",
+        "Link each proposed fix to an observed cause. A release test for temporary staff, an owner and a later review provide more assurance than a general reminder to be careful."
+      ]
+    ]
+  },
+  "D143": {
+    "lead": "Digital evidence is information preserved so someone else can examine how a conclusion was reached. The record of handling matters because copying, opening or exporting data can change its context.",
+    "types": [
+      [
+        "Authority",
+        "Define the purpose, permitted sources and period before collecting anything. Use the smallest relevant set and protect sensitive fields from unnecessary disclosure."
+      ],
+      [
+        "Custody",
+        "A chain of custody records an item identifier, who controlled it, when and why it changed hands, and how it was protected. Include the original time zone."
+      ],
+      [
+        "Integrity",
+        "A cryptographic digest provides a compact value for checking whether bytes match a recorded copy. Matching values cannot establish when the source was created or whether its contents were truthful."
+      ],
+      [
+        "Working copy",
+        "Keep the preserved item protected and analyse a verified copy. Record tool versions and transformations so another reviewer can reproduce the interpretation."
+      ]
+    ]
+  },
+  "D144": {
+    "lead": "A disk is divided into addressable storage units. A partition describes a region of that storage, and a file system organises a volume into names, folders, file records and data. These layers can tell different parts of the same story.",
+    "types": [
+      [
+        "Content",
+        "The bytes of a document may occupy several regions. A file name is a way to find that content through the file system."
+      ],
+      [
+        "Metadata",
+        "Size, ownership and time fields describe the file. The meaning and precision of creation, modification and access times vary with the file system and copying method."
+      ],
+      [
+        "Deletion",
+        "Removing a directory entry can release storage for reuse. Some information may remain for a while, while overwriting, encryption or storage cleanup can make it unavailable."
+      ],
+      [
+        "Artifacts",
+        "A recent-document record can indicate that software referenced a path. It does not by itself prove a particular person read the file or that the file still exists."
+      ]
+    ]
+  },
+  "D145": {
+    "lead": "Autopsy is a graphical tool for organising and examining digital evidence. Imagine a fictional disk image from a classroom computer. The image is the data source and the case holds the analyst's context and derived results.",
+    "types": [
+      [
+        "Data source",
+        "The source description, identifier and time settings make results traceable to the correct image. Two classroom devices could contain files with identical names."
+      ],
+      [
+        "Ingest modules",
+        "Optional processing components can classify file types, index text or interpret application records. A module that was disabled or failed can leave a category incomplete."
+      ],
+      [
+        "Search and timeline",
+        "A keyword hit points to stored content. A timeline places recorded dates in context. An indexed copy of a document may appear alongside its original."
+      ],
+      [
+        "Report",
+        "Connect each statement to the source artifact and show the interpretation separately. Include processing limits and omit unrelated private content from shared reports."
+      ]
+    ]
+  },
+  "D146": {
+    "lead": "A computer keeps active working data in random access memory (RAM). A memory image preserves part of a changing state at a particular time. It may help explain what was running when an incident was reported.",
+    "types": [
+      [
+        "Volatility",
+        "Power loss or continued activity can remove or replace information. A saved disk image may describe files long after a running session has disappeared."
+      ],
+      [
+        "Processes",
+        "A process has an identifier, memory regions, an execution context and often a parent. A name alone cannot uniquely identify it."
+      ],
+      [
+        "Connections",
+        "Operating system structures may associate a network endpoint with a process. A connection record does not reveal the complete content of a conversation."
+      ],
+      [
+        "Limitations",
+        "Collection takes time and can itself change memory. Images can contain highly sensitive information. Interpretation needs authorised handling and records from other sources."
+      ]
+    ]
+  },
+  "D147": {
+    "lead": "Volatility 3 is a framework for interpreting operating system structures in a captured memory image. A useful way to understand the framework is to picture a table of raw numbers beside a description of what each column means.",
+    "types": [
+      [
+        "Layers",
+        "A memory layer provides a view of addresses. A translation layer can help relate the addresses used by a process to locations represented in an image."
+      ],
+      [
+        "Symbols",
+        "Symbol information describes the names and layout of operating system structures for a particular build. Incorrect or unavailable information can prevent a reliable interpretation."
+      ],
+      [
+        "Plugins",
+        "A plugin answers a defined question, such as which process records are visible. Different plugins can use different views of the same underlying data."
+      ],
+      [
+        "Interpretation",
+        "An empty result may reflect an unsupported image, missing pages or the timing of capture. Compare the image time and system version with a separate host record before drawing a conclusion."
+      ]
+    ]
+  },
+  "D148": {
+    "lead": "A fictional snapshot lists a process called Reporter and an open network connection. A central log records a scheduled report at nearly the same time. To decide whether these belong together, compare identifiers and independent observations.",
+    "types": [
+      [
+        "Identity",
+        "Match the host, process start time and process identifier. A later program may inherit a number after the original process exits."
+      ],
+      [
+        "Timing",
+        "A snapshot taken at 11:02 can capture work that started at 11:00 and miss a helper that ended at 11:01. Check that the clocks use compatible offsets."
+      ],
+      [
+        "Alternatives",
+        "The report may be a routine scheduled job, or another application may have the same display name. A job record and application result can help separate those explanations."
+      ],
+      [
+        "Confidence",
+        "Describe direct observations, the most likely explanation and the remaining uncertainty. Avoid assigning a human identity solely from the name of a background process."
+      ]
+    ]
+  },
+  "D149": {
+    "lead": "Malware is software designed to cause harm or misuse a system. Classification helps defenders describe an incident, but a single program can belong to several categories. For learning, descriptions and inert classroom records are sufficient.",
+    "types": [
+      [
+        "Spread",
+        "A virus attaches to a host file or program. A worm can propagate between systems independently. A Trojan presents itself as something desirable or ordinary."
+      ],
+      [
+        "Effect",
+        "Ransomware pressures victims by denying access or threatening disclosure. Spyware gathers information without appropriate permission. These labels describe impact and may overlap."
+      ],
+      [
+        "File format",
+        "Portable Executable (PE) is common for Windows programs. Executable and Linkable Format (ELF) is common on Linux. Both describe how software is organised and loaded. Legitimate programs use them too."
+      ],
+      [
+        "Safe handling",
+        "Keep unfamiliar files unopened and follow the organisation's reporting procedure. Public upload services may share submitted data. Use only approved channels and harmless teaching material."
+      ]
+    ]
+  },
+  "D150": {
+    "lead": "Static analysis means examining a file's characteristics without running it. Picture a description of an ordinary classroom calculator program. Several observations suggest what the program might do, yet none records a particular execution.",
+    "types": [
+      [
+        "Digest",
+        "A file digest helps compare exact copies with a trusted inventory. Different releases of the same application can have different digests."
+      ],
+      [
+        "Strings",
+        "Readable text such as “Save result” may belong to a menu, an unused feature or a library. Its presence gives a clue about the file's contents."
+      ],
+      [
+        "Imports",
+        "A list of external functions describes services the program may use. A file-writing function is normal for a calculator with export support."
+      ],
+      [
+        "Metadata",
+        "Version labels, build dates and publisher information give context. Some fields are supplied by the author and can be inaccurate. Distinguish a claimed publisher name from a validated signature."
+      ]
+    ]
+  },
+  "D151": {
+    "lead": "Dynamic analysis studies behaviour observed during an execution. A harmless example is a text editor opening a sample document, saving a copy and closing. A recorded observation describes the conditions of that particular run.",
+    "types": [
+      [
+        "Process events",
+        "A start record can identify the editor and a helper used for printing. A parent and child relationship explains how activity began, while the purpose still needs context."
+      ],
+      [
+        "File events",
+        "Creating a temporary file, saving a document and removing the temporary copy can be normal parts of one save operation."
+      ],
+      [
+        "Network events",
+        "A connection may be an update check or a sync request. An address and volume alone cannot establish which document moved."
+      ],
+      [
+        "Boundaries",
+        "A sandbox is a controlled environment with restricted access and observation. Reports can miss behaviour when conditions differ. Read prepared benign reports here and leave unknown software to authorised specialists."
+      ]
+    ]
+  },
+  "D152": {
+    "lead": "Ghidra helps readers study compiled programs. Consider a small teaching program that chooses “pass” or “review” from a score. The original author wrote this decision in source code, but a processor runs instructions produced by a compiler.",
+    "types": [
+      [
+        "Disassembly",
+        "A disassembler represents machine instructions with readable operation names. Correct interpretation depends on the processor architecture and the organisation of the file."
+      ],
+      [
+        "Decompilation",
+        "A decompiler estimates higher-level expressions and control structures. Several original programs could produce similar instructions, so original comments and variable names may be unavailable."
+      ],
+      [
+        "Functions and symbols",
+        "A function groups related work. Symbols can supply names for functions and data. Automatic names are descriptions added by the tool."
+      ],
+      [
+        "Control flow",
+        "A decision creates alternative paths that later rejoin. In the score example, one branch selects “pass” and another selects “review” before both return a message."
+      ]
+    ]
+  },
+  "D153": {
+    "lead": "YARA is a language for describing patterns in data. A simple way to learn its logic is to classify fictional classroom worksheets containing a school heading and an exercise label. A match means the definition was satisfied.",
+    "types": [
+      [
+        "Metadata",
+        "Descriptive fields can record the purpose, author and reference for a rule. These annotations help reviewers understand its intended scope."
+      ],
+      [
+        "Strings",
+        "Text patterns describe readable phrases. Byte patterns describe sequences of values. Regular expressions describe families of text with a common structure."
+      ],
+      [
+        "Condition",
+        "Requiring both the school heading and the exercise label is narrower than accepting either. A blank letterhead may satisfy the first condition alone."
+      ],
+      [
+        "Evaluation",
+        "Compare expected matches with ordinary documents, including templates that share a heading. Record false positives and missed worksheets. A pattern match by itself cannot establish intent or harm."
+      ]
+    ]
+  },
+  "D154": {
+    "lead": "A security decision in India can involve several legal questions at once. Written authority to handle a device, permission to use a particular dataset and the legal significance of an event need separate consideration.",
+    "types": [
+      [
+        "IT Act, 2000",
+        "The Information Technology Act addresses electronic records and specified conduct involving computer resources. The permitted scope and the facts surrounding access matter."
+      ],
+      [
+        "BNS, 2023",
+        "The Bharatiya Nyaya Sanhita is a general criminal statute. An investigator records facts about conduct and harm. A technical label alone cannot determine an offence."
+      ],
+      [
+        "DPDP framework",
+        "The Digital Personal Data Protection Act, 2023 addresses processing of digital personal data. The Data Principal is the individual the data relates to. The Data Fiduciary determines the purpose and means of processing, alone or with others."
+      ],
+      [
+        "Timing",
+        "Read the applicable provision alongside the 2025 Rules, official commencement notifications and subsequent amendments. Provisions may take effect on different dates. Consider the date of the event and obtain qualified advice for real decisions."
+      ]
+    ]
+  },
+  "D155": {
+    "lead": "A fictional support team receives an alert about a new program just after a software release. The program name is unfamiliar and two records refer to it. A careful conclusion combines operational, forensic and privacy reasoning.",
+    "types": [
+      [
+        "Triage",
+        "Check which service is affected, whether work is disrupted and what the alert actually describes. A file creation alert and an execution record answer different questions."
+      ],
+      [
+        "Preservation",
+        "Record source identifiers, timestamps and who handled the report. Keep sensitive personal fields restricted and work from approved copies."
+      ],
+      [
+        "Interpretation",
+        "A match with the approved release inventory supports a routine update. An independent scheduling record adds context. An unfamiliar name on its own provides weak evidence of harm."
+      ],
+      [
+        "Closure",
+        "Document the decision, confidence, remaining gaps and responsible owner. If the release explains only one device, retain the other device as a separate open question."
+      ]
+    ]
+  }
+}

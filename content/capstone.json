@@ -1,0 +1,32 @@
+[
+  [
+    "External simulation → gateway → DMZ 192.0.2.0/26. Staff .64/26, Guest .128/26 and isolated lab .192/26 share no direct routes. Web .10, HR .70, Tutor .75 and Guest .140. Gateway log G1 permits .140 to .10 HTTPS and G2 denies .140 to .70. Lab egress denied.",
+    "Label each subnet on the diagram. Trace both guest requests. Write one permitted service and one forbidden destination.",
+    "G1 crosses to the public web zone on the approved service. G2 stops at the LAN boundary. Preserve the isolated lab deny rule and test a staff HR approval separately."
+  ],
+  [
+    "Tutor → Faculty → Draft and Editor. Editor → Publish. Policy limits Tutor to drafts. Directory change D8 removes Editor from Faculty, keeps Draft and gives Editor to Publisher only.",
+    "Draw both paths before and after D8. Predict the result after role refresh for Tutor and Publisher.",
+    "Tutor retains the draft path and loses Publish. Publisher can still publish. Check effective membership in a fresh session before declaring success."
+  ],
+  [
+    "Receipt R7 belongs to Jo. Owner-only read policy. Before change A4, Jo and Kim both receive 200 and R7. After A4, Jo receives 200 R7 and Kim receives 403 with an empty body. Missing session returns 401.",
+    "Construct a three-row decision table. Record expected status and returned data independently.",
+    "A4 closes the observed cross-owner disclosure while retaining Jo’s access. The separate missing-session test covers authentication. Test listing and exports before expanding the claim."
+  ],
+  [
+    "UTC collector ledger before repair. Source E6 E7 E8, relay E6 E7 E8, index E6 E8, dashboard E6 E8. Filter F rejects missing department fields. E7 has no department. Replay after repair gives index E6 E7 E8 and dashboard E6 E7 E8.",
+    "Find the first stage that loses a record, propose a handling rule for incomplete events, and compare the replay.",
+    "The index boundary loses E7. Preserve missing fields as unknown and alert on schema drift. Replay recovers three distinct IDs with no duplicate."
+  ],
+  [
+    "App event E7 at 09:00 UTC records Kim reading R7 before A4. Gateway E7 at 14:31 IST records a session hold, ticket I3 at 09:03 UTC names owner Lee. At 09:06 UTC, Lee approves A4. IST is UTC plus 5 h 30 min.",
+    "Construct the UTC timeline, identify exposure and containment, and specify what to preserve and who should investigate.",
+    "Disclosure 09:00, hold 09:01, ticket 09:03, repair approval 09:06. Preserve both raw time representations, owner mapping and scope. Lee must check other affected receipts. The hold alone does not fix authorization."
+  ],
+  [
+    "Closure packet. G2 still denied. Tutor drafts pass and Publish denied. Jo only reads R7. Dashboard E7 present once. Staff HR retest pending. Export policy untested. Owner Lee, follow-up in two study days.",
+    "Write a release recommendation with one positive and one negative test per boundary, open issues, owner and retest date.",
+    "Report the four verified outcomes and leave staff HR and exports open. Require expected-positive staff access and negative cross-owner export evidence before full sign-off. Use only the fictional records in your report."
+  ]
+]

@@ -1,0 +1,508 @@
+{
+  "D001": {
+    "lead": "A computer takes in information, follows a set of instructions and produces a result. Imagine typing your name into a blank document. The key you press is an input. Seeing the letter on the screen is an output. Saving the document is a separate operation.",
+    "types": [
+      [
+        "Hardware",
+        "The physical parts you could touch, including the keyboard, processor, memory chips and drive. A component can have more than one job. A touch screen both displays an image and detects your finger."
+      ],
+      [
+        "Software",
+        "Instructions stored as data. System software manages the machine. Application software does something for you, such as editing a document. A program stored on disk becomes a running process when the operating system starts it."
+      ],
+      [
+        "Processor",
+        "The central processing unit (CPU) repeatedly fetches an instruction, decodes its meaning and executes it. A core is a processing unit inside the CPU. Multiple cores let the computer make progress on multiple streams of work at once."
+      ],
+      [
+        "Memory",
+        "Random access memory (RAM) is the working area for active programs and unsaved changes. It normally loses its contents when power stops. Small, fast CPU caches hold frequently used data closer to the processor."
+      ],
+      [
+        "Storage",
+        "An SSD stores bits electronically. A hard disk uses spinning magnetic platters. Both keep saved data when powered off. A file is a named collection of bytes. One byte normally holds eight binary digits, or bits."
+      ]
+    ],
+    "detail": "Cybersecurity starts by naming an asset, something worth protecting. For a grade sheet, the asset includes both the original marks and the students’ privacy. A threat is a possible cause of harm, such as an unauthorized reader. A vulnerability is a weakness, such as a public sharing rule. Risk considers how likely the harm is and how serious it would be. A control reduces the likelihood or the impact. Restricting sharing, recording changes and testing backup recovery address different risks."
+  },
+  "D002": {
+    "lead": "Several applications can seem to use the same screen, drive and processor at once. The operating system (OS) keeps track of which program owns which resources. It also separates applications so that one mistake is less likely to damage another program’s work.",
+    "types": [
+      [
+        "Kernel and user mode",
+        "The kernel is the privileged core of the OS. Ordinary programs run with fewer privileges in user mode. When an editor needs to save, it requests an operation through a system call. The kernel checks the caller’s rights before asking the storage driver to do the work."
+      ],
+      [
+        "Processes and threads",
+        "A process has its own address space, identity and open resources. Threads are streams of execution inside a process. Two threads can share a document in memory while one redraws the screen and the other prepares a print preview."
+      ],
+      [
+        "Services and drivers",
+        "A service is a long-running program that performs a job such as managing print requests, often without a visible window. A driver translates operating system requests into operations a particular device understands."
+      ],
+      [
+        "Windows and Linux",
+        "Windows commonly presents drive letters, uses NTFS permissions and manages services through the Service Control Manager. Linux puts mounted storage under one tree rooted at / and commonly uses systemd for services. Both have users, groups, access policies and logs."
+      ]
+    ],
+    "detail": "A scheduler gives runnable threads turns on the processor. A waiting program can give up its turn while the disk responds. This explains why a slow drive can make an application feel stuck even with low CPU usage."
+  },
+  "D003": {
+    "lead": "Virtualization lets one physical computer provide several software-defined computers. The physical machine is the host. Each virtual machine (VM) has virtual hardware and runs a guest operating system that sees a processor, memory, disk and network adapter of its own.",
+    "types": [
+      [
+        "Type 1 hypervisor",
+        "The virtualization layer runs directly on the hardware. Enterprise hosts often use this arrangement to run several server systems. A management environment controls guest creation and resources."
+      ],
+      [
+        "Type 2 hypervisor",
+        "A desktop application runs on an existing operating system and uses its services. It is convenient for learning. Real products may also use virtualization support built into the host kernel."
+      ],
+      [
+        "Disk and snapshot",
+        "A virtual disk stores guest data in a file or managed block device. A snapshot records a point to return to and may depend on the original disk. A separate tested backup protects against loss of the host storage."
+      ],
+      [
+        "Network modes",
+        "Bridged networking places a guest on the physical network. Network address translation (NAT) can let it reach outside through the host. Host-only usually connects guests and the host. An internal switch can limit communication to attached guests."
+      ]
+    ],
+    "detail": "For a classroom diagram, draw the guest boundary and every connection crossing it, including shared folders. Isolation depends on those connections and current software. The examples here work on paper, with no VM installation."
+  },
+  "D004": {
+    "lead": "Linux organizes files into one directory tree. A terminal is a window for text input and output. A shell such as Bash reads a command, interprets its arguments and asks the system to run it.",
+    "types": [
+      [
+        "Absolute paths",
+        "A leading / begins at the root of the tree. For example, /home/lee/notes/week1.txt identifies the same location regardless of your working directory."
+      ],
+      [
+        "Relative paths",
+        "A path without a leading slash begins at the current directory. The dot means here, two dots mean parent and a leading tilde in a shell usually expands to your home directory. Names are usually case sensitive."
+      ],
+      [
+        "Moving and reading",
+        "In a Linux shell, pwd prints the working directory, ls lists names and cd changes directory. If you are in /home/lee, cd notes takes you to /home/lee/notes. The command man ls opens the local manual when installed."
+      ],
+      [
+        "Input and output",
+        "Programs have standard input, standard output and a separate error stream. A pipe carries normal output into the next program. A single greater-than sign redirects and can overwrite a file. Two append. Keep learning examples separate from personal files."
+      ]
+    ]
+  },
+  "D005": {
+    "lead": "A Linux file records an owning user, an owning group and access rules. To interpret a permission string, first identify the requesting process and the class that applies to it. Traditional mode bits have three groups of three permissions.",
+    "types": [
+      [
+        "Read, write, execute",
+        "For a regular file, r permits reading its data, w permits changes and x permits requesting execution. For a directory, r lists names, w changes entries and x lets you traverse the directory. Changing an entry usually requires both write and traversal."
+      ],
+      [
+        "Owner, group, others",
+        "Read rw-r----- as three groups. The owner can read and write, the file’s group can read, and everyone else has no mode-bit access. A matching owner uses the owner bits even when also a group member."
+      ],
+      [
+        "Numeric notation",
+        "Each group is a sum. Read contributes 4, write 2 and execute 1. The previous example is 640. A directory with 750 gives the owner all three rights and the group listing and traversal."
+      ],
+      [
+        "Administrative rights",
+        "A service runs under an identity too. A narrowly defined sudo policy lets a named user perform approved administrative actions. Extra access control lists, mount options and mandatory policies can further affect the final decision."
+      ]
+    ]
+  },
+  "D006": {
+    "lead": "A script is a sequence of instructions saved as text. It makes a repeated task predictable when it describes the input, the transformations and what should happen if a step fails. Consider a report containing three fictional status lines, OK, WAIT and OK.",
+    "types": [
+      [
+        "Variables and conditions",
+        "A Bash assignment such as state=OK gives a name to a value. A condition chooses a path. For example, count a line only if its state equals OK. Quoting expanded text keeps spaces inside one argument."
+      ],
+      [
+        "Loops and pipes",
+        "A loop repeats the same rule for each input. A pipe connects programs. For the three lines, a filter selecting exactly OK sends two lines to a counter. An empty input and a failed read deserve different messages."
+      ],
+      [
+        "Finding information",
+        "The Linux tool find selects filesystem entries by criteria such as type or name. grep selects matching text lines. Searching a file name and searching its contents answer different questions."
+      ],
+      [
+        "Tool maintenance",
+        "A package manager installs and updates software from a configured source. Version control such as Git records changes to your own source files so a report can identify the exact revision of a script. Never store private records inside a shared example."
+      ]
+    ]
+  },
+  "D007": {
+    "lead": "A network connects devices so that they can exchange messages using agreed rules called protocols. Your laptop, a printer and a home router can communicate locally even when the provider’s connection is unavailable.",
+    "types": [
+      [
+        "LAN and WAN",
+        "A local area network covers a limited location such as one office. A wide area network links locations over larger distances. The internet connects many independently operated networks. An intranet is a private set of services for an organization."
+      ],
+      [
+        "Wired and wireless",
+        "Ethernet commonly carries frames over copper or fiber. Wi-Fi carries radio frames. A wireless access point can bridge associated devices to a wired network. Each link has a way to identify its local participants."
+      ],
+      [
+        "Hub and switch",
+        "A hub repeats incoming signals to other ports. A switch learns which media access control (MAC) addresses appear on which ports. It can forward a known unicast frame toward one destination within the same logical segment."
+      ],
+      [
+        "Router and gateway",
+        "A router uses the destination IP address to move packets between networks. A host’s default gateway is normally the router used for destinations that have no more specific route. A home router often combines these jobs with a switch and wireless access point."
+      ]
+    ]
+  },
+  "D008": {
+    "lead": "The Open Systems Interconnection model divides communication into seven layers. Imagine asking a web server for a page. Each lower layer adds the information needed for its part of delivery. The receiver interprets and removes that information in reverse order. This is encapsulation and decapsulation.",
+    "types": [
+      [
+        "7 · Application",
+        "Defines the conversation the application understands, such as a web request and response using HTTP."
+      ],
+      [
+        "6 · Presentation",
+        "Describes how data is represented. Character encodings, compression and encryption are often discussed here. Real implementations can distribute these functions across layers."
+      ],
+      [
+        "5 · Session",
+        "Organizes a continuing dialogue, including establishing, coordinating and ending exchanges. An application library often manages this work."
+      ],
+      [
+        "4 · Transport",
+        "Delivers data to application endpoints. TCP uses segments and maintains an ordered stream. UDP carries independent datagrams."
+      ],
+      [
+        "3 · Network",
+        "IP packets contain addresses used for routing across different links. Routers choose the next hop."
+      ],
+      [
+        "2 · Data link",
+        "Frames carry data across a local link. Ethernet frames contain local source and destination addresses and an error-detection field."
+      ],
+      [
+        "1 · Physical",
+        "Signals carry bits over a medium, for example electrical voltage, pulses of light or radio waves."
+      ]
+    ],
+    "detail": "A protocol data unit (PDU) is the unit exchanged at a layer. A frame can contain a packet, which can contain a segment, which can carry part of a message. One web page often spans many such units."
+  },
+  "D009": {
+    "lead": "The TCP/IP model describes the family of protocols used on the internet. Think of a client as the program that initiates a request and a server as a program offering a service. The same device can play both roles in different conversations.",
+    "types": [
+      [
+        "Application layer",
+        "Web, email and name services define their own message formats. In the four-layer view this also includes much of the presentation and session work described by OSI."
+      ],
+      [
+        "Transport layer",
+        "An application uses a socket, an operating system communication endpoint. For an internet connection, a protocol, address and port help identify each end. A browser usually receives a temporary local port while the server uses a known service port."
+      ],
+      [
+        "Internet layer",
+        "IP supplies source and destination addresses. Each router selects a route. IP by itself offers best-effort delivery and does not promise that every packet will arrive."
+      ],
+      [
+        "Link layer",
+        "Ethernet or Wi-Fi handles the immediate hop. A router accepts a frame, processes the packet inside and places it into a new frame for the next link."
+      ]
+    ],
+    "detail": "For a TCP connection, the protocol, source address and port, and destination address and port form a five-part identifier. Two tabs can contact the same server yet use different client ports. A single connection can also carry multiple requests."
+  },
+  "D010": {
+    "lead": "An Internet Protocol version 4 address is a sequence of 32 bits. A bit has two states, written 0 and 1. Four groups of eight make the number easier for people to read. Each group is an octet. Dots separate the decimal values of the octets, so 192.0.2.141 represents four numbers.",
+    "types": [
+      [
+        "Place value",
+        "Decimal places grow by powers of ten. Binary places double each time you move one place left. From the right, the weights are 1, 2, 4, 8, 16, 32, 64 and 128. A one includes its weight and a zero leaves it out."
+      ],
+      [
+        "Why 255 is the maximum",
+        "Eight independent yes-or-no choices give 256 patterns. The first is 00000000 or zero. The last is 11111111, whose weights add up to 255. Writing 256 needs a ninth bit."
+      ],
+      [
+        "Whole address",
+        "192 is 128 + 64, which is 11000000. Zero is 00000000, 2 is 00000010 and 141 is 10001101. Together the address is 11000000.00000000.00000010.10001101."
+      ],
+      [
+        "Address families",
+        "The private IPv4 blocks are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16. Some other ranges have special purposes, such as 127.0.0.0/8 for loopback and 192.0.2.0/24 for documentation. Public reachability also depends on routing and policy."
+      ]
+    ],
+    "detail": "A prefix such as /24 tells you how many leading bits identify the network. Without that extra information you cannot locate the network boundary just by looking at the dots."
+  },
+  "D011": {
+    "lead": "Subnetting divides a block of addresses into smaller networks. Classless inter-domain routing (CIDR) writes a slash followed by the number of fixed bits. The remaining bits distinguish positions inside that block.",
+    "types": [
+      [
+        "Prefix and mask",
+        "A /26 mask has 26 ones followed by six zeroes. The first three octets are all ones. The last is 11000000 or 192, so the mask is 255.255.255.192. A bitwise AND between address and mask keeps only the network bits."
+      ],
+      [
+        "Block size",
+        "With six free bits there are 2⁶ or 64 positions. In the last octet the possible starts are 0, 64, 128 and 192. For .141 choose the largest start no greater than 141. The next start minus one is the last address."
+      ],
+      [
+        "Usable range",
+        "On an ordinary broadcast LAN the first position identifies the network and the last is the directed broadcast. Subtract two to get the usual usable count. A /31 point-to-point link and a /32 single address have different conventions."
+      ],
+      [
+        "VLSM planning",
+        "Variable-length subnet masks let different networks use different sizes. Starting with 192.0.2.0/24, a group of 50 fits in .0/26, with 62 usable positions. A group of 20 fits in .64/27, with 30. Their blocks end at .63 and .95, leaving .96 onward unallocated."
+      ]
+    ]
+  },
+  "D012": {
+    "lead": "Internet Protocol version 6 uses 128-bit addresses. Writing 128 binary digits would be tedious, so people use hexadecimal. Its sixteen symbols are 0 through 9 and a through f. Each symbol describes four bits. Four symbols make a 16-bit group and eight groups make an address.",
+    "types": [
+      [
+        "Shortening addresses",
+        "Omit leading zeroes in each group, but keep a zero for an empty group. Replace one longest run of consecutive all-zero groups with a double colon. When runs tie, shorten the leftmost. A double colon can appear only once."
+      ],
+      [
+        "Scope",
+        "A link-local address in fe80::/10 is for one link. A unique local address in fc00::/7 is intended for local use. Global unicast addresses can participate in wider routing. Use 2001:db8::/32 for documentation examples."
+      ],
+      [
+        "Delivery types",
+        "Unicast names one interface, multicast identifies a group and anycast lets routing select one of several interfaces using the same address. IPv6 uses multicast for tasks that relied on IPv4 broadcasts."
+      ]
+    ],
+    "detail": "A /64 leaves the first four groups fixed and 64 bits for the interface part. IPv6 neighbor discovery uses ICMPv6 messages. It serves several local functions, including finding neighboring link addresses and learning about routers."
+  },
+  "D013": {
+    "lead": "A transport protocol gets data between programs. Transmission Control Protocol (TCP) provides an ordered stream of bytes. User Datagram Protocol (UDP) carries separate messages. The right choice depends on what the application should do when a message is lost or arrives late.",
+    "types": [
+      [
+        "Connection setup",
+        "TCP starts with a synchronize message (SYN), a reply acknowledging it and offering another starting sequence, then an acknowledgment (ACK). Both ends now know where the other side’s byte numbering begins."
+      ],
+      [
+        "Reliable stream",
+        "An acknowledgment gives the next byte expected. Missing data may be retransmitted. A receive window limits how much the receiver can accept, while congestion control responds to network conditions. Applications must still decide where one message ends."
+      ],
+      [
+        "Datagrams",
+        "UDP preserves each message boundary and adds ports and a checksum. It provides no transport guarantee about delivery or order. Real-time audio may skip late data. Some applications implement their own reliability over UDP."
+      ],
+      [
+        "Ports",
+        "A port is a 16-bit number from 0 to 65535. TCP and UDP have separate number spaces. The same number in the two protocols need not describe the same conversation."
+      ]
+    ]
+  },
+  "D014": {
+    "lead": "An IPv4 packet can name a distant destination while its Ethernet frame travels only as far as the next router. The host first consults the routing table to decide which local neighbor should receive the frame.",
+    "types": [
+      [
+        "ARP request and reply",
+        "Address Resolution Protocol asks which local interface owns a given IPv4 address. A broadcast request reaches the segment. The responding device normally returns its hardware address in a direct reply."
+      ],
+      [
+        "Neighbor cache",
+        "An operating system temporarily remembers the mapping to avoid asking before every frame. Entries can age out or change after hardware replacement. A mapping is delivery information and needs independent confirmation if device identity matters."
+      ],
+      [
+        "ICMP messages",
+        "Internet Control Message Protocol carries information about IP delivery. Echo requests and replies can indicate reachability. Destination Unreachable reports certain failures. Time Exceeded can indicate that a packet exhausted its hop limit."
+      ]
+    ],
+    "detail": "An application timeout, a missing echo reply and a reported network error have different meanings. Preserve which signal was actually observed before deciding where the problem lies."
+  },
+  "D015": {
+    "lead": "A new device needs network settings and a way to turn names into addresses. Dynamic Host Configuration Protocol (DHCP) commonly supplies the settings. The Domain Name System (DNS) supplies named records.",
+    "types": [
+      [
+        "Lease process",
+        "In a typical first IPv4 lease the client announces a Discover, a server makes an Offer, the client sends a Request and the server gives an Acknowledgment. The lease can include prefix, router, resolver and expiry information. Renewal often takes fewer messages."
+      ],
+      [
+        "Resolver roles",
+        "A local client asks a recursive resolver to find an answer. On a cache miss the resolver may follow referrals from the root to the relevant domain and then to its authoritative server. The answer can be reused until its time to live runs out."
+      ],
+      [
+        "Record types",
+        "A and AAAA hold IPv4 and IPv6 addresses. CNAME identifies an alias. MX names a mail exchanger. NS names a domain’s authoritative servers. TXT carries text used for several administrative policies. A name may have more than one answer."
+      ]
+    ]
+  },
+  "D016": {
+    "lead": "A switch learns where devices are by observing source addresses in arriving frames. It stores a table associating each local address with a port and its virtual LAN (VLAN). A VLAN divides one physical switching system into separate logical broadcast domains.",
+    "types": [
+      [
+        "Known unicast",
+        "When a destination has a current entry, the switch directs the frame toward the learned port. An entry learned on the incoming port requires no forwarding back across that port."
+      ],
+      [
+        "Unknown and broadcast",
+        "When the destination is unknown, a switch commonly floods the frame to other eligible ports in that VLAN. Broadcast frames also stay in their own domain. Entries expire, so the table changes over time."
+      ],
+      [
+        "Access and trunk",
+        "An access port usually connects an endpoint to one untagged VLAN. A trunk carries several VLANs, commonly using IEEE 802.1Q tags to identify each one. Untagged handling must agree on both ends."
+      ]
+    ],
+    "detail": "Communication between VLANs needs a routing function. That point is a good place to define which business services can cross between groups."
+  },
+  "D017": {
+    "lead": "A router compares a packet’s destination with a table of network prefixes. Each matching route describes where to send the packet next. A router can deliver to a directly connected network or pass the packet to another router.",
+    "types": [
+      [
+        "Connected and default",
+        "Bringing an interface and its network into service normally creates a connected route. The default IPv4 route 0.0.0.0/0 matches every address but wins only when no more specific matching route is available."
+      ],
+      [
+        "Static and dynamic",
+        "A static route is configured by an administrator. A dynamic routing protocol exchanges path information and can adapt to link changes. OSPF commonly operates within an organization. BGP exchanges reachability between independently managed networks."
+      ],
+      [
+        "Route choice",
+        "Among installed routes, a longer matching prefix covers a smaller set of addresses and takes priority. Routing software uses preference and cost to choose among sources for the same prefix. A return packet needs its own valid route."
+      ]
+    ]
+  },
+  "D018": {
+    "lead": "Network address translation (NAT) changes addressing information as packets cross a boundary. A home network can use private addresses while many outgoing connections share one provider-facing address.",
+    "types": [
+      [
+        "Source translation",
+        "For an outbound connection the gateway substitutes a different source address and stores enough state to translate replies. A one-to-one mapping pairs an inside address with a particular outside address."
+      ],
+      [
+        "Port translation",
+        "Port address translation (PAT) lets multiple inside connections share an outside address. The gateway can assign distinct transport ports to distinguish replies and expire inactive mappings."
+      ],
+      [
+        "Destination translation",
+        "A predefined mapping can send traffic addressed to one service toward a different internal destination. A firewall policy separately decides which communication is permitted."
+      ]
+    ],
+    "detail": "Service conventions include TCP 22 for SSH, TCP 80 for HTTP, TCP 443 for HTTPS and both UDP and TCP 53 for DNS. These are conventions. The number alone does not verify the actual application."
+  },
+  "D019": {
+    "lead": "Hypertext Transfer Protocol (HTTP) defines how clients request resources and how servers answer. A resource could be an article, an image or a record. Its representation is the actual data sent back, such as HTML or JSON.",
+    "types": [
+      [
+        "Request parts",
+        "The method describes the operation. A path identifies the resource. Headers carry context such as accepted formats. A request body can carry new data. A browser may make many separate requests to draw one page."
+      ],
+      [
+        "Methods",
+        "GET retrieves a representation. HEAD requests the corresponding headers. POST submits data for processing. PUT creates or replaces the state at a known location. PATCH applies a partial update and DELETE requests removal."
+      ],
+      [
+        "Response classes",
+        "1xx reports interim information. 2xx indicates success. 3xx covers redirection and related cache behavior. 4xx describes a problem with the request or its permissions. 5xx indicates failure at the server or a gateway."
+      ]
+    ],
+    "detail": "A 200 response can still contain the wrong information. Read the status, headers and body together and compare them with the operation requested."
+  },
+  "D020": {
+    "lead": "HTTPS carries HTTP inside a protected Transport Layer Security connection. The browser needs confidence in which service it reached as well as protection for the data in transit.",
+    "types": [
+      [
+        "Negotiation",
+        "In a typical new TLS 1.3 connection the client offers supported parameters and key agreement information. The server selects compatible parameters. Both sides derive temporary traffic keys using the agreed protocol."
+      ],
+      [
+        "Authentication",
+        "For ordinary certificate-based web browsing the server provides a certificate chain and proves control of the appropriate private key. The browser checks the requested name, trusted issuer path, validity period and relevant policy."
+      ],
+      [
+        "Protected records",
+        "The connection protects application bytes against reading and undetected changes along the protected path. The endpoints still process the readable content. A gateway terminating TLS creates a separate trust boundary."
+      ]
+    ],
+    "detail": "A certificate for one hostname does not grant a user permission to view every record there. Secure transport and application access control solve different problems."
+  },
+  "D021": {
+    "lead": "A packet capture is a sequence of records observed at a particular network location. Use fictional summaries when learning. Captures of real people’s traffic can contain sensitive information even when the application content is encrypted.",
+    "types": [
+      [
+        "Capture context",
+        "An interface is the observation point, such as an Ethernet adapter. A saved PCAP file records packets and timing. Check which direction, time window and portion of each packet were recorded before interpreting results."
+      ],
+      [
+        "Reading a frame",
+        "Wireshark separates a record list, decoded protocol fields and the underlying bytes. Read from the frame through the IP and transport headers to the available application information. A display filter changes which saved rows are visible."
+      ],
+      [
+        "Summary views",
+        "Protocol hierarchy groups traffic by decoded protocol. Conversations group related endpoints and counts. A retransmission may add observed bytes without representing a new user action. A different observation point may see a different set of frames."
+      ]
+    ]
+  },
+  "D022": {
+    "lead": "Cryptography gives software different tools for hiding data, detecting changes and checking origin. Start by deciding what property matters and who should be able to perform each operation.",
+    "types": [
+      [
+        "Symmetric encryption",
+        "Participants use shared secret key material. Authenticated encryption protects the content and detects changes. It is commonly used for larger quantities of data. Key protection and the library’s requirements for unique values are part of the design."
+      ],
+      [
+        "Asymmetric methods",
+        "A public key can be distributed while its matching private key stays protected. Different algorithms support tasks such as establishing shared keys or verifying signatures. A secure channel often combines public-key authentication with symmetric protection for its traffic."
+      ],
+      [
+        "Hash and salt",
+        "A hash is a fixed-size fingerprint for comparing bytes with a trusted reference. For password verification, a specialized password hashing function also incorporates a unique salt and a configured cost. A salt need not be secret."
+      ],
+      [
+        "MAC and signature",
+        "A message authentication code uses a shared secret to verify integrity and origin within a trusted group. A digital signature lets a holder of the public verification key check a signature from the private-key holder. A signature alone leaves the message readable."
+      ]
+    ]
+  },
+  "D023": {
+    "lead": "Public key infrastructure (PKI) is a system for managing the relationship between identities and public keys. A certificate binds a key to named identities and states the issuer, purpose and period of validity.",
+    "types": [
+      [
+        "Leaf certificate",
+        "A web service normally presents a certificate naming its permitted hosts. The browser checks that the requested hostname matches an appropriate subject alternative name and that the key is suitable for the intended use."
+      ],
+      [
+        "Intermediate authority",
+        "A certificate authority (CA) can delegate issuing power to another CA. Each signature connects a child certificate to an issuer. Constraints limit what each intermediate may authorize."
+      ],
+      [
+        "Root of trust",
+        "The browser or OS begins with a set of accepted trust anchors. A chain is useful only if validation reaches an accepted anchor under applicable policy. A self-signed certificate is not automatically trusted by another machine."
+      ]
+    ],
+    "detail": "Owners protect private keys, renew certificates before expiry and arrange replacement or revocation when trust changes. A valid signature is just one part of the complete identity check."
+  },
+  "D024": {
+    "lead": "Consider three records for the same fictional classroom. A diagram describes the intended layout, a traffic summary describes what was observed and a file manifest describes what was saved. They answer different questions.",
+    "types": [
+      [
+        "Network diagram",
+        "Name each segment, the router between segments and the approved service. Draw separate arrows for a permitted staff request and a denied guest request. Compare the expected action with a recorded result."
+      ],
+      [
+        "Packet summary",
+        "Group the same three sample frames by protocol and then by source. Both groupings should add to three. If a header is missing, record an unknown category so that the totals still reconcile."
+      ],
+      [
+        "File protection",
+        "An encrypted file should recover its original bytes when the correct key is available. A trusted digest supports comparison after recovery. A backup should remain recoverable if the machine holding the original fails."
+      ]
+    ]
+  },
+  "D025": {
+    "lead": "A complete explanation of a web request connects several concepts. Begin with a student opening the school portal from a different subnet. Decide what each layer must do and what evidence would show it succeeded.",
+    "types": [
+      [
+        "Local decisions",
+        "Use the address and prefix to decide whether delivery needs a gateway. On an IPv4 Ethernet link, address resolution supplies the local frame destination. The ultimate IP destination remains the service."
+      ],
+      [
+        "Remote conversation",
+        "DNS can provide the server address. A transport conversation carries application data. HTTPS checks the service identity and protects the exchange. Neither step determines which grades a student may read."
+      ],
+      [
+        "Endpoint decisions",
+        "The service checks the authenticated user and record owner. The OS enforces the service account’s file permissions. A protected backup helps recovery after loss. These are separate checks, so success at one layer leaves the others to verify."
+      ]
+    ]
+  }
+}

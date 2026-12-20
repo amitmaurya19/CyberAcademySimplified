@@ -1,0 +1,202 @@
+{
+  "D131": {
+    "idea": "A security operations centre turns events into decisions.",
+    "why": "An event is an observation. A rule can produce an alert. An incident needs enough evidence of harmful activity to justify a response. Escalate according to urgency and impact.",
+    "example": "Queue contains one test login and an alert reporting disruption to the only admissions server.",
+    "result": "Confirm admissions impact first and assign an incident owner. Retain the labelled test as a low-priority event.",
+    "trap": "Every event is an incident.",
+    "cue": "Observe, triage, escalate."
+  },
+  "D132": {
+    "idea": "Security information and event management brings records into one searchable view.",
+    "why": "Collection receives logs. Normalization aligns fields. Correlation links related events. Retention controls how far an investigation can look back.",
+    "example": "Detector needs seven days of history but searchable retention is two days.",
+    "result": "Five days fall outside coverage. Extend approved retention or narrow the claim and report the gap.",
+    "trap": "A dashboard can reconstruct records never retained.",
+    "cue": "Collect, normalize, connect, retain."
+  },
+  "D133": {
+    "idea": "A timeline needs a common clock and identifiers.",
+    "why": "Normalize timestamps while keeping original offsets. Join host, principal, process and request identifiers. Close timing alone is weak evidence.",
+    "example": "Host A logs request Q at 10:00 UTC. App records Q at 15:31 India time. Host B records R at 10:00 UTC.",
+    "result": "Subtract 5 h 30 min. App Q follows host Q by one minute. Exclude R pending independent linkage.",
+    "trap": "Equal displayed times guarantee related events.",
+    "cue": "Normalize time, then join identity."
+  },
+  "D134": {
+    "idea": "Windows sign-in and process records provide complementary context.",
+    "why": "A successful logon event can carry a logon ID. Process creation data can connect that session to a program. Scope IDs to the host and boot period.",
+    "example": "Host H logon L7 at 08:00. H process report L7 at 08:01. Host J also has L7.",
+    "result": "Join the two H records only. Verify the program against expected duties and retain J separately.",
+    "trap": "A logon ID uniquely identifies a user across all machines.",
+    "cue": "Host plus session plus time."
+  },
+  "D135": {
+    "idea": "Linux authentication logs and service journals capture different stages.",
+    "why": "A sudo record can document an approved privileged action. A later service message can show the outcome. Compare with change authorization.",
+    "example": "At 11:00 operator Lee is approved to restart print. At 11:02 sudo records Lee. At 11:03 print is active.",
+    "result": "The sequence supports an approved restart. Confirm command context and check that no unrelated service was changed.",
+    "trap": "Any privileged event is unauthorized.",
+    "cue": "Approval, identity, service result."
+  },
+  "D136": {
+    "idea": "Grouping logs makes patterns visible while hiding detail.",
+    "why": "Filter to the right time range, count unique events per key and inspect outliers in the original records. A duplicated forwarder can inflate totals.",
+    "example": "Host A emits F1 twice and F2 once. Host B emits F3 once. Count failures by host.",
+    "result": "Deduplicate by host and event ID. A has two and B one. Preserve the duplicate observation for ingestion review.",
+    "trap": "Counting raw lines always gives event frequency.",
+    "cue": "Filter, group, verify originals."
+  },
+  "D137": {
+    "idea": "A threat hunt begins with a testable hypothesis.",
+    "why": "An indicator is an observable clue. A behavior is a pattern of actions. Define evidence that would contradict the hypothesis to limit confirmation bias.",
+    "example": "Hypothesis says every export happened after office hours. One verified export occurred Tuesday at noon during normal hours.",
+    "result": "The noon record refutes the universal claim. Narrow the question and compare an approved baseline.",
+    "trap": "Only supporting observations belong in hunt notes.",
+    "cue": "Write the disproof first."
+  },
+  "D138": {
+    "idea": "MITRE ATT&CK describes behavior at several levels.",
+    "why": "A tactic expresses purpose. A technique describes a method. Map only observed behavior and preserve uncertainty about motivation and actor.",
+    "example": "Narrative records automated collection of several documents in one workspace. No evidence shows transfer outside it.",
+    "result": "Collection is a candidate tactic. External transfer remains unsupported. Attach source records before choosing a specific technique.",
+    "trap": "A single tactic identifies the responsible actor.",
+    "cue": "Purpose, behavior, evidence."
+  },
+  "D139": {
+    "idea": "A hunt conclusion must account for ordinary explanations.",
+    "why": "Cross-check endpoint timing with schedules, service identities and independent records. Distinguish explained events from uncovered ones.",
+    "example": "Nightly archives run at 02:00 as Backup. An export at 02:02 uses Backup. Another at 16:00 uses Guest.",
+    "result": "The first matches the baseline. The second needs separate authorization evidence. Keep confidence provisional.",
+    "trap": "One known scheduled job explains all exports.",
+    "cue": "Explain each exception separately."
+  },
+  "D140": {
+    "idea": "Incident response coordinates technical and business recovery.",
+    "why": "Prepare contacts, detect and analyze impact, contain harm, recover safely and record lessons. Decisions can overlap as evidence changes.",
+    "example": "A classroom file share publishes restricted drafts. Read access can be disabled independently of other services.",
+    "result": "Preserve relevant records, restrict the exposed share promptly, notify the owner and verify corrected access before restoration.",
+    "trap": "Recovery means merely restarting the service.",
+    "cue": "Contain harm, verify recovery, learn."
+  },
+  "D141": {
+    "idea": "An escalation ticket should enable the next responder to act.",
+    "why": "State observed impact, confidence, affected service, owner, timestamps and the next decision. Urgency depends on service dependency.",
+    "example": "Ticket says critical and includes a graph. Admissions has stopped and no responder is assigned.",
+    "result": "Add outage start, impacted users, evidence location, named owner and next update time. Escalate through the service path.",
+    "trap": "Severity alone is an actionable handoff.",
+    "cue": "Who owns what by when?"
+  },
+  "D142": {
+    "idea": "Root cause requires more than the last event before failure.",
+    "why": "Compare configuration history, affected assets and recovery observations. Distinguish the trigger from the control weakness that let it matter.",
+    "example": "An update at noon affects A and B. Only A loses service. A alone has an expired dependency.",
+    "result": "The update is a possible trigger. Compare dependency checks and recovery on A before assigning cause. Explain why B differed.",
+    "trap": "The most recent event must be the root cause.",
+    "cue": "Compare affected and unaffected peers."
+  },
+  "D143": {
+    "idea": "Evidence handling protects integrity and traceability.",
+    "why": "Preserve the original, record a trusted digest, work on a verified copy and document every transfer with time and custodian.",
+    "example": "Copy X has the same digest label as original O. Transfer from Mina to Ali has no recorded time.",
+    "result": "Content comparison passes. Custody documentation is incomplete. Seek the contemporaneous transfer record without inventing a time.",
+    "trap": "Matching digests prove custody was continuous.",
+    "cue": "Integrity and custody need separate records."
+  },
+  "D144": {
+    "idea": "Filesystem metadata describes stored objects and their history.",
+    "why": "Creation, modification and access times describe different events. Copying or clock differences can change them. Deleted directory entries do not guarantee recoverable content.",
+    "example": "Original modified Monday. Copy created Wednesday retains Monday modification date.",
+    "result": "The copy can legitimately be newer than its content. Record both events and verify provenance before assigning authorship.",
+    "trap": "An older modification date proves a forged timestamp.",
+    "cue": "Name the timestamp's meaning."
+  },
+  "D145": {
+    "idea": "A forensic case links findings back to a specific data source.",
+    "why": "Autopsy organizes disk sources, ingest results, searches and timelines. A keyword hit is a lead whose location and context need inspection.",
+    "example": "A search finds receipt in a browser cache and an exported invoice in Documents.",
+    "result": "The invoice is stronger evidence of a saved file. Preserve its source path and metadata. Neither hit alone proves who opened it.",
+    "trap": "Every keyword hit demonstrates deliberate user action.",
+    "cue": "Hit, location, corroboration."
+  },
+  "D146": {
+    "idea": "Volatile memory captures a moment of running state.",
+    "why": "A disk image may preserve files while losing active processes, in-memory connections and temporary state. Acquisition time limits interpretation.",
+    "example": "Disk contains an editor binary. Memory at 12:00 lists editor process 44. No later snapshot exists.",
+    "result": "The snapshot supports execution at noon. The disk supports file presence. Neither establishes that process 44 ran all afternoon.",
+    "trap": "An installed executable proves it was running.",
+    "cue": "Disk records presence, memory samples state."
+  },
+  "D147": {
+    "idea": "Memory interpretation depends on compatible structures and symbols.",
+    "why": "Volatility plugins interpret captured structures using matching platform information. Missing symbols or partial captures can produce incomplete lists.",
+    "example": "Report warns of mismatched symbols and lists zero processes. A second approved report with matching symbols lists 24.",
+    "result": "Treat the first result as unreliable. Document the compatible report and its acquisition identity before interpreting 24.",
+    "trap": "An empty plugin result always means no activity.",
+    "cue": "Check symbols before counts."
+  },
+  "D148": {
+    "idea": "A process identifier can be reused over time.",
+    "why": "Correlate the host, process lifetime, network time and session before joining. Independent observations add confidence only when they describe the same instance.",
+    "example": "PID 8 ends at 10:05 and is reused at 11:00. A connection involving PID 8 occurs at 11:03.",
+    "result": "The second process fits the timestamp. Verify host and start time, then retain the first process as a separate instance.",
+    "trap": "A matching PID alone proves process identity.",
+    "cue": "Join within the lifetime."
+  },
+  "D149": {
+    "idea": "Program classification should follow observed behavior.",
+    "why": "File formats such as PE and ELF describe layout. A suspicious indicator or filename cannot establish a malicious family. Use prepared reports only.",
+    "example": "Synthetic PE report lists file creation in a temporary folder and no observed destructive action.",
+    "result": "Record the file creation. Leave intent and family unknown. Compare the behavior with approved installer activity.",
+    "trap": "A PE header proves a file is malware.",
+    "cue": "Describe behavior before classification."
+  },
+  "D150": {
+    "idea": "Static review studies a file without running it.",
+    "why": "Strings and imports suggest possible capabilities. A checksum identifies a particular byte sequence. Neither demonstrates which code executed.",
+    "example": "A harmless sample contains the word upload and a help screen describing offline use.",
+    "result": "The string is present. Transfer activity remains unobserved. Request corroborating behavior records before reporting network use.",
+    "trap": "A string proves its named action occurred.",
+    "cue": "Capability is a lead."
+  },
+  "D151": {
+    "idea": "A recorded sandbox run captures one controlled execution.",
+    "why": "Compare process, file and network records within the observation window. Missing telemetry limits negative conclusions and environment differences matter.",
+    "example": "Run lasts 60 seconds. A file appears at second 9. Network recording starts at second 30.",
+    "result": "The file change is observed. The first half lacks network coverage. Restrict any no-traffic statement to the final 30 seconds.",
+    "trap": "A quiet final interval proves the entire run was quiet.",
+    "cue": "State what was watched and when."
+  },
+  "D152": {
+    "idea": "A decompiler approximates higher-level logic from compiled instructions.",
+    "why": "Ghidra can show functions and control flow. Variable names and original source structure may be lost. Compare harmless examples using several inputs.",
+    "example": "Source doubles a ticket count and adds one. Pseudocode returns x+x+1. Try 0 and 3.",
+    "result": "Both expressions give 1 then 7. These cases support equivalence for those inputs while original names remain unknown.",
+    "trap": "Decompilation perfectly recovers original comments and names.",
+    "cue": "Compare behavior, qualify reconstruction."
+  },
+  "D153": {
+    "idea": "Pattern rules identify matching data without proving intent.",
+    "why": "YARA combines text patterns with conditions. Test labelled positive and negative samples to measure false matches before relying on a rule.",
+    "example": "Rule requires both CLASS and BLUE. A contains both, B only CLASS, C both in a harmless poem. Only A is a target.",
+    "result": "A and C match. C is a false positive. Add a meaningful distinguishing condition and retest all three.",
+    "trap": "Every pattern match proves harmful content.",
+    "cue": "Test the harmless lookalike."
+  },
+  "D154": {
+    "idea": "Legal review begins with authority, purpose and the relevant date.",
+    "why": "India's Information Technology Act 2000, Bharatiya Nyaya Sanhita 2023 and Digital Personal Data Protection Act 2023 address different issues. Read the 2025 Rules with commencement notifications. Publication and operation can differ. This is educational material only.",
+    "example": "A class receives written permission for fictional records. A real customer export is offered instead. The reviewer cites only a publication date.",
+    "result": "Decline the substitution. Record the scope, minimize data and verify the applicable provision and commencement date from official publications with qualified advice.",
+    "trap": "Publication proves every provision applies immediately.",
+    "cue": "Authority, provision, effective date."
+  },
+  "D155": {
+    "idea": "A forensic handoff distinguishes established facts from unresolved questions.",
+    "why": "Combine timeline, custody, analysis limits and authority. Escalate uncertain legal decisions without expanding evidence collection independently.",
+    "example": "Report names a program family from one string. Digest matches but a transfer is undocumented. Scope covers only a synthetic trace.",
+    "result": "Retain the string as an observation. Withdraw the family claim, flag custody and keep the review within the trace. Assign follow-up.",
+    "trap": "A matching digest resolves all deficiencies in the case.",
+    "cue": "Evidence, limits, accountable handoff."
+  }
+}

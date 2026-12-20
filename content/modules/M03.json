@@ -1,0 +1,202 @@
+{
+  "D046": {
+    "idea": "An identity claim starts a sequence of access decisions.",
+    "why": "Identification names the subject. Authentication checks proof. Authorization decides the action. Accounting records the outcome.",
+    "example": "Sam identifies as clerk, presents a passkey, requests payroll and receives a logged denial.",
+    "result": "Authentication succeeded. Authorization denied payroll. The log supplies accountability.",
+    "trap": "Successful sign-in grants every application action.",
+    "cue": "Name, prove, permit, record."
+  },
+  "D047": {
+    "idea": "Independent factors protect different parts of sign-in.",
+    "why": "A passkey can bind proof to the intended site. Two knowledge questions still rely on one factor type. Protect recovery as carefully as sign-in.",
+    "example": "Plan A requires a password and PIN. Plan B requires a device-bound key with local user verification.",
+    "result": "A repeats knowledge. B combines possession with local verification and site binding when properly configured.",
+    "trap": "Two prompts always mean two independent factors.",
+    "cue": "Count factor types."
+  },
+  "D048": {
+    "idea": "Access models translate duties into permissions.",
+    "why": "Role-based access control groups permissions by job. Attribute-based rules also consider facts such as department, owner or time. Explicit restrictions can narrow broad roles.",
+    "example": "A reviewer may approve expenses except their own. Lee is a reviewer and submitted claim 7.",
+    "result": "The role permits approval generally. The ownership condition blocks Lee on claim 7. Use a different reviewer.",
+    "trap": "A role grant always overrides separation of duties.",
+    "cue": "Role then context."
+  },
+  "D049": {
+    "idea": "Password verifiers should be costly to compute and unique per record.",
+    "why": "A supported password hashing library manages a fresh random salt and work settings. Salts need not be secret. Store the algorithm and parameters for upgrades.",
+    "example": "Design A stores a fast shared digest. B uses a maintained Argon2id library with per-record salts and reviewed costs.",
+    "result": "Choose B. Check the salt policy and versioned parameters, then document a future upgrade path.",
+    "trap": "Encrypting recoverable passwords is required for routine sign-in.",
+    "cue": "Dedicated library, unique salt, reviewed cost."
+  },
+  "D050": {
+    "idea": "A copied password database changes the defensive problem.",
+    "why": "Online throttling controls requests reaching the service. It cannot protect an already copied verifier. Restrict backup access and plan incident response before an exposure.",
+    "example": "An old backup is readable by every contractor. The live service has strict request limits.",
+    "result": "Remove the excess backup grant, preserve access records and assess exposure. Live limits do not cover stored copies.",
+    "trap": "A sign-in rate limit protects a leaked backup.",
+    "cue": "Protect stored copies separately."
+  },
+  "D051": {
+    "idea": "A sign-in guard needs observable enforcement and recovery.",
+    "why": "Rate limiting slows repeated failures. Recovery and alerts should let legitimate users regain access while preserving an audit trail.",
+    "example": "Training policy pauses after three failures in a minute. Events at seconds 4, 9, 17 fail. At 20 the service records paused.",
+    "result": "All three failures fall inside the window. The pause at 20 matches policy. Check a later successful recovery before closing.",
+    "trap": "A paused event alone proves a compromise.",
+    "cue": "Window, threshold, response."
+  },
+  "D052": {
+    "idea": "An intermediary sits between two communicating parties.",
+    "why": "A protected connection depends on validating who is at the other end. A warning means the client could not establish the expected trust relationship.",
+    "example": "A managed laptop receives an unrecognized issuer warning for the school portal after a network change.",
+    "result": "Stop the connection. Compare the documented trust policy with the issuer and have support verify the change.",
+    "trap": "Encryption alone proves the remote party is authentic.",
+    "cue": "Verify the peer before exchanging data."
+  },
+  "D053": {
+    "idea": "Unexpected local address mappings merit investigation.",
+    "why": "ARP links a network address to a hardware address on a local link. Legitimate failover can also change that association.",
+    "example": "Gateway mapping changes from label G1 to G2 at 14:00. Maintenance log records a standby takeover at 13:59.",
+    "result": "The change aligns with maintenance. Check G2 against the approved standby list before deciding confidence.",
+    "trap": "Every gateway change proves hostile interference.",
+    "cue": "Mapping plus change record."
+  },
+  "D054": {
+    "idea": "Layered controls reduce the effect of a misleading local network.",
+    "why": "Segmentation limits which devices share a link. Switch protections constrain address claims. Certificate checks independently protect server identity.",
+    "example": "Guests share an office segment. A policy proposal adds separate guest routing but tells staff to ignore certificate errors.",
+    "result": "Keep guest separation and restore certificate enforcement. Retest the guest boundary and a known name mismatch separately.",
+    "trap": "Segmentation removes the need for certificate validation.",
+    "cue": "Protect both link and endpoint."
+  },
+  "D055": {
+    "idea": "An advisory becomes actionable when its prerequisites match evidence.",
+    "why": "Approval limits which records may be reviewed. Use a component list and dated configuration to measure confidence without interacting with systems.",
+    "example": "Toy bulletin covers Garden 4 with sync enabled. Build sheet says Garden 4. Settings explicitly disable sync.",
+    "result": "One required condition is contradicted. Record the exception and recheck if sync is enabled later.",
+    "trap": "Product name alone confirms the bulletin applies.",
+    "cue": "Match all prerequisites."
+  },
+  "D056": {
+    "idea": "Validation frameworks can alter state, so governance matters.",
+    "why": "A written procedure must bound authority, operator, evidence, stop criteria and recovery. Classroom review can evaluate these controls from paper alone.",
+    "example": "Plan A names a framework and operator. Plan B also lists owner approval, synthetic fixtures, rollback owner and stop time.",
+    "result": "Select B for review. Confirm the recovery observation and reject any undocumented expansion of scope.",
+    "trap": "A familiar tool name supplies authorization.",
+    "cue": "Permission before procedure."
+  },
+  "D057": {
+    "idea": "A validation report separates observation from interpretation.",
+    "why": "An observed result can contradict the expected policy without demonstrating the full business impact. Keep speculation labelled and bounded.",
+    "example": "Fixture expects guest denied. Recorded result says guest allowed a sample title. Summary claims all documents were downloaded.",
+    "result": "The title exposure is demonstrated. Document contents and download volume remain unknown. Correct the finding and request evidence.",
+    "trap": "One displayed title proves all records were copied.",
+    "cue": "Quote the observation, qualify the impact."
+  },
+  "D058": {
+    "idea": "Assurance combines repair with a regression check.",
+    "why": "A patch changes software while restrictions change reachability. Check both the original condition and an expected user action after recovery.",
+    "example": "Issue required obsolete component V1. New inventory shows V2, guest blocked and editor save succeeds.",
+    "result": "Version and both role checks support closure for this fixture. Retain timestamps and identify any unchecked environments.",
+    "trap": "An update label proves every dependency recovered.",
+    "cue": "Version, restriction, service health."
+  },
+  "D059": {
+    "idea": "A Linux baseline limits accounts, services and privileged operations.",
+    "why": "Compare active services with the machine role. Review file ownership and delegated administration separately because an inactive account can leave writable files.",
+    "example": "Print host policy allows printing and logging. Service list also includes an unused media service owned by a retired account.",
+    "result": "Flag the extra service and owner. Plan removal, then verify printing and logging still operate.",
+    "trap": "Disabling a former account removes all its files and services.",
+    "cue": "Role before service."
+  },
+  "D060": {
+    "idea": "Windows access depends on the current identity and applicable permissions.",
+    "why": "Group grants affect file access. User Account Control separates ordinary work from elevation. Endpoint protection and event records supply different evidence.",
+    "example": "User Jo belongs to Readers. Budget grants Readers read and Finance modify. Jo has no other grants.",
+    "result": "Jo can read but cannot modify. Record the applicable group and verify a permitted Finance edit separately.",
+    "trap": "An antivirus status determines file permissions.",
+    "cue": "Identity, group, effective access."
+  },
+  "D061": {
+    "idea": "A privilege boundary fails when ordinary writers control privileged inputs.",
+    "why": "Review service identities and who can change trusted configuration. Restrict writers while retaining required read access for the service.",
+    "example": "A system service reads a configuration owned by Admin. Everyone can edit it, yet only Operators need changes.",
+    "result": "Keep owner control, narrow writers to Operators and verify the service still reads the file.",
+    "trap": "Ownership alone stops all other accounts from editing.",
+    "cue": "Review writers as well as owners."
+  },
+  "D062": {
+    "idea": "Active Directory organises identities and policies centrally.",
+    "why": "A domain controller serves directory and authentication functions. Organizational units group objects for management. Security groups grant resource access. A forest can contain multiple domains.",
+    "example": "North domain has a Sales unit and QuoteReaders group. Tara moves to Sales but lacks the group.",
+    "result": "The move can change applied policy. It does not automatically grant the quote share. Review the required group separately.",
+    "trap": "An organizational unit is automatically a permission group.",
+    "cue": "Units manage, groups grant."
+  },
+  "D063": {
+    "idea": "Directory lookup and ticket authentication answer different questions.",
+    "why": "Lightweight Directory Access Protocol reads directory information. Kerberos uses a trusted ticket service to issue proof for a specific service. Resource authorization still applies.",
+    "example": "A directory returns Dev's department. A service ticket names Print. Dev requests Finance access.",
+    "result": "The department describes Dev. The ticket is for Print and cannot authorize a different service. Finance needs its own policy decision.",
+    "trap": "A directory lookup issues universal access.",
+    "cue": "Lookup describes, ticket targets."
+  },
+  "D064": {
+    "idea": "Legacy authentication often survives through old dependencies.",
+    "why": "NT LAN Manager (NTLM) events can reveal compatibility needs. Inventory affected service accounts and owners before moving to a supported stronger design.",
+    "example": "Twenty Kerberos records belong to modern clients. Four NTLM records all name OldPrint.",
+    "result": "Group by service. Prioritize OldPrint for owner review, compatibility testing and a staged change.",
+    "trap": "Most events using Kerberos proves legacy use is gone.",
+    "cue": "Group exceptions by dependency."
+  },
+  "D065": {
+    "idea": "Delegation can grant permissions indirectly.",
+    "why": "Expand nested group membership before comparing effective rights with job duties. A direct user list alone can hide inherited grants.",
+    "example": "Noor belongs to Help. Help belongs to Editors. Editors can change Payroll. Help should only reset printers.",
+    "result": "Trace Noor through Help to Editors. Remove the inappropriate relationship after owner approval and retain printer duties.",
+    "trap": "No direct Payroll assignment means no effective Payroll right.",
+    "cue": "Trace each inherited grant."
+  },
+  "D066": {
+    "idea": "An access graph shows objects as nodes and relationships as edges.",
+    "why": "A membership edge differs from a permission edge. Direction and snapshot age determine which conclusions are justified by a classroom graph.",
+    "example": "Asha → member of Analysts → may read Cases. Ravi → member of Visitors. Only investigators should read Cases.",
+    "result": "Review whether Analysts are investigators. The graph shows a read relationship for Asha and none for Ravi in this snapshot.",
+    "trap": "Every graph edge gives administrative control.",
+    "cue": "Read the verb on each arrow."
+  },
+  "D067": {
+    "idea": "Removing one relationship may leave a second grant.",
+    "why": "Compare effective access before and after changes using every documented membership path. Include positive tests for legitimate work.",
+    "example": "Before, Jo has Editor directly and through Temp. After, the direct grant disappears but Temp remains.",
+    "result": "Jo retains Editor through Temp. Correct that relationship if unauthorized and retest ordinary reading.",
+    "trap": "Deleting the direct assignment completes remediation.",
+    "cue": "Count remaining paths."
+  },
+  "D068": {
+    "idea": "Identity and access management follows people through job changes.",
+    "why": "Single sign-on centralizes sign-in while each service still enforces local authorization. Federation transfers trusted identity statements. Lifecycle reviews must remove obsolete entitlements.",
+    "example": "A mover changes from Billing to Support. The central title changes but local invoice approval remains.",
+    "result": "Remove Billing approval, grant approved Support access and check existing sessions and local accounts.",
+    "trap": "A title change revokes every application permission.",
+    "cue": "Join, move, leave, verify."
+  },
+  "D069": {
+    "idea": "Emergency access needs a narrow purpose and independent oversight.",
+    "why": "Strong authentication, time-bound approvals and alerts protect exceptional privileges. Owners must test recovery as well as ordinary restrictions.",
+    "example": "A break-glass role expires at noon. Its usage is logged but a 12:15 review still lists the role active.",
+    "result": "Record the expiry failure. Assign an owner to revoke it, check later access and verify emergency recovery remains possible.",
+    "trap": "An audit log enforces automatic expiry.",
+    "cue": "Approve, expire, review."
+  },
+  "D070": {
+    "idea": "Identity assurance tests allowed and denied paths together.",
+    "why": "Combine sign-in proof, group inheritance, endpoint permissions and dated events. Document which control actually made the decision.",
+    "example": "A former employee is disabled centrally at 09:00. A local application session accesses HR at 09:20. Offboarding requires immediate removal.",
+    "result": "Central disablement passed but session invalidation failed the stated requirement. Request revocation and compare a former-user denial with a current-user success.",
+    "trap": "A disabled central account proves offboarding is complete.",
+    "cue": "Trace the final resource decision."
+  }
+}

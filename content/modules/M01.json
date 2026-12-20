@@ -1,0 +1,202 @@
+{
+  "D001": {
+    "idea": "A file is stored data. A process is a running program that can change it.",
+    "why": "The central processing unit (CPU) runs instructions using temporary random access memory (RAM). Saving sends changes to persistent storage. Confidentiality protects secrets, integrity protects correctness and availability keeps resources usable.",
+    "example": "Keyboard → editor in RAM → grades.csv on disk. A reader sees private grades. Later a mark changes without approval and a power cut stops access.",
+    "result": "Reading exposes confidentiality. The edit harms integrity. The outage harms availability even if the disk survives.",
+    "trap": "A backup alone prevents private grades being read.",
+    "cue": "Who can see, change or reach the data?"
+  },
+  "D002": {
+    "idea": "An operating system shares the machine between programs.",
+    "why": "A user process requests protected work through a system call. The kernel checks its identity and permissions. Background services can run even when a window closes.",
+    "example": "Task Manager shows editor 52 and print service 41. Linux list shows PID 52 exited, PID 41 running.",
+    "result": "Match process identifiers first. Closing the editor removed 52 while the independent print service survived.",
+    "trap": "Closing a window stops every background service.",
+    "cue": "A window is a view. A process does work."
+  },
+  "D003": {
+    "idea": "A hypervisor presents virtual hardware to a guest operating system.",
+    "why": "A virtual disk holds guest files. A snapshot can restore an earlier state but depends on its storage. Network address translation may still permit outbound connections.",
+    "example": "Guest A uses an internal switch with no uplink. B uses NAT. Both have a clean snapshot. Which can exchange lab data without a household route?",
+    "result": "Choose A and a second guest on its internal switch. Verify no uplink, then restore both snapshots after the exercise.",
+    "trap": "NAT guarantees complete isolation.",
+    "cue": "Draw every route out before trusting isolation."
+  },
+  "D004": {
+    "idea": "A path tells the shell where to find an object.",
+    "why": "An absolute path starts at root. A relative path begins in your working directory. A dot stays put and two dots climb one level. Redirection sends output to a file and may replace it.",
+    "example": "Working directory /home/learner/lab. Resolve ../notes/day4.txt then compare with /notes/day4.txt.",
+    "result": "Climb to /home/learner, then enter notes. The result is /home/learner/notes/day4.txt. The second path starts at root.",
+    "trap": "A leading slash means the current directory.",
+    "cue": "Anchor, climb, descend."
+  },
+  "D005": {
+    "idea": "Linux chooses file permissions by identity.",
+    "why": "Check owner first, then matching group, then others. Read, write and execute carry values 4, 2 and 1. A directory also needs search permission for traversal.",
+    "example": "report is owned by Mina, group blue, mode 640. Ravi belongs to blue and can traverse the folder.",
+    "result": "Split 640 into 6 = read plus write, 4 = read and 0 = nothing. Ravi may read the existing file but cannot edit it.",
+    "trap": "Group membership always grants the owner's rights.",
+    "cue": "Choose the class before adding bits."
+  },
+  "D006": {
+    "idea": "A shell pipeline passes the output of one program into another.",
+    "why": "A loop repeats a task. Quoting a variable keeps spaces inside one value. A filter can select rows before counting. Record script changes separately from generated data.",
+    "example": "Inventory lines are ok printer, down laptop, ok desk. Select lines beginning with ok and count them.",
+    "result": "The first and third lines survive. The count is two devices, assuming each line names a different one.",
+    "trap": "Counting lines always counts distinct devices.",
+    "cue": "Filter, deduplicate, count."
+  },
+  "D007": {
+    "idea": "A local area network joins nearby devices. A router connects different networks.",
+    "why": "An Ethernet switch learns hardware addresses from incoming frames. A hub repeats traffic. A wide area connection can link sites while an intranet remains private.",
+    "example": "Laptop and printer share switch S. Branch payroll sits behind router R. Draw both routes.",
+    "result": "Printing stays on S once learned. Payroll crosses S then R because its network differs.",
+    "trap": "Every local exchange needs an internet connection.",
+    "cue": "Switch locally, route between networks."
+  },
+  "D008": {
+    "idea": "The Open Systems Interconnection model separates communication into seven jobs.",
+    "why": "Application, presentation and session describe the conversation. Transport carries it, network routes packets, data link wraps frames and physical carries signals. Real protocols can span layers.",
+    "example": "A page request rides in a TCP segment, then an IP packet, then an Ethernet frame. Which wrapper changes at a router?",
+    "result": "Remove the incoming frame, consult the packet destination and build a new frame for the next link.",
+    "trap": "The same Ethernet frame crosses every router unchanged.",
+    "cue": "Signal, frame, packet, segment, conversation."
+  },
+  "D009": {
+    "idea": "The Internet protocol suite groups work into application, transport, internet and link layers.",
+    "why": "A socket identifies a communication endpoint. A server listens on a known port while clients usually receive temporary ports. A connection uses both endpoints.",
+    "example": "Client 192.0.2.6 port 51000 contacts 192.0.2.8 port 443. Another client uses 51001 on the same host.",
+    "result": "Keep the server pair constant. The changed client port distinguishes the second TCP conversation.",
+    "trap": "A server port identifies one unique conversation.",
+    "cue": "Record both addresses and both ports."
+  },
+  "D010": {
+    "idea": "Internet Protocol version 4 writes a 32-bit address as four eight-bit octets.",
+    "why": "Each bit has two states. Eight choices give 2⁸ = 256 patterns numbered 0 to 255. From left to right the weights are 128, 64, 32, 16, 8, 4, 2, 1. A prefix tells which leading bits name the network.",
+    "example": "192.0.2.141 is a documentation address. Convert its last octet by subtracting the largest weight that still fits.",
+    "result": "141 − 128 = 13. Skip 64, 32 and 16. Take 8, leaving 5, then 4, leaving 1. Skip 2 and take 1. So 141 = 128 + 8 + 4 + 1 = 10001101. This is one octet of 192.0.2.141.",
+    "trap": "141 by itself represents the entire 32-bit address.",
+    "cue": "Four groups of eight. Tomorrow the prefix divides network from host."
+  },
+  "D011": {
+    "idea": "A prefix fixes the leading bits shared by a subnet.",
+    "why": "Classless inter-domain routing (CIDR) leaves 32 minus the prefix length for hosts. On ordinary broadcast subnets reserve the first and last addresses. Allocate larger blocks first to avoid fragmentation.",
+    "example": "Place 192.0.2.141/26 into a block and find its usable hosts.",
+    "result": "Six free bits give 64 addresses. Starts are 0, 64, 128 and 192. The host lies in .128–.191 so .129–.190 are usable. The mask is 255.255.255.192.",
+    "trap": "A /26 network always starts at .0.",
+    "cue": "Find the block, then trim both ends."
+  },
+  "D012": {
+    "idea": "IPv6 writes 128 bits as eight groups of hexadecimal digits.",
+    "why": "Every digit represents four bits. Drop leading zeroes and compress the longest run of at least two zero groups once. A link-local address has local link scope.",
+    "example": "Expand 2001:db8::a:1 and compare its scope with fe80::1.",
+    "result": "Four groups are visible so insert four zero groups. The first prefix is for documentation. The second is link-local.",
+    "trap": "Two separate runs can both be written as double colons.",
+    "cue": "Count back to eight groups."
+  },
+  "D013": {
+    "idea": "Transmission Control Protocol (TCP) delivers an ordered stream. User Datagram Protocol (UDP) carries individual datagrams.",
+    "why": "TCP exchanges initial sequence numbers and acknowledges the next expected byte. UDP leaves recovery to the application, which can be useful for time-sensitive media.",
+    "example": "A sends SYN sequence 20. B replies SYN-ACK sequence 80, acknowledgement 21. Predict the last acknowledgement.",
+    "result": "The SYN consumes one number on each side. A acknowledges 81. When A sends 10 bytes starting at 21, B next expects 31.",
+    "trap": "UDP guarantees automatic retransmission.",
+    "cue": "An acknowledgement names what comes next."
+  },
+  "D014": {
+    "idea": "Address Resolution Protocol (ARP) finds a local hardware address. Internet Control Message Protocol (ICMP) communicates network information.",
+    "why": "A host resolves the next hop before sending a frame. Echo replies can indicate reachability but policy may suppress them.",
+    "example": "Saved trace shows gateway ARP reply at 10 ms, echo request at 14 ms and no echo reply.",
+    "result": "The local mapping succeeded. Echo is inconclusive. Check the gateway policy and capture window before declaring an outage.",
+    "trap": "Missing echo proves the host is off.",
+    "cue": "Distinguish address resolution from reachability."
+  },
+  "D015": {
+    "idea": "Domain Name System (DNS) maps names to records. Dynamic Host Configuration Protocol (DHCP) leases network settings.",
+    "why": "A resolver may reuse answers until their time to live expires. A new DHCP client typically discovers servers, receives an offer, requests a lease and receives acknowledgement.",
+    "example": "Lease gives resolver R. At 10:00 R caches a name for 120 seconds. A second lookup arrives at 10:01.",
+    "result": "Only 60 seconds elapsed so R can reuse the answer. At 10:03 it needs fresh information under ordinary caching.",
+    "trap": "A DHCP lease fixes the lifetime of all DNS records.",
+    "cue": "Lease settings, resolve names."
+  },
+  "D016": {
+    "idea": "A virtual local area network (VLAN) divides a switch into broadcast domains.",
+    "why": "An access port normally carries one VLAN. A trunk can carry multiple labelled VLANs. Crossing between them requires routing and a suitable policy.",
+    "example": "Ports 1 and 2 belong to VLAN 10. Port 3 belongs to VLAN 20. Port 4 trunks both. A broadcast enters port 1.",
+    "result": "Forward within VLAN 10 to port 2 and the eligible trunk. Port 3 stays quiet.",
+    "trap": "Every port on a physical switch hears each broadcast.",
+    "cue": "Follow the tag across the trunk."
+  },
+  "D017": {
+    "idea": "A routing table maps destination prefixes to next hops.",
+    "why": "Among applicable routes, the longest matching prefix wins. Static entries are configured directly while routing protocols can update paths. A default route covers unmatched destinations.",
+    "example": "Routes 0/0 → A, 192.0.2.0/24 → B and 192.0.2.128/25 → C. Send to 192.0.2.141.",
+    "result": "All three match. The /25 fixes the most bits, so choose C. A destination ending in .10 would use B.",
+    "trap": "The default route takes precedence over specific routes.",
+    "cue": "Longest match first."
+  },
+  "D018": {
+    "idea": "Network address translation rewrites address information at a boundary.",
+    "why": "Port translation can give two private flows one outside address using different ports. The return mapping is stateful. Separate policy decides which connections are allowed.",
+    "example": "Flow A maps to outside port 41001, B to 41002. A reply reaches 41002.",
+    "result": "Look up the return tuple, select B and restore its inside destination. When state expires that mapping is unavailable.",
+    "trap": "Address translation alone defines a complete firewall policy.",
+    "cue": "Translation changes labels. Policy grants access."
+  },
+  "D019": {
+    "idea": "Hypertext Transfer Protocol (HTTP) describes requests and responses.",
+    "why": "A method expresses intent, headers carry metadata and the status describes the outcome. A successful transport connection can still carry an application error.",
+    "example": "GET /lesson returns 200 and text/html. GET /cover returns 404. Explain the missing picture.",
+    "result": "Both requests reached a responding server. The page was served while the cover resource was unavailable at that path.",
+    "trap": "A missing picture means the whole connection failed.",
+    "cue": "One page may involve many requests."
+  },
+  "D020": {
+    "idea": "Transport Layer Security (TLS) protects data in transit for HTTPS.",
+    "why": "The client checks the certificate chain, time and requested host before trusting a server. Negotiated keys protect the connection. Endpoints can still see plaintext.",
+    "example": "Requested host school.example. The trusted certificate covers library.example only and is current.",
+    "result": "The chain and dates pass but the name fails. Stop and have the operator correct the certificate or route.",
+    "trap": "A trusted issuer makes any host name acceptable.",
+    "cue": "Chain, clock, correct name."
+  },
+  "D021": {
+    "idea": "A packet capture records traffic visible at one observation point.",
+    "why": "A display filter hides unrelated frames without changing the saved file. Protocol totals can overlap because a single frame carries several layers.",
+    "example": "Capture contains two DNS frames and three TCP frames. A display filter selects TCP.",
+    "result": "Three appear in view. Clear the filter to recover all five. Count unique frame numbers before reporting totals.",
+    "trap": "A display filter deletes the excluded frames.",
+    "cue": "Separate saved traffic from displayed traffic."
+  },
+  "D022": {
+    "idea": "Encryption keeps data private. A digest helps compare content. A signature can authenticate its origin.",
+    "why": "Symmetric encryption uses shared secret material. Public key systems separate public and private roles. A message authentication code uses a shared key while signatures support public verification.",
+    "example": "A trusted signed manifest labels the expected digest A7. The received file has label B4. These are abbreviated classroom labels.",
+    "result": "Authenticate the manifest first. The labels differ so quarantine the copy and obtain a trusted replacement.",
+    "trap": "A matching digest from an untrusted source proves the publisher.",
+    "cue": "First trust the reference, then compare."
+  },
+  "D023": {
+    "idea": "Public key infrastructure binds names to public keys through certificates.",
+    "why": "A certificate authority signs a leaf or intermediate certificate. A client builds a path to a configured trust anchor and checks validity, usage and identity.",
+    "example": "Leaf valid through May, intermediate expired in March, root trusted. The clock reads April.",
+    "result": "The leaf date passes. The intermediate fails, so the path cannot be accepted. Renew the affected chain and verify again.",
+    "trap": "Checking only the leaf date validates the whole chain.",
+    "cue": "Walk the entire chain."
+  },
+  "D024": {
+    "idea": "Foundation projects should tell one consistent story across independent artifacts.",
+    "why": "A diagram states intent. A capture shows observations. An integrity record helps establish which saved file was analysed.",
+    "example": "Diagram assigns printer .20 to VLAN 10. Trace lists .20 in VLAN 20. Manifest matches the trace.",
+    "result": "The digest supports the file comparison but cannot resolve the design mismatch. Reconcile the timestamp and assignment with the owner.",
+    "trap": "A valid digest proves the diagram is correct.",
+    "cue": "Design, observation, provenance."
+  },
+  "D025": {
+    "idea": "A network assessment combines arithmetic with evidence and trust checks.",
+    "why": "Separate local delivery, routed paths and application trust. State which record justifies each decision and mark any missing evidence.",
+    "example": "Work unaided. Hosts .62 and .65 use 192.0.2.0/26 sized blocks. A TLS response has a name mismatch. Can the exchange be trusted?",
+    "result": "The /26 boundary is .64 so the hosts need routing. A response suggests a path exists. Reject the mismatched identity and request corrected evidence.",
+    "trap": "Receiving a reply proves both local membership and identity.",
+    "cue": "Block, route, verify."
+  }
+}

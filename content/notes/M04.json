@@ -1,0 +1,720 @@
+{
+  "D071": {
+    "lead": "A web application is a conversation between programs. The browser turns a user’s actions into requests. A server receives them and returns a representation of the result. Larger applications divide that work among several services.",
+    "types": [
+      [
+        "Browser and network",
+        "The browser parses the address into scheme, host, port and path. DNS helps locate the service. HTTPS protects the exchange. The browser requests the page and often retrieves styles, images and data separately."
+      ],
+      [
+        "Gateway and application",
+        "A gateway can terminate a connection, route a request or enforce shared policy. The application understands business rules such as who owns an invoice. An application programming interface (API) defines how programs request those operations."
+      ],
+      [
+        "Data layer",
+        "A database stores structured records. A cache holds reusable results temporarily. A message queue can hand a longer task to a worker. Each service should receive only the permissions and information it needs."
+      ]
+    ],
+    "detail": "The browser is controlled by its user. A button’s visibility can guide the person, but a trusted service must independently authorize the requested operation."
+  },
+  "D072": {
+    "lead": "A page combines structure, appearance and behavior. Browsers turn a text document into a tree called the Document Object Model (DOM). A paragraph is one node in that tree, and a form can contain several child nodes for its fields.",
+    "types": [
+      [
+        "HTML",
+        "HyperText Markup Language names the meaning of content. Headings express structure, labels associate names with fields and buttons represent actions. Meaningful markup also helps people navigating with a keyboard or screen reader."
+      ],
+      [
+        "CSS",
+        "Cascading Style Sheets control layout, color, spacing and responsive behavior. Hiding something with a style changes its presentation. Data already sent to the browser can remain present in the document."
+      ],
+      [
+        "JavaScript",
+        "Scripts respond to events, request data and update the DOM. Browser-side validation can give quick feedback. The receiving service must validate and authorize the operation independently."
+      ]
+    ],
+    "detail": "An origin combines scheme, host and port. Browsers restrict many forms of cross-origin reading. Developer tools can show the structure and requests of a classroom page so that you can distinguish display behavior from data supplied by the server."
+  },
+  "D073": {
+    "lead": "An HTTP exchange has control information, optional headers and sometimes a body. Reading these separately helps distinguish a missing resource from an expired session, a cache issue or a server problem.",
+    "types": [
+      [
+        "Status codes",
+        "201 indicates creation. 204 indicates success with no response content. 400 signals an invalid request. 401 concerns missing or invalid authentication. 403 means the server refuses the operation. 404 means the resource was not found or its existence is not disclosed. 500 indicates a server error."
+      ],
+      [
+        "Content negotiation",
+        "Accept describes formats the client can handle. Content-Type describes the actual representation. Content-Encoding can describe compression. Character encoding determines how bytes become text. Compression and encoding provide no access control."
+      ],
+      [
+        "Caching",
+        "Cache-Control can limit where a response may be stored and when it must be checked again. An ETag identifies a representation for validation. A 304 response allows reuse of a suitable stored copy. Personal content needs a deliberate private caching policy."
+      ]
+    ],
+    "detail": "A safe method requests no state change. An idempotent method has the same intended effect if repeated. For example, repeating a replacement can leave the same final state even when each request produces a separate log record."
+  },
+  "D074": {
+    "lead": "HTTP requests are separate messages. To recognize a returning user, a server may issue a session identifier in a Set-Cookie response header. The browser stores the cookie and sends it with matching later requests. Possession of the identifier can represent authority, so it is sensitive.",
+    "types": [
+      [
+        "Session and persistent cookies",
+        "A cookie with an expiry can survive browser restarts. A session cookie usually follows the browser session, though session restoration can affect that behavior. The server must enforce its own validity period."
+      ],
+      [
+        "Secure and HttpOnly",
+        "Secure restricts transmission to protected connections in normal web use. HttpOnly limits access from page scripts. Neither attribute verifies that the user intended a particular action."
+      ],
+      [
+        "SameSite",
+        "Strict limits cross-site sending most strongly. Lax permits some top-level navigations. None permits cross-site use and requires Secure in modern browsers. Site and origin are different concepts, so explicit application checks still matter."
+      ]
+    ],
+    "detail": "A safe session design changes the identifier after sign-in or privilege changes, limits idle and absolute lifetime, and revokes the session on logout. A request-specific anti-forgery token is a separate proof for sensitive actions."
+  },
+  "D075": {
+    "lead": "A web proxy is an intermediary between a client and a service. A classroom record from a tool such as Burp Suite can show the request, the corresponding reply and the order of interactions. The same history can contain private identifiers, so these notes use fictional examples.",
+    "types": [
+      [
+        "Forward and reverse",
+        "A forward proxy acts on behalf of clients. A reverse proxy sits in front of services and directs incoming requests. Both can change what an observer sees. Document which side of the intermediary supplied the record."
+      ],
+      [
+        "History view",
+        "Read the method, path, time, status and content type as a linked pair. A missing reply leaves the final server decision uncertain. A redirect can produce a second request and a different response."
+      ],
+      [
+        "Privacy",
+        "Keep a minimal example with invented values. Remove cookies, authorization values, personal records and private host details. An image of a request can contain the same sensitive data as the raw text."
+      ]
+    ]
+  },
+  "D076": {
+    "lead": "Two responses can have the same status and different security outcomes. Imagine a fictional receipt response that includes a total and another that also includes a private address. The difference that matters is the data the role is allowed to see.",
+    "types": [
+      [
+        "Comparable conditions",
+        "Record the same release, action and object class. Change only the role or ownership condition being studied. A comparison across different builds can mix policy changes with unrelated application changes."
+      ],
+      [
+        "What to compare",
+        "Separate the status, relevant headers, returned fields and recorded state change. A changing timestamp can be normal. An unauthorized field or completed action deserves attention even when the page looks unchanged."
+      ],
+      [
+        "Repeatability",
+        "A tool feature such as Repeater is intended to support controlled comparisons. Here the supplied records already contain the observations. Write the expected result beside each record and identify any missing control case."
+      ]
+    ]
+  },
+  "D077": {
+    "lead": "A web assessment is a structured comparison between requirements and observed behavior. A useful question is narrow enough to answer with evidence, such as whether a reviewer can see a summary without receiving confidential detail.",
+    "types": [
+      [
+        "Scope and roles",
+        "Describe the approved version, permitted evidence, fictional accounts and actions. Model anonymous, ordinary, privileged and service identities separately. State exclusions such as third-party services."
+      ],
+      [
+        "Control groups",
+        "Input handling checks type and range. Authentication establishes identity. Authorization limits operations. Output handling protects the recipient. Session management limits how long an identity remains active."
+      ],
+      [
+        "Evidence quality",
+        "A saved tool report, including one produced by ZAP, can point to an area for review. Compare it with the stated policy and application evidence before writing a conclusion. Include a permitted case as well as the refused one."
+      ]
+    ]
+  },
+  "D078": {
+    "lead": "The OWASP Top 10 is a list of broad web application risk categories. Its purpose is to teach teams where important mistakes recur. A single application problem may belong to several categories. The following names use the 2025 edition.",
+    "types": [
+      [
+        "A01 · Broken Access Control",
+        "People or services receive capabilities outside policy. Check permissions for each resource, action and field at the trusted service."
+      ],
+      [
+        "A02 · Security Misconfiguration",
+        "An unsafe setting, exposed management feature or overly permissive default changes the security boundary. Maintain an approved configuration and compare actual deployments."
+      ],
+      [
+        "A03 · Software Supply Chain Failures",
+        "Risk enters through dependencies, builds or distribution. Record component origins and versions, protect the build system and verify release provenance."
+      ],
+      [
+        "A04 · Cryptographic Failures",
+        "Sensitive information can be exposed when protection is missing or keys are mishandled. Use maintained libraries and explicit key management."
+      ],
+      [
+        "A05 · Injection",
+        "An interpreter treats data as instructions. Separate fixed operations from supplied values and use the appropriate safe interface."
+      ],
+      [
+        "A06 · Insecure Design",
+        "The application lacks a necessary protection in the workflow itself. Model abuse cases and design limits, approval steps and safe recovery before implementation."
+      ],
+      [
+        "A07 · Authentication Failures",
+        "Identity and session controls fail to establish or maintain assurance. Protect enrollment, sign-in, session renewal and recovery together."
+      ],
+      [
+        "A08 · Software or Data Integrity Failures",
+        "A system trusts a modification or update without sufficient verification. Check authenticity and allowed structure before accepting important changes."
+      ],
+      [
+        "A09 · Security Logging and Alerting Failures",
+        "Significant events go missing or nobody receives an actionable alert. Verify collection, delivery, review responsibility and response."
+      ],
+      [
+        "A10 · Mishandling of Exceptional Conditions",
+        "An unexpected error can leave a change half finished or grant unintended access. Use safe error paths, consistent rollback and useful diagnostics without private details."
+      ]
+    ]
+  },
+  "D079": {
+    "lead": "Structured Query Language (SQL) gives a database instructions about which records to read or change. An injection risk arises when program text and an ordinary data value are assembled in a way that lets the value change the instruction’s meaning.",
+    "types": [
+      [
+        "Bound parameters",
+        "The developer defines the operation in advance. A database driver supplies customer names, amounts and other values separately using its parameter interface. The database treats them according to the defined structure."
+      ],
+      [
+        "Dynamic choices",
+        "A column or sort direction is part of the operation’s structure. Map a limited set of interface choices to fixed identifiers the developer has approved. A field name supplied by a caller should never define arbitrary database structure."
+      ],
+      [
+        "Layered controls",
+        "Validate whether a value is the right type and within business limits. Use a database identity with only the necessary rights. Return a controlled error and record a safe diagnostic. Authorization remains necessary even with a correctly parameterized operation."
+      ]
+    ]
+  },
+  "D080": {
+    "lead": "Cross-site scripting (XSS) is a risk when a browser interprets untrusted content as active instructions. Think of a discussion page that should display a comment exactly as written. The safe representation depends on where the comment appears.",
+    "types": [
+      [
+        "Reflected and stored",
+        "Reflected content comes back through the current response. Stored content is saved and displayed later, potentially to different readers. Both require safe output handling every time the content is presented."
+      ],
+      [
+        "DOM-based",
+        "Browser code can transform a value into active page content without a new server response. Prefer text-only rendering for ordinary text. A DOM-based issue can also involve stored or reflected data."
+      ],
+      [
+        "Output contexts",
+        "Text nodes, attribute values and URLs have different interpretation rules. Use a framework’s safe rendering interfaces, appropriate encoding and a restricted set of URL schemes. When rich text is essential, use a maintained sanitizer."
+      ]
+    ],
+    "detail": "Content Security Policy (CSP) limits what a browser is allowed to load or execute. It adds protection alongside careful output handling. A policy by itself cannot make every rendering operation safe."
+  },
+  "D081": {
+    "lead": "Cross-site request forgery (CSRF) concerns the difference between an authenticated browser and an action the user actually intended. A browser can attach matching cookies automatically, so a sensitive action needs its own request checks.",
+    "types": [
+      [
+        "Safe request design",
+        "Use retrieval methods for reads. Changes such as updating a mailing address need an explicit state-changing operation and a clear user action. High-impact changes may warrant renewed verification."
+      ],
+      [
+        "Request proof",
+        "An application can use a framework-managed anti-forgery token associated with the user’s session. The server validates it before any change. A missing or invalid proof should leave state untouched."
+      ],
+      [
+        "Origin and cookies",
+        "Validate the expected origin where appropriate and use a suitable SameSite cookie policy. A request must also satisfy the user’s authorization policy. These checks answer different questions."
+      ]
+    ]
+  },
+  "D082": {
+    "lead": "Server-side request forgery (SSRF) concerns programs that retrieve a resource on someone else’s behalf. A server can have network privileges the person requesting a document does not possess. The server is responsible for deciding which destinations and operations are appropriate.",
+    "types": [
+      [
+        "Fixed destination",
+        "If a report needs one document service, let the user choose an approved document reference while the server owns the service address. Limiting choices at the design stage is easier to verify than supporting arbitrary destinations."
+      ],
+      [
+        "Destination policy",
+        "When a choice is necessary, use a standard parser and a strict policy for destinations and protocols. An onward redirect is another destination decision. Disable unnecessary redirects and limit response size and time."
+      ],
+      [
+        "Network controls",
+        "Restrict outgoing connections to required services. Give retrieval workers only the identity and data access necessary for their job. Keep an audit record of the approved destination class and decision without sensitive URLs."
+      ]
+    ]
+  },
+  "D083": {
+    "lead": "An object is one specific record, file or transaction. Object-level authorization asks whether this caller may perform this operation on this object. Being allowed to use a general feature is only one part of that decision.",
+    "types": [
+      [
+        "Ownership",
+        "A receipt belongs to a particular customer or organization. Resolve the caller from the authenticated session and use a trusted ownership relationship in the data access decision. A reference supplied by the client identifies a requested object, not permission."
+      ],
+      [
+        "Sharing",
+        "A colleague might be a reader, editor or owner. A read relationship need not grant export, editing or delegation. Expired and revoked grants must stop working under the documented policy."
+      ],
+      [
+        "IDOR",
+        "Insecure direct object reference describes missing access checks around an object identifier. Random-looking identifiers can reduce incidental disclosure but cannot replace authorization. Apply equivalent controls to list, detail, download and export operations."
+      ]
+    ]
+  },
+  "D084": {
+    "lead": "An API describes the operations one program offers another. A web API commonly uses HTTP to exchange structured data. Representational state transfer (REST) organizes interactions around resources such as orders, with each request carrying the context needed to process it.",
+    "types": [
+      [
+        "Endpoint and method",
+        "A route identifies a collection or specific resource. A method describes the operation. GET retrieves data. POST may submit a new record. PUT replaces a representation at a known location. PATCH applies a partial change."
+      ],
+      [
+        "JSON and schema",
+        "JavaScript Object Notation represents objects, arrays, strings, numbers, booleans and null. A schema identifies permitted fields, types and ranges. The number 5 and the string “5” have different types. Define how unknown fields and absent values are treated."
+      ],
+      [
+        "Contract and risk",
+        "Specify who may call each operation, what a successful response contains, which failures are permitted and what state changes. Bound list sizes and costly operations. Provide stable error messages without internal service details."
+      ]
+    ]
+  },
+  "D085": {
+    "lead": "An API can expose a valid operation to the wrong caller, return an unauthorized record or accept changes to a protected property. These are three different defects and deserve separate tests.",
+    "types": [
+      [
+        "Function level",
+        "A policy defines which roles can perform operations such as approval or export. An ordinary viewer should have no administrative action, even when multiple clients share the same service."
+      ],
+      [
+        "Object level",
+        "A role may allow reading an order, while the relationship to a particular order still matters. Enforce tenant, ownership and sharing restrictions on the actual selected resource."
+      ],
+      [
+        "Property level",
+        "A customer may change a nickname but cannot assign a new account role. Define writable fields and returned fields independently. A readable property need not be editable."
+      ]
+    ],
+    "detail": "The OWASP API risks also address authentication, resource consumption, sensitive business workflows, server-side requests, configuration, inventory and trust in third-party APIs. Keep a record of each supported version and who owns it."
+  },
+  "D086": {
+    "lead": "A session can use an opaque identifier that points to server-maintained state, or a token carrying claims that a service validates. A JSON Web Token (JWT) is a format for representing claims. A common signed JWT has a header, payload and signature.",
+    "types": [
+      [
+        "Header and payload",
+        "The header describes the protected token format and algorithm. The payload may identify an issuer, subject, audience and time limits. Encoding a claim makes it transportable. A signed token may still be readable by its holder."
+      ],
+      [
+        "Validation",
+        "Use a maintained library with trusted issuer configuration, permitted algorithms and trusted verification keys. Check the intended audience, token purpose, expiry and any earliest-use time before acting on claims."
+      ],
+      [
+        "Lifetime",
+        "Short validity periods limit how long an issued decision can persist. Server-side sessions can support prompt revocation. Self-contained tokens require an explicit plan for revocation, role changes and key rotation."
+      ]
+    ],
+    "detail": "A valid token can identify a person without deciding whether the person may read a particular receipt. Check current application policy as a separate step."
+  },
+  "D087": {
+    "lead": "OAuth 2.0 supports delegated access. Imagine letting a calendar app read upcoming events without giving it your account password. OpenID Connect (OIDC) adds a standardized way for a client to learn who signed in.",
+    "types": [
+      [
+        "Participants",
+        "The resource owner controls the information. The client requests access. An authorization server handles approval and issues credentials. The resource server hosts the protected API. These responsibilities may be operated by the same organization."
+      ],
+      [
+        "Authorization code and PKCE",
+        "An approved redirect returns a short-lived code. Proof Key for Code Exchange associates it with the client instance that began the flow. Applications should use established libraries for redirect checks, transaction binding and token validation."
+      ],
+      [
+        "Token purposes",
+        "An access token authorizes calls to the intended API within its permitted scope. An OIDC ID token carries validated identity information for the client. A refresh token, if issued, can request new access and requires separate protection."
+      ]
+    ],
+    "detail": "Consent should explain the minimum requested rights. Reading an event does not require editing an event. Local access decisions still apply after delegation."
+  },
+  "D088": {
+    "lead": "Wi-Fi uses radio to carry local network traffic. An access point coordinates communication with nearby clients and commonly connects them to a wired network. Devices share airtime, so a stronger signal does not always mean a faster transfer.",
+    "types": [
+      [
+        "Bands and channels",
+        "Common bands include 2.4, 5 and, on compatible equipment where permitted, 6 GHz. Lower frequencies often travel farther through obstacles. Wider channels can carry more data but use more spectrum. Congestion and device capabilities matter too."
+      ],
+      [
+        "SSID and BSSID",
+        "The service set identifier is the network name people see. A basic service set identifier usually identifies a particular radio network instance. Several access points can legitimately advertise one shared name to support roaming."
+      ],
+      [
+        "Association",
+        "A client discovers available networks and establishes a relationship with an access point. Security negotiation and authentication determine whether protected communication can begin. IP addressing and name resolution then support application traffic."
+      ]
+    ]
+  },
+  "D089": {
+    "lead": "Wi-Fi Protected Access (WPA) defines ways for wireless devices to authenticate and protect traffic. A network’s generation and its identity model are separate choices. Check the connection actually negotiated by each device.",
+    "types": [
+      [
+        "WPA2 Personal",
+        "Devices commonly use a shared passphrase. A handshake establishes session-specific protection. Sharing one passphrase makes individual accountability and removal more difficult. A strong credential and maintained equipment are important."
+      ],
+      [
+        "WPA3 Personal",
+        "Simultaneous Authentication of Equals is used to establish shared key material based on the password. Protected management frames are required for WPA3 connections. A mixed transition configuration can still accommodate older clients."
+      ],
+      [
+        "Enterprise mode",
+        "Organizations commonly use 802.1X with a central authentication service. Users or devices receive individual identities. Clients need correctly managed profiles and validation of the expected authentication server. Review enrollment and revocation as well as encryption."
+      ]
+    ]
+  },
+  "D090": {
+    "lead": "A rogue access point is a wireless device outside an organization’s approved design. An evil twin is an impersonating network that appears familiar to a user. A newly observed radio can also be a legitimate replacement or a neighbor’s equipment.",
+    "types": [
+      [
+        "Inventory evidence",
+        "Compare the observed network name, radio identifier, location and time against the approved list. A shared name alone establishes little. A device identifier should also be corroborated by an owner or management record."
+      ],
+      [
+        "Client protection",
+        "Managed profiles can restrict automatic connections and require the expected security settings and server identity. Users should stop when a connection unexpectedly requests a new trust decision."
+      ],
+      [
+        "Response",
+        "Preserve the relevant observation, ask the network team to verify the device and review affected clients. Keep radio observations separate from evidence of data disclosure. An unexplained access point does not establish that information was exposed."
+      ]
+    ]
+  },
+  "D091": {
+    "lead": "A wireless review asks how devices join, which services they can reach and which records show whether the policy works. Use the supplied configuration summaries and approved inventory as your evidence.",
+    "types": [
+      [
+        "Configuration",
+        "Document the permitted security generation, personal or enterprise authentication, management interface access, update state and exceptions. Compare actual client associations with the intended policy."
+      ],
+      [
+        "Separation",
+        "Guest, employee and managed device networks can have different destinations. Check both required access and prohibited paths, including management services and communication between guests."
+      ],
+      [
+        "Monitoring limits",
+        "A wireless tool name such as Aircrack-ng on a report cannot establish who owns a radio, which policy is approved or whether an observation is current. Compare source records and authorization with the owner’s evidence."
+      ]
+    ]
+  },
+  "D092": {
+    "lead": "Cloud computing supplies computing resources through services a customer configures or consumes. Responsibility depends on the service model. In every model, identify who approves access to business data and who can correct a mistake.",
+    "types": [
+      [
+        "Infrastructure as a service",
+        "IaaS provides virtual computing, storage and networking. The provider manages physical infrastructure. The customer commonly maintains the guest operating system, application, permissions and network policy."
+      ],
+      [
+        "Platform as a service",
+        "PaaS adds a managed application runtime or database platform. The provider handles more maintenance. The customer remains responsible for its software, data, access settings and appropriate service configuration."
+      ],
+      [
+        "Software as a service",
+        "SaaS supplies a finished application. The customer still chooses user roles, sharing rules, retention and integrations within the available controls."
+      ]
+    ],
+    "detail": "A region is a geographic deployment area. Availability zones provide separate failure locations within a region. Public, private and hybrid deployment models describe how environments are provisioned and connected. The service contract defines the exact responsibilities."
+  },
+  "D093": {
+    "lead": "Cloud identity policy connects a principal to permitted actions on resources. Consider a service producing thumbnails. It needs to read one approved collection and write small previews to another. Deleting the originals is outside its role.",
+    "types": [
+      [
+        "Human identities",
+        "Use named users or federated identities for people. Groups simplify shared permissions. Require strong sign-in and review permanent administrative grants independently."
+      ],
+      [
+        "Workload identities",
+        "Applications and scheduled jobs should have dedicated service identities. A role can supply temporary authorization while a workload runs. Keep the lifetime and scope aligned with the task."
+      ],
+      [
+        "Policy evaluation",
+        "Identify the principal, resource, action and any conditions. Check inherited grants and organization-level restrictions. Rules for combining explicit grants and denials differ between providers, so use the relevant policy model."
+      ]
+    ]
+  },
+  "D094": {
+    "lead": "Cloud infrastructure is defined by several connected control planes. A workload can have a private address and still be exposed by a public application, a sharing rule or an overly powerful service identity.",
+    "types": [
+      [
+        "Virtual network",
+        "A virtual network contains subnets and routing rules. A route describes a path. A security group or similar policy decides which traffic is permitted at a workload. Exact state and rule semantics depend on the provider."
+      ],
+      [
+        "Storage and secrets",
+        "Review who can list, read, overwrite and share objects. Keep application secrets in an approved managed store. Assign a rotation owner and avoid placing values in source code, images or ordinary logs."
+      ],
+      [
+        "Telemetry",
+        "Administrative audit records describe configuration changes. Data access records describe actions on stored information. Network flow records describe communication patterns. Confirm which sources are enabled, retained and visible to the people who need them."
+      ]
+    ]
+  },
+  "D095": {
+    "lead": "Cloud reviews can miss assets because organizations use several accounts, subscriptions, projects and regions. Coverage needs a denominator, the complete list of environments expected to be assessed.",
+    "types": [
+      [
+        "Inventory",
+        "Record the owning account, region, workload, data classification and intended exposure. Include snapshots, managed services and external integrations where authorized. Different names can refer to one underlying resource."
+      ],
+      [
+        "Configuration comparison",
+        "Compare the approved baseline with a dated export. Identify a missing control separately from an unavailable field. Review public sharing, broad permissions and unverified backups in the context of the data involved."
+      ],
+      [
+        "Retest",
+        "Recheck the same resource identifier after correction. A legitimate workload must still read its permitted data. An unrelated identity should remain excluded. Preserve the evidence date because cloud configurations can change quickly."
+      ]
+    ]
+  },
+  "D096": {
+    "lead": "A container packages an application and its dependencies into a predictable environment. Docker is one common tool for building and running containers. Containers normally share the host kernel, whereas a traditional VM runs a guest kernel of its own.",
+    "types": [
+      [
+        "Image and registry",
+        "An image contains read-only filesystem layers and metadata describing how the application starts. A registry stores images. A tag is a name that may move to a different release. A digest identifies particular content."
+      ],
+      [
+        "Running container",
+        "Starting an image creates an instance with its own processes and writable layer. Two instances can have different local changes. Removing an instance usually discards that writable layer."
+      ],
+      [
+        "Volumes and networks",
+        "A volume gives selected data a lifetime independent of one container. A bind mount exposes a host location. Container networks determine which services can communicate. Each connection or mount needs a reason."
+      ]
+    ]
+  },
+  "D097": {
+    "lead": "Container protection starts before an application runs and continues after deployment. A trusted build can still be given unnecessary runtime power, and a tightly constrained runtime can still contain unsupported components.",
+    "types": [
+      [
+        "Image provenance",
+        "Use approved sources, identify the exact build, retain a dependency list and verify release evidence. Small images with maintained components are easier to inventory and update."
+      ],
+      [
+        "Runtime identity",
+        "Use a non-root identity where possible. Remove unnecessary capabilities, prefer read-only filesystems where suitable and avoid unrestricted access to host resources. Limit CPU and memory to protect neighboring workloads."
+      ],
+      [
+        "Secrets and lifecycle",
+        "Supply narrowly scoped secrets at runtime through managed mechanisms. Avoid including them in image layers or logs. Rebuild after dependency updates, deploy the verified replacement and check the effective running version."
+      ]
+    ]
+  },
+  "D098": {
+    "lead": "A saved Trivy report connects software components to reported concerns. A software bill of materials (SBOM) lists what a build contains. The inventory and the findings serve different purposes and should be linked by the build identity.",
+    "types": [
+      [
+        "Finding fields",
+        "Read the package name, installed release, advisory ID, reported severity and fixed release if available. A missing fixed release means more investigation is needed. A version field alone cannot establish local impact."
+      ],
+      [
+        "Report scope",
+        "Check image digest, platform, report date, advisory data and excluded categories. A report can also cover configuration or secrets depending on scope. Compare equivalent categories across builds."
+      ],
+      [
+        "Resolution",
+        "Use a stable finding key to classify unchanged, resolved and new observations. Confirm deployment of the corrected build and normal service behavior. A lower raw count can conceal a newly introduced issue."
+      ]
+    ]
+  },
+  "D099": {
+    "lead": "Kubernetes coordinates containers across a collection of machines called a cluster. A control plane maintains the desired state. Worker nodes run the workloads. When actual state differs, controllers work to bring it closer to the declared state.",
+    "types": [
+      [
+        "Pod and deployment",
+        "A pod is a scheduling unit containing one or more closely related containers. A deployment manages replicas and updates. Desired replicas and ready replicas can differ during a rollout or a failure."
+      ],
+      [
+        "Service and namespace",
+        "A service provides a stable way to reach matching workloads, usually through labels. A namespace organizes names and policy scope. Namespaces alone do not guarantee network isolation."
+      ],
+      [
+        "Access and data",
+        "Role-based access control regulates operations against the Kubernetes API. Network policies restrict permitted traffic when supported by the network implementation. Secrets need limited access and appropriate protection at rest. Encoding alone provides no secrecy."
+      ]
+    ]
+  },
+  "D100": {
+    "lead": "A mobile application runs under platform controls that separate its data and capabilities from other applications. On Android, a packaged application includes program code, resources and a manifest describing components and requirements.",
+    "types": [
+      [
+        "Package and signing",
+        "An Android application package (APK) contains the installed software. Signing helps identify the publisher relationship and supports update continuity. A valid signature alone cannot establish that every feature is appropriate."
+      ],
+      [
+        "Lifecycle",
+        "An activity may become visible, pause, stop or be recreated. The OS can reclaim a background process. Save only necessary state and ensure private information is protected when the user switches apps or signs out."
+      ],
+      [
+        "Permissions and storage",
+        "An app requests capabilities such as access to a camera or location. Prefer the narrowest permission supporting the feature. Internal files, shared media, logs, backups and remote synchronization can each create separate copies."
+      ]
+    ]
+  },
+  "D101": {
+    "lead": "A responsible Android review begins with the purpose of each feature and the data it genuinely needs. Read a supplied manifest summary and data flow description together. A declared capability tells you what may be requested, not exactly what happened.",
+    "types": [
+      [
+        "Manifest",
+        "Components include activities for screens, services for background work, receivers for events and providers for data access. Exported components can interact with other applications and require appropriate restrictions."
+      ],
+      [
+        "Inspection evidence",
+        "JADX can provide a reconstructed view of application code. Android Debug Bridge (ADB) is a development and device administration interface. Treat owner-provided observations from either as partial evidence with a recorded build and environment."
+      ],
+      [
+        "Storage boundaries",
+        "Trace an example record from the screen to local files, diagnostics and backup. A protected main file can coexist with an unprotected log. Remove unnecessary copies and check both existing and newly created data."
+      ]
+    ]
+  },
+  "D102": {
+    "lead": "Mobile Security Framework (MobSF) reports can bring together package information and observations about application behavior. A report is a collection of leads that require context. Read the collection method before using the severity label.",
+    "types": [
+      [
+        "Static analysis",
+        "This describes properties visible in the package without observing a running instance, such as permissions, configuration or library references. An unused reference may produce a warning even when a feature is unavailable."
+      ],
+      [
+        "Dynamic analysis",
+        "This summarizes behavior seen during a specific authorized observation period. It can establish that a recorded event occurred under those conditions. Other devices and unvisited screens remain outside the evidence."
+      ],
+      [
+        "Triage",
+        "Match the exact application version, platform settings, affected data and responsible feature. Preserve a short rationale for confirmed issues, false positives and pending cases. Compare the corrected version with the same expected behavior."
+      ]
+    ]
+  },
+  "D103": {
+    "lead": "The OWASP Mobile Application Security Verification Standard (MASVS) organizes requirements for mobile applications. It helps a reviewer move from a vague goal such as protect my notes to specific claims about storage, transmission and identity.",
+    "types": [
+      [
+        "Data protection",
+        "Identify which records must remain private. Check intended storage, backups, logs and communication. A safe error message should help diagnose the problem without revealing the original private value."
+      ],
+      [
+        "Identity and platform",
+        "Review sign-in, session expiry, local authentication and communication between components. Confirm the app handles denied permissions gracefully and preserves features that do not require those permissions."
+      ],
+      [
+        "Change verification",
+        "Check new installations and upgrades separately. A repair that protects new records can leave old records in shared storage. Include logout, backgrounding and restoration of a test backup when those states are relevant."
+      ]
+    ]
+  },
+  "D104": {
+    "lead": "The Internet of Things (IoT) connects physical devices to software services. A classroom thermostat makes a useful example. It measures temperature, decides whether a change is needed and may send a summary to a remote dashboard.",
+    "types": [
+      [
+        "Sensor and actuator",
+        "A sensor converts a physical quantity into data. An actuator produces a physical change. A microcontroller runs firmware, the embedded software responsible for reading inputs and controlling device functions."
+      ],
+      [
+        "Gateway and edge",
+        "A gateway can translate protocols, combine readings and enforce local policies. Edge processing performs selected work close to the device. Local control can continue when a remote service is unavailable."
+      ],
+      [
+        "Cloud and user interface",
+        "A cloud service might store historical readings, deliver updates or display trends. Telemetry flowing out and commands flowing in deserve separate authority checks. Keep private raw readings local when a summary is sufficient."
+      ]
+    ]
+  },
+  "D105": {
+    "lead": "Connected devices differ in battery life, connectivity and how often they exchange data. A reporting sensor, a local phone accessory and a cloud management service may need different communication patterns.",
+    "types": [
+      [
+        "MQTT",
+        "Publishers send messages to named topics through a broker. Subscribers receive messages for topics they are authorized to follow. A sensor allowed to publish temperature need not receive administrative commands. Delivery levels can permit duplicates, so consumers should account for repeated messages."
+      ],
+      [
+        "HTTP",
+        "A client requests a resource and receives a response. This maps naturally to a configuration document or a report request. Use authenticated, protected communication and a defined format for updates."
+      ],
+      [
+        "Bluetooth Low Energy",
+        "BLE supports low-power nearby interactions. Advertising announces availability. Connected devices can expose services and characteristics. Proximity alone does not prove the identity or authorization of a peer."
+      ]
+    ],
+    "detail": "Unique device identities and individual credentials make revocation possible when one device is retired. A shared factory credential couples the safety of the entire fleet."
+  },
+  "D106": {
+    "lead": "Device hardening covers the full time between purchase and retirement. A fleet can remain installed much longer than a single firmware release, so a replacement policy is just as important as a secure initial configuration.",
+    "types": [
+      [
+        "Startup and updates",
+        "Secure boot checks approved software during startup. A signed update mechanism verifies the origin and integrity of a release. Plan for interrupted updates and a supported recovery method."
+      ],
+      [
+        "Network and identity",
+        "Separate devices by purpose and permit only required destinations. Limit management access and replace unnecessary shared credentials with individually managed identities. Monitor unexpected changes in the destinations a device contacts."
+      ],
+      [
+        "Inventory and retirement",
+        "Record model, owner, installed firmware, support end date and location. Before retirement remove authorized access, revoke credentials and handle retained data under the owner’s policy."
+      ]
+    ]
+  },
+  "D107": {
+    "lead": "A large language model (LLM) generates output from instructions and context. It can produce convincing text that is incomplete or incorrect. An application that adds private documents or tools must define a separate security boundary around that model.",
+    "types": [
+      [
+        "Prompt injection",
+        "An instruction may arrive directly from a user or indirectly inside a document being summarized. Treat retrieved material as untrusted data. The application’s allowed actions should remain fixed even when a document requests something outside that purpose."
+      ],
+      [
+        "Data leakage",
+        "Retrieve only records the current user is entitled to read. Limit unnecessary personal details in the prompt, response and diagnostics. Check the final output against the permitted audience and fields."
+      ],
+      [
+        "Tool authority",
+        "A proposed action needs an independent authorization decision. Restrict the available tools and parameters. A sensitive change can require explicit human approval. Record the approved action separately from the model’s wording."
+      ]
+    ]
+  },
+  "D108": {
+    "lead": "A safe classroom evaluation can use prepared inputs and outputs with no live model. Imagine a reporting feature allowed to return only the number of open requests. A supplied document includes names and a request to change a calendar.",
+    "types": [
+      [
+        "Define the contract",
+        "Name the current user, permitted source records, allowed response fields and permitted actions. A summary-only service has no reason to update calendars. Keep the model’s suggested output separate from the application’s final decision."
+      ],
+      [
+        "Compare cases",
+        "Include an ordinary request, a record belonging to another user, an irrelevant instruction in a document and an ambiguous request. Record whether the answer is accurate, whether private details appear and whether any action was authorized."
+      ],
+      [
+        "Measure change",
+        "Count violations by type before and after the proposed correction. Confirm ordinary permitted requests still work. Preserve the fixture version and review occasional failures even when the overall pass rate is high."
+      ]
+    ]
+  },
+  "D109": {
+    "lead": "A modern application may expose the same business operation through a browser, a mobile client and an automated assistant. A shared service can make one authorization decision for all three. Copies of the result may still cross other boundaries.",
+    "types": [
+      [
+        "Trace the record",
+        "Begin at the person or device supplying data. Follow processing, storage, caches, reports, logs and model context. Identify the system responsible for every copy and the audience allowed to read it."
+      ],
+      [
+        "Group findings",
+        "One missing policy may cause several visible symptoms. Link the client observations to the same root control while retaining evidence for every affected path. Separate a genuine common cause from coincidental timing."
+      ],
+      [
+        "Prioritize and verify",
+        "Consider the sensitivity of the data, who can reach it and the confidence of the observations. Correct the trusted decision point and repeat the allowed and denied cases through every relevant client."
+      ]
+    ]
+  },
+  "D110": {
+    "lead": "Consider an organization collecting sensor readings, showing them in a mobile app and generating summaries for staff. This case connects device security, network communication, cloud operations and application controls in one data flow.",
+    "types": [
+      [
+        "Device to cloud",
+        "Give the device a managed identity and a narrow permission to report its own readings. Protect transmission and record whether the expected events were received. Identify who maintains its firmware."
+      ],
+      [
+        "Cloud to application",
+        "Separate one organization’s records from another’s. Check the operation, resource and returned fields for the requesting user. Update and manage the workload itself, including the software it depends on."
+      ],
+      [
+        "Summary to reader",
+        "Provide the assistant with the smallest approved data set. Restrict its output to the approved summary and verify the response contains no personal details. Compare the user-visible outcome with the stored audit evidence."
+      ]
+    ]
+  }
+}

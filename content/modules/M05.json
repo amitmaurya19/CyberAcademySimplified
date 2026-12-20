@@ -1,0 +1,162 @@
+{
+  "D111": {
+    "idea": "A firewall evaluates traffic against a boundary policy.",
+    "why": "A stateful device tracks existing flows. New requests must meet applicable rules. A default deny closes unlisted paths.",
+    "example": "Ordered rules allow Staff to Docs on 443, deny Guest to Docs, then deny other traffic. Guest requests Docs on 443.",
+    "result": "The first rule fails the source condition. The second matches Guest and denies it. A port alone cannot grant entry.",
+    "trap": "Port 443 is always permitted.",
+    "cue": "Source, destination, service, decision."
+  },
+  "D112": {
+    "idea": "Enterprise firewalls can combine zones with application and identity information.",
+    "why": "Order matters in first-match policies. A broad early allowance can shadow a narrow restriction. Check encrypted traffic visibility before trusting application labels.",
+    "example": "Policy allows any office app, then denies office payroll except Finance. Sales requests payroll.",
+    "result": "The first match allows Sales. Place the specific Finance exception and payroll restriction before the broad rule, then test both roles.",
+    "trap": "The most restrictive rule always wins.",
+    "cue": "Walk from the top."
+  },
+  "D113": {
+    "idea": "A firewall change should include a safe way back.",
+    "why": "Identify the ingress interface, save a known configuration and specify expected logging. Compare the observed rule ID with the intended policy.",
+    "example": "Guest enters interface G. A block appears only on Staff interface S. G logs an unexpected allow.",
+    "result": "The G request never uses that S ingress rule. Model the block on G and verify management access before accepting the change.",
+    "trap": "Matching addresses make interface direction irrelevant.",
+    "cue": "Where does traffic enter?"
+  },
+  "D114": {
+    "idea": "A virtual private network protects traffic between tunnel endpoints.",
+    "why": "Site-to-site tunnels join networks. Remote access joins an individual endpoint to selected services. Once traffic leaves the tunnel it needs its own protection.",
+    "example": "Branch B must reach a central inventory app. A travelling auditor needs just that app from a managed laptop.",
+    "result": "Use a scoped branch tunnel for B. Give the auditor a separate identity-bound remote path and restrict both to inventory.",
+    "trap": "A tunnel makes every connected endpoint trustworthy.",
+    "cue": "Name the endpoints and protected routes."
+  },
+  "D115": {
+    "idea": "IPsec protects selected network traffic.",
+    "why": "Internet Key Exchange authenticates peers and negotiates security associations. Traffic selectors specify covered address ranges. Peer success alone cannot prove a particular flow is protected.",
+    "example": "Peer status up. Protected destinations 192.0.2.0/25. Application destination 192.0.2.180.",
+    "result": "The selector ends at .127. The application lies outside it. Reconcile the approved routes before assuming protection.",
+    "trap": "An established peer covers every destination.",
+    "cue": "Peer, selector, evidence."
+  },
+  "D116": {
+    "idea": "A remote access policy decides which traffic enters a TLS tunnel.",
+    "why": "Full tunnel routes broadly through a gateway. Split tunnel includes selected destinations. Both need validated certificates, user authentication and restricted resource access.",
+    "example": "An external editor needs Docs only. A proposed profile includes Payroll and Docs and skips device checks.",
+    "result": "Narrow the profile to Docs and enforce device and multifactor checks. Test both permitted and denied paths.",
+    "trap": "A full tunnel substitutes for application authorization.",
+    "cue": "Route narrowly and authorize separately."
+  },
+  "D117": {
+    "idea": "Intrusion detection reports events. Prevention can also stop a flow.",
+    "why": "A passive sensor observes a copy of traffic. An inline control can enforce a drop. Host records can add process context invisible on a network sensor.",
+    "example": "Network sensor records alert 9, action allowed. Application confirms receipt.",
+    "result": "This is detection without blocking. Record the action separately from severity and compare with the required enforcement mode.",
+    "trap": "Every high-severity alert means traffic was blocked.",
+    "cue": "Read the action field."
+  },
+  "D118": {
+    "idea": "A detector translates an observable behavior into a condition.",
+    "why": "A signature looks for a defined pattern. An anomaly rule compares with a baseline. Normal maintenance can resemble unusual activity.",
+    "example": "Rule alerts above 5 exports per hour. A scheduled archive performs 8. A clerk performs 7.",
+    "result": "Both cross the threshold. Check schedule and identity before tuning. Preserve coverage for unexpected clerk activity.",
+    "trap": "Every statistical outlier is an incident.",
+    "cue": "Threshold plus context."
+  },
+  "D119": {
+    "idea": "Rule validation needs labelled positives and negatives.",
+    "why": "True positives are expected matches. False positives are benign matches. False negatives are expected events missed by the detector.",
+    "example": "Expected events A,C,D. Alerts A,B,C from a four-event set.",
+    "result": "A and C are true positives. B is one false positive. D is one missed event. Recall is two of three.",
+    "trap": "Counting alerts alone measures detection accuracy.",
+    "cue": "Compare two sets in both directions."
+  },
+  "D120": {
+    "idea": "Snort separates traffic acquisition from inspection and alert output.",
+    "why": "The data acquisition layer supplies packets. Inspectors decode protocols and rules match conditions. A missing alert can originate anywhere along this pipeline.",
+    "example": "Training rule expects marker CLASS in an approved fixture. Input count is zero and alert count is zero.",
+    "result": "Check fixture selection and ingestion before changing the rule. A no-input run gives no evidence about matching.",
+    "trap": "Zero alerts verifies correct rule behavior even without input.",
+    "cue": "Ingest before inspect."
+  },
+  "D121": {
+    "idea": "Suricata can describe one flow with several EVE JSON events.",
+    "why": "Join records by flow identifier and sensor context. An alert describes a match while a flow summary supplies counts and timing.",
+    "example": "Sensor Blue shows alert flow 7, flow 8 with 300 bytes and flow 7 with 90 bytes.",
+    "result": "Select Blue flow 7 and attach 90 bytes. Nearby rows with different identifiers belong elsewhere.",
+    "trap": "The next row always describes the alert above it.",
+    "cue": "Join by flow and sensor."
+  },
+  "D122": {
+    "idea": "Comparing detection engines requires equivalent inputs and expected outcomes.",
+    "why": "Normalize rule intent and compare event coverage, processing loss and duplicate outputs. Raw alert totals can count the same event repeatedly.",
+    "example": "Snort reports A twice and B. Suricata reports A and B. Expected events are A and B.",
+    "result": "Both cover two distinct events. The third notification is a duplicate. Compare processing cost separately.",
+    "trap": "Three notifications always beat two.",
+    "cue": "Count distinct expected events."
+  },
+  "D123": {
+    "idea": "A monitoring dashboard sits at the end of a data pipeline.",
+    "why": "Wazuh agents forward events for analysis. A manager processes them, an indexer stores searchable results and a dashboard presents them.",
+    "example": "Agent sent 12 events. Manager received 12. Index contains 0 records for the selected range.",
+    "result": "Check indexing and the time filter. The matching first counts make the initial transport less likely to explain the empty view.",
+    "trap": "An empty dashboard proves the agent stopped.",
+    "cue": "Trace counts at every handoff."
+  },
+  "D124": {
+    "idea": "Different operating systems describe similar events differently.",
+    "why": "Map original timestamps, hosts, identities and outcomes to common fields. Preserve source identifiers for validation and avoid double-counting forwarded copies.",
+    "example": "Windows W1 reports failure X. Linux L1 reports failure Y. Forwarder repeats X from W1.",
+    "result": "Group by source and original ID. Two distinct failures remain. Keep the duplicate as pipeline evidence.",
+    "trap": "Every forwarded copy is an independent failure.",
+    "cue": "Normalize before grouping."
+  },
+  "D125": {
+    "idea": "File integrity monitoring reports changes relative to a baseline.",
+    "why": "A recorded change needs a path, actor, time and approved window. Login activity may add context but cannot prove who changed a file by itself.",
+    "example": "Approved update runs 02:00–02:15. A monitored policy changes at 03:20 after a support login.",
+    "result": "The change falls outside the window. Ask for process and change-ticket evidence before attributing it to Support.",
+    "trap": "The nearest login proves authorship.",
+    "cue": "Window, path, actor, evidence."
+  },
+  "D126": {
+    "idea": "Zero trust makes access depend on current evidence.",
+    "why": "A resource decision may require identity, device health and context. Segmentation limits unrelated communication even after a successful sign-in.",
+    "example": "A payroll employee uses a compliant device at 09:00. At noon the device becomes noncompliant.",
+    "result": "Reevaluate access using the changed posture and require remediation under policy. Preserve the earlier decision as history.",
+    "trap": "A successful morning check grants trust for the whole day.",
+    "cue": "Recheck when context changes."
+  },
+  "D127": {
+    "idea": "Remote workers often need one application rather than a whole network.",
+    "why": "Zero Trust Network Access brokers selected applications. Security Service Edge combines cloud security controls. Secure Access Service Edge adds networking functions.",
+    "example": "A contractor needs a private ticket app and filtered browsing. The proposed VPN exposes an entire branch.",
+    "result": "Broker the ticket app using identity policy and route browsing through an approved web gateway. Test unrelated file access is denied.",
+    "trap": "Private application access requires unrestricted branch routing.",
+    "cue": "Separate private apps from public browsing."
+  },
+  "D128": {
+    "idea": "Vendor features should map to clear control objectives.",
+    "why": "A next-generation firewall applies network policy. Cloud web controls such as ZIA govern internet access. Private access brokers such as ZPA mediate approved internal applications.",
+    "example": "A learner needs public documentation and a private wiki. The diagram sends both to an unrestricted office network.",
+    "result": "Place public documentation under web filtering and the wiki behind private application authorization. Collect decisions from each boundary.",
+    "trap": "One product label proves all routes are covered.",
+    "cue": "Draw the decision before naming the vendor."
+  },
+  "D129": {
+    "idea": "Integrated defense links policy enforcement with investigation.",
+    "why": "A gateway decision, detector alert and indexed event describe different stages. A common identifier helps identify where telemetry disappeared.",
+    "example": "Gateway blocks request R9. Sensor records R9. Central dashboard has R8 only.",
+    "result": "Enforcement and observation exist. Trace R9 through collection and indexing. Verify an allowed request separately.",
+    "trap": "An empty dashboard means the gateway failed to block.",
+    "cue": "Decision, detection, delivery."
+  },
+  "D130": {
+    "idea": "A defensible network design proves necessary access and containment.",
+    "why": "Use matched allowed and denied flows, inspect rule order and validate that each decision can be investigated.",
+    "example": "Staff reaches Docs. Guest is blocked at the firewall. Only the Staff decision appears in monitoring. Policy requires both.",
+    "result": "Connectivity and isolation pass for these samples. Monitoring fails coverage. Add a deny-event check and repeat the pair.",
+    "trap": "Blocked traffic never needs a log.",
+    "cue": "Prove access, denial and visibility."
+  }
+}

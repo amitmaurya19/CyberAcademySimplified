@@ -1,0 +1,676 @@
+[
+  {
+    "days": [
+      1,
+      25,
+      70,
+      110,
+      130,
+      155,
+      180,
+      156,
+      157,
+      160,
+      170,
+      176,
+      177,
+      179
+    ],
+    "title": "NIST Cybersecurity Framework",
+    "url": "https://www.nist.gov/cyberframework",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      4,
+      5,
+      59
+    ],
+    "url": "https://man7.org/linux/man-pages/man7/inode.7.html",
+    "title": "Linux file metadata and permissions",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      6,
+      31,
+      44
+    ],
+    "title": "Python CSV records",
+    "url": "https://docs.python.org/3/library/csv.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      10,
+      11
+    ],
+    "title": "IPv4 address blocks",
+    "url": "https://www.rfc-editor.org/rfc/rfc4632",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      12
+    ],
+    "title": "IPv6 address representation",
+    "url": "https://www.rfc-editor.org/rfc/rfc5952",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      14,
+      53
+    ],
+    "title": "Address Resolution Protocol",
+    "url": "https://www.rfc-editor.org/rfc/rfc826",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      15,
+      33
+    ],
+    "title": "Domain names",
+    "url": "https://www.rfc-editor.org/rfc/rfc1034",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      18
+    ],
+    "title": "Traditional address translation",
+    "url": "https://www.rfc-editor.org/rfc/rfc3022",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      19,
+      73,
+      76,
+      84,
+      75
+    ],
+    "title": "HTTP semantics",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      20,
+      52,
+      54,
+      116
+    ],
+    "title": "TLS 1.3",
+    "url": "https://datatracker.ietf.org/doc/html/rfc8446",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      21,
+      32
+    ],
+    "title": "Wireshark user guide",
+    "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      22,
+      24
+    ],
+    "title": "Authenticated file protection",
+    "url": "https://cryptography.io/en/latest/fernet/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      23
+    ],
+    "title": "Certificate validation",
+    "url": "https://www.rfc-editor.org/rfc/rfc5280",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      26,
+      28,
+      37,
+      41,
+      42,
+      45,
+      55,
+      57,
+      58,
+      158,
+      159,
+      29,
+      30,
+      36,
+      38
+    ],
+    "title": "Enterprise patch management planning",
+    "url": "https://csrc.nist.gov/pubs/sp/800/40/r4/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      27
+    ],
+    "title": "NIST privacy framework",
+    "url": "https://www.nist.gov/privacy-framework",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      35
+    ],
+    "title": "SSH architecture",
+    "url": "https://www.rfc-editor.org/rfc/rfc4251",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      39
+    ],
+    "title": "Common Weakness Enumeration",
+    "url": "https://cwe.mitre.org/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      40
+    ],
+    "title": "CVSS specification",
+    "url": "https://www.first.org/cvss/v4.0/specification-document",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      46,
+      47,
+      49,
+      50,
+      51,
+      64,
+      69
+    ],
+    "title": "NIST authentication guidance",
+    "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      48,
+      61,
+      65,
+      67,
+      83,
+      85,
+      163,
+      167,
+      168,
+      169
+    ],
+    "title": "Authorization controls",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      62,
+      66,
+      166
+    ],
+    "title": "Active Directory Domain Services",
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      63
+    ],
+    "title": "Kerberos",
+    "url": "https://www.rfc-editor.org/rfc/rfc4120",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      71,
+      72
+    ],
+    "title": "How the web works",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      74
+    ],
+    "title": "HTTP cookies",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      77,
+      109,
+      110,
+      161,
+      162,
+      164,
+      165
+    ],
+    "title": "Application Security Verification Standard",
+    "url": "https://owasp.org/www-project-application-security-verification-standard/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      78
+    ],
+    "title": "OWASP Top 10",
+    "url": "https://owasp.org/Top10/2025/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      79
+    ],
+    "title": "OWASP query parameterization",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      80
+    ],
+    "title": "OWASP output encoding",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      81
+    ],
+    "title": "Request forgery prevention",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      82
+    ],
+    "title": "Server-side request controls",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      86
+    ],
+    "title": "JSON Web Token best practices",
+    "url": "https://www.rfc-editor.org/rfc/rfc8725",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      87
+    ],
+    "title": "OpenID Connect Core",
+    "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      92,
+      94,
+      95
+    ],
+    "title": "Cloud responsibility model",
+    "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      93
+    ],
+    "title": "Cloud identity practices",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      96,
+      97
+    ],
+    "title": "Docker security",
+    "url": "https://docs.docker.com/engine/security/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      98
+    ],
+    "title": "Trivy documentation",
+    "url": "https://trivy.dev/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      99
+    ],
+    "title": "Kubernetes concepts",
+    "url": "https://kubernetes.io/docs/concepts/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      100,
+      101,
+      102,
+      103
+    ],
+    "title": "Mobile Application Security Verification Standard",
+    "url": "https://mas.owasp.org/MASVS/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      104,
+      106
+    ],
+    "title": "IoT device security baseline",
+    "url": "https://csrc.nist.gov/pubs/ir/8259/a/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      105
+    ],
+    "title": "MQTT standard",
+    "url": "https://mqtt.org/mqtt-specification/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      107,
+      108
+    ],
+    "title": "NIST AI risk management",
+    "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      111,
+      112,
+      113,
+      129
+    ],
+    "title": "Firewall processing concepts",
+    "url": "https://docs.netgate.com/pfsense/en/latest/firewall/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      115
+    ],
+    "title": "IP security architecture",
+    "url": "https://www.rfc-editor.org/rfc/rfc4301",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      120
+    ],
+    "title": "Snort 3 documentation",
+    "url": "https://docs.snort.org/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      121,
+      122
+    ],
+    "title": "Suricata EVE records",
+    "url": "https://docs.suricata.io/en/latest/output/eve/eve-json-output.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      123,
+      124,
+      125
+    ],
+    "title": "Wazuh architecture",
+    "url": "https://documentation.wazuh.com/current/getting-started/architecture.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      126,
+      127
+    ],
+    "title": "Zero trust architecture",
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      131,
+      132,
+      133,
+      136,
+      172
+    ],
+    "title": "Security log management",
+    "url": "https://csrc.nist.gov/pubs/sp/800/92/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      134
+    ],
+    "title": "Windows logon audit fields",
+    "url": "https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      135
+    ],
+    "title": "System journal fields",
+    "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.journal-fields.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      138
+    ],
+    "title": "ATT&CK overview",
+    "url": "https://attack.mitre.org/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      140,
+      141,
+      142,
+      171,
+      174,
+      175,
+      178,
+      137,
+      139,
+      173
+    ],
+    "title": "NIST incident response",
+    "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      143,
+      144,
+      145,
+      146,
+      147,
+      148
+    ],
+    "title": "Forensic techniques in incident response",
+    "url": "https://csrc.nist.gov/pubs/sp/800/86/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      149,
+      150,
+      151
+    ],
+    "title": "Malware incident handling",
+    "url": "https://csrc.nist.gov/pubs/sp/800/83/r1/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      153
+    ],
+    "title": "YARA documentation",
+    "url": "https://yara.readthedocs.io/",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      4,
+      6
+    ],
+    "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+    "title": "Ubuntu command line for beginners",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      2
+    ],
+    "title": "Windows processes and threads",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/processes-and-threads",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      3
+    ],
+    "title": "Hypervisor security",
+    "url": "https://csrc.nist.gov/pubs/sp/800/125/a/r1/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      7,
+      8,
+      9,
+      17
+    ],
+    "title": "Requirements for Internet hosts",
+    "url": "https://www.rfc-editor.org/rfc/rfc1122",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      13
+    ],
+    "title": "TCP specification",
+    "url": "https://www.rfc-editor.org/rfc/rfc9293",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      16
+    ],
+    "title": "VLAN concepts",
+    "url": "https://docs.netgate.com/pfsense/en/latest/vlan/index.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      30
+    ],
+    "title": "Service name registry",
+    "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      34
+    ],
+    "title": "Windows file sharing",
+    "url": "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      43,
+      56,
+      60,
+      68
+    ],
+    "title": "NIST security and privacy controls",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      88,
+      89,
+      90,
+      91
+    ],
+    "title": "WLAN security planning",
+    "url": "https://csrc.nist.gov/pubs/sp/800/153/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      114
+    ],
+    "title": "VPN concepts",
+    "url": "https://docs.netgate.com/pfsense/en/latest/vpn/index.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      117,
+      118,
+      119
+    ],
+    "title": "Detection concepts",
+    "url": "https://docs.suricata.io/en/latest/what-is-suricata.html",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      128
+    ],
+    "title": "NIST secure enterprise networks",
+    "url": "https://csrc.nist.gov/pubs/sp/800/215/final",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      152
+    ],
+    "title": "Ghidra project",
+    "url": "https://github.com/NationalSecurityAgency/ghidra",
+    "checked": "2026-12-20"
+  },
+  {
+    "days": [
+      154
+    ],
+    "title": "DPDP Act commencement timeline",
+    "url": "https://www.meity.gov.in/documents/act-and-policies/enforcement-timeline-for-the-dpdp-act-2025-gDOxUjMtQWa",
+    "checked": "2026-12-20"
+  }
+]
