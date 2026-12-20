@@ -20,6 +20,20 @@ for (const [i, m] of modules.entries()) {
 for (const r of resourceLeads) assert.ok(r.label && new URL(r.url).protocol === 'https:')
 assert.equal(json('capstone').length, 6)
 const topics = json('topics')
+const figures = json('figures')
+assert.deepEqual(
+  Object.keys(figures).map(Number),
+  lessons.map((l) => l.day),
+)
+assert.equal(new Set(Object.values(figures).map((f) => f.caption)).size, lessons.length)
+for (const [day, figure] of Object.entries(figures)) {
+  assert.ok(
+    figure.kind &&
+      figure.caption.length > 35 &&
+      figure.items.every((row) => row.length && row.every(Boolean)),
+    day + ' diagram',
+  )
+}
 const tables = json('tables')
 for (const [day, table] of Object.entries(tables)) {
   assert.ok(
@@ -116,6 +130,7 @@ const days = lessons.map((l, i) => {
   return {
     id: l.id,
     sourcePage: l.sourcePage,
+    diagram: figures[l.day].kind,
     topicNotes: note.types.map(([name]) => name),
     recommendations: [additions[l.day], v]
       .filter(Boolean)
@@ -140,6 +155,7 @@ const coverage = {
     modules: modules.length,
     chapters: topics.length,
     expandedTopics: Object.keys(notes).length,
+    diagrams: Object.keys(figures).length,
     comparisonTables: Object.keys(tables).length,
     explainedTerms: days.reduce((s, d) => s + d.topicNotes.length, 0),
     workedExamples: days.length * 2 + json('capstone').length,
@@ -168,7 +184,9 @@ console.log(
   summary.explainedTerms,
   'explanations,',
   summary.workedExamples,
-  'examples and',
+  'examples,',
+  summary.diagrams,
+  'diagrams and',
   summary.comparisonTables,
   'tables.',
 )

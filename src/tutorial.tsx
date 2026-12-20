@@ -1,7 +1,7 @@
 import '@fontsource-variable/inter/index.css'
 import '@fontsource-variable/space-grotesk/index.css'
 import './tutorial.css'
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Link, Navigate, useLocation } from 'react-router-dom'
 import {
@@ -19,8 +19,6 @@ import {
   ShieldCheck,
   CirclePlay,
   Lightbulb,
-  Cpu,
-  Database,
   Monitor,
   Fingerprint,
   Globe2,
@@ -48,6 +46,7 @@ import {
 } from './book'
 import { units, resourceLeads } from './course'
 import { CaseAid } from './Aids'
+import { Figure } from './Figures'
 import glossary from '../content/glossary.json'
 import openings from '../content/openings.json'
 import capstone from '../content/capstone.json'
@@ -64,10 +63,15 @@ function Dialog({
   children: ReactNode
 }) {
   const ref = useRef<HTMLDialogElement>(null)
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = ref.current!
+    const trigger = document.activeElement
     el.showModal()
-    return () => el.close()
+    return () => {
+      el.close()
+      if (trigger instanceof HTMLElement && trigger.isConnected)
+        trigger.focus({ preventScroll: true })
+    }
   }, [])
   return (
     <dialog
@@ -254,7 +258,7 @@ function Video({ video }: { video: Lecture }) {
     </div>
   )
 }
-type SelectVideo = (v: Lecture) => void
+type OpenMedia = (v: Lecture | number) => void
 function Poster({ c }: { c: Chapter }) {
   const Icon = icons[c.mod]
   return (
@@ -273,7 +277,7 @@ function Poster({ c }: { c: Chapter }) {
     </div>
   )
 }
-function Lectures({ c, select }: { c: Chapter; select: SelectVideo }) {
+function Lectures({ c, select }: { c: Chapter; select: OpenMedia }) {
   const [all, expand] = useState(false)
   const choices = c.units
     .map((u) => videosFor(u.day)[0])
@@ -400,7 +404,7 @@ function Comparison({ day }: { day: number }) {
     </table>
   )
 }
-function TopicBody({ t, index, select }: { t: Topic; index: number; select: SelectVideo }) {
+function TopicBody({ t, index, select }: { t: Topic; index: number; select: OpenMedia }) {
   const n = t.day,
     videos = videosFor(n)
   const terms = Object.entries(glossary).filter(([key]) =>
@@ -424,24 +428,7 @@ function TopicBody({ t, index, select }: { t: Topic; index: number; select: Sele
         {titleFor(n)}
       </h2>
       <p>{t.lead}</p>
-      {n === 1 && (
-        <div className="diagram" aria-label="From input through processing to saved data">
-          <span>
-            <Monitor />
-            Input
-          </span>
-          <ArrowRight />
-          <span>
-            <Cpu />
-            Processing
-          </span>
-          <ArrowRight />
-          <span>
-            <Database />
-            Storage
-          </span>
-        </div>
-      )}
+      <Figure day={n} open={select} />
       <dl className="keyterms">
         {t.types.map(([k, d]) => (
           <div key={k}>
@@ -546,7 +533,7 @@ function TopicBody({ t, index, select }: { t: Topic; index: number; select: Sele
     </article>
   )
 }
-function ChapterPage({ c, n, select }: { c: Chapter; n?: number; select: SelectVideo }) {
+function ChapterPage({ c, n, select }: { c: Chapter; n?: number; select: OpenMedia }) {
   const { key } = useLocation()
   const [topics, set] = useState<Topic[]>([]),
     [failed, fail] = useState(false)
@@ -610,7 +597,7 @@ function ChapterPage({ c, n, select }: { c: Chapter; n?: number; select: SelectV
     </div>
   )
 }
-function CourseIndex({ mod, select }: { mod?: number; select: SelectVideo }) {
+function CourseIndex({ mod, select }: { mod?: number; select: OpenMedia }) {
   return (
     <div className="outline">
       <div className="crumb">
@@ -663,7 +650,7 @@ function CourseIndex({ mod, select }: { mod?: number; select: SelectVideo }) {
 
 function Book() {
   const { pathname, key } = useLocation()
-  const [panel, show] = useState<'find' | 'menu' | Lecture>(),
+  const [panel, show] = useState<'find' | 'menu' | Lecture | number>(),
     [dark, theme] = useState(() => matchMedia('(prefers-color-scheme: dark)').matches)
   const day = Number(pathname.match(/^\/lesson\/(\d+)/)?.[1] ?? 0)
   const moduleIndex = Number(pathname.match(/^\/module\/(\d+)/)?.[1] ?? 0) - 1
@@ -735,13 +722,23 @@ function Book() {
       </div>
       {panel && (
         <Dialog
-          name={panel === 'find' ? 'Find a topic' : panel === 'menu' ? 'Chapters' : 'Video lecture'}
+          name={
+            typeof panel === 'number'
+              ? titleFor(panel)
+              : panel === 'find'
+                ? 'Find a topic'
+                : panel === 'menu'
+                  ? 'Chapters'
+                  : 'Video lecture'
+          }
           close={() => show(undefined)}
         >
           {panel === 'find' ? (
             <Find />
           ) : panel === 'menu' ? (
             <Outline active={c} />
+          ) : typeof panel === 'number' ? (
+            <Figure day={panel} />
           ) : (
             <Video video={panel} />
           )}

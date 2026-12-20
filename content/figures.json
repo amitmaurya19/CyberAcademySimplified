@@ -1,0 +1,3698 @@
+{
+  "1": {
+    "kind": "path",
+    "items": [
+      [
+        "pc",
+        "Type a letter",
+        "Keyboard input"
+      ],
+      [
+        "cpu",
+        "CPU at work",
+        "Edit in RAM"
+      ],
+      [
+        "ssd",
+        "Save the file",
+        "SSD storage"
+      ]
+    ],
+    "caption": "Pressing A changes the working copy in memory. Saving writes the letter to storage so it survives a restart."
+  },
+  "2": {
+    "kind": "layers",
+    "items": [
+      [
+        "Text editor",
+        "Asks to save a file"
+      ],
+      [
+        "Operating system",
+        "Checks the file permission"
+      ],
+      [
+        "Storage driver",
+        "Translates the request"
+      ],
+      [
+        "Physical drive",
+        "Writes the data"
+      ]
+    ],
+    "caption": "Follow a save request down through the layers. The application relies on the operating system to reach the physical drive."
+  },
+  "3": {
+    "kind": "virtual",
+    "items": [],
+    "caption": "Both virtual machines share one computer. The hypervisor assigns each guest its own view of the processor, memory and storage."
+  },
+  "4": {
+    "kind": "tree",
+    "items": [
+      [
+        "folder",
+        "/home/asha"
+      ],
+      [
+        "folder",
+        "Documents"
+      ],
+      [
+        "folder",
+        "Downloads"
+      ],
+      [
+        "file",
+        "notes.txt"
+      ]
+    ],
+    "caption": "The path /home/asha/notes.txt starts at the root. The file sits beside the two folders in Asha’s home directory."
+  },
+  "5": {
+    "kind": "fields",
+    "items": [
+      [
+        "Owner",
+        "rw-",
+        "4 + 2 = 6"
+      ],
+      [
+        "Group",
+        "r--",
+        "4"
+      ],
+      [
+        "Others",
+        "---",
+        "0"
+      ]
+    ],
+    "caption": "Read the three groups from left to right. Mode 640 gives the owner read and write access. Only the group gets an additional read grant."
+  },
+  "6": {
+    "kind": "path",
+    "items": [
+      [
+        "file",
+        "Input",
+        "Saved list"
+      ],
+      [
+        "code",
+        "Filter",
+        "Keep dates"
+      ],
+      [
+        "report",
+        "Output",
+        "Daily totals"
+      ]
+    ],
+    "caption": "A pipeline passes one step’s output into the next. A filter can keep the date from each row before a counter totals the rows for each day."
+  },
+  "7": {
+    "kind": "lan",
+    "items": [],
+    "caption": "The computer and phone share the same local network. The router forwards their traffic to other networks when needed."
+  },
+  "8": {
+    "kind": "osi",
+    "items": [],
+    "caption": "The four-layer TCP/IP model groups the top three OSI layers together and combines the two lowest layers. Trace the connectors to compare them."
+  },
+  "9": {
+    "kind": "fields",
+    "items": [
+      [
+        "Link",
+        "Frame",
+        "Next hop"
+      ],
+      [
+        "Internet",
+        "IP packet",
+        "Destination"
+      ],
+      [
+        "Transport",
+        "TCP",
+        "Port"
+      ],
+      [
+        "Application",
+        "HTTP",
+        "Page data"
+      ]
+    ],
+    "caption": "In this example a frame carries an IP packet. Inside the packet a TCP segment carries part of the HTTP message. Read inward from the left."
+  },
+  "10": {
+    "kind": "bits",
+    "items": [],
+    "caption": "Each highlighted position contributes its weight. The eight bits shown here form the last octet of 192.0.2.141."
+  },
+  "11": {
+    "kind": "subnet",
+    "items": [
+      [
+        "Block 1",
+        ".0 – .63",
+        "64 values"
+      ],
+      [
+        "Block 2",
+        ".64 – .127",
+        "64 values"
+      ],
+      [
+        "Block 3",
+        ".128 – .191",
+        "Includes .141"
+      ],
+      [
+        "Block 4",
+        ".192 – .255",
+        "64 values"
+      ]
+    ],
+    "caption": "A /26 divides this /24 into four equal blocks. Address .141 falls between the network address .128 and the broadcast address .191."
+  },
+  "12": {
+    "kind": "record",
+    "items": [
+      [
+        "2001:0db8",
+        "First two groups"
+      ],
+      [
+        "0000 × 5",
+        "Five zero groups"
+      ],
+      [
+        "0007",
+        "Final group"
+      ],
+      [
+        "2001:db8::7",
+        "Shortened address"
+      ]
+    ],
+    "caption": "The double colon stands for all five missing groups of zeroes. Expanding it restores eight groups of sixteen bits each."
+  },
+  "13": {
+    "kind": "sequence",
+    "items": [
+      [
+        "pc",
+        "Client"
+      ],
+      [
+        "server",
+        "Server"
+      ],
+      [
+        ">",
+        "SYN · request a connection"
+      ],
+      [
+        "<",
+        "SYN + ACK · acknowledge"
+      ],
+      [
+        ">",
+        "ACK · confirm"
+      ]
+    ],
+    "caption": "These three messages establish a TCP connection. Read downwards to follow time. UDP can send a datagram without this exchange."
+  },
+  "14": {
+    "kind": "sequence",
+    "items": [
+      [
+        "pc",
+        "Laptop"
+      ],
+      [
+        "router",
+        "Gateway"
+      ],
+      [
+        ">",
+        "ARP · Who has 192.0.2.1?"
+      ],
+      [
+        "<",
+        "Reply · My link address is A"
+      ],
+      [
+        ">",
+        "Frame sent to address A"
+      ]
+    ],
+    "caption": "The laptop broadcasts the first question on its local segment. The gateway replies with its link address, shown here as A."
+  },
+  "15": {
+    "kind": "sequence",
+    "items": [
+      [
+        "pc",
+        "Device"
+      ],
+      [
+        "server",
+        "DHCP server"
+      ],
+      [
+        ">",
+        "Discover"
+      ],
+      [
+        "<",
+        "Offer"
+      ],
+      [
+        ">",
+        "Request"
+      ],
+      [
+        "<",
+        "Acknowledge"
+      ]
+    ],
+    "caption": "A typical first IPv4 lease takes four messages. The offer proposes an address and the acknowledgement confirms the lease."
+  },
+  "16": {
+    "kind": "vlan",
+    "items": [],
+    "caption": "Staff and guest devices have separate VLANs. The trunk can carry both groups of frames while keeping their VLAN identifiers distinct."
+  },
+  "17": {
+    "kind": "fork",
+    "items": [
+      [
+        "router",
+        "Router",
+        "Route table"
+      ],
+      [
+        "server",
+        "192.0.2.0/24",
+        "Local subnet"
+      ],
+      [
+        "cloud",
+        "0.0.0.0/0",
+        "Default path"
+      ]
+    ],
+    "caption": "For 192.0.2.141 the /24 is more specific than the default. A destination with no more specific match uses the default path."
+  },
+  "18": {
+    "kind": "record",
+    "items": [
+      [
+        "10.0.0.8:5020",
+        "Private source"
+      ],
+      [
+        "192.0.2.5:6201",
+        "Translated source"
+      ],
+      [
+        "198.51.100.9:443",
+        "Remote service"
+      ]
+    ],
+    "caption": "A translation entry connects the private address and port with a public-facing pair. The destination service stays the same in this example."
+  },
+  "19": {
+    "kind": "sequence",
+    "items": [
+      [
+        "pc",
+        "Browser"
+      ],
+      [
+        "server",
+        "Web server"
+      ],
+      [
+        ">",
+        "GET /books"
+      ],
+      [
+        "<",
+        "200 OK + HTML"
+      ],
+      [
+        ">",
+        "GET /cover.png"
+      ],
+      [
+        "<",
+        "200 OK + image"
+      ]
+    ],
+    "caption": "One page can require several requests. The browser discovers the cover image while reading the HTML and requests it separately."
+  },
+  "20": {
+    "kind": "tunnel",
+    "items": [
+      [
+        "TLS protection"
+      ],
+      [
+        "pc",
+        "Browser"
+      ],
+      [
+        "server",
+        "Website"
+      ]
+    ],
+    "caption": "TLS protects the application data between these two endpoints. The browser checks the website’s identity before relying on the connection."
+  },
+  "21": {
+    "kind": "record",
+    "items": [
+      [
+        "10:04:02.100",
+        "Time captured"
+      ],
+      [
+        "192.0.2.18",
+        "Source address"
+      ],
+      [
+        "198.51.100.7",
+        "Destination address"
+      ],
+      [
+        "TCP · 443",
+        "Protocol and port"
+      ]
+    ],
+    "caption": "A packet summary shows endpoints and timing. Seeing a common port number alone cannot tell you the contents of a message."
+  },
+  "22": {
+    "kind": "path",
+    "items": [
+      [
+        "file",
+        "Plaintext",
+        "Readable note"
+      ],
+      [
+        "lock",
+        "Encryption",
+        "Uses a key"
+      ],
+      [
+        "secret",
+        "Ciphertext",
+        "Protected bytes"
+      ]
+    ],
+    "caption": "Encryption transforms readable information into protected bytes. The intended recipient needs the appropriate key to recover the message."
+  },
+  "23": {
+    "kind": "path",
+    "items": [
+      [
+        "shield",
+        "Trusted root",
+        "Trust anchor"
+      ],
+      [
+        "badge",
+        "Intermediate",
+        "Issuing authority"
+      ],
+      [
+        "page",
+        "Website",
+        "Site certificate"
+      ]
+    ],
+    "caption": "The arrows show who issues each certificate. To validate the website, the browser follows the chain back toward an accepted trust anchor."
+  },
+  "24": {
+    "kind": "tree",
+    "items": [
+      [
+        "folder",
+        "Project file"
+      ],
+      [
+        "net",
+        "Network map"
+      ],
+      [
+        "file",
+        "Traffic summary"
+      ],
+      [
+        "lock",
+        "File protection"
+      ]
+    ],
+    "caption": "These three views explain a design, an observed conversation and the protection of its saved record."
+  },
+  "25": {
+    "kind": "path",
+    "items": [
+      [
+        "pc",
+        "Application",
+        "Requests a page"
+      ],
+      [
+        "router",
+        "Gateway",
+        "Forwards traffic"
+      ],
+      [
+        "server",
+        "Website",
+        "Returns content"
+      ]
+    ],
+    "caption": "Reading a remote page involves a local application, a network path and a remote service. A problem in any one can interrupt the result."
+  },
+  "26": {
+    "kind": "scope",
+    "items": [
+      [
+        "Authorised review",
+        "Out of scope"
+      ],
+      [
+        "pc",
+        "School PC"
+      ],
+      [
+        "file",
+        "Sample logs"
+      ],
+      [
+        "cloud",
+        "Payment site"
+      ]
+    ],
+    "caption": "The dashed boundary marks what the school authorised. The payment service belongs to a separate provider and stays outside."
+  },
+  "27": {
+    "kind": "pair",
+    "items": [
+      [
+        "badge",
+        "Original record",
+        "Name and email"
+      ],
+      [
+        "file",
+        "Shared copy",
+        "Role only"
+      ]
+    ],
+    "caption": "A reviewer can explain a permission issue using the role alone. Remove identifying details from the copy before sharing."
+  },
+  "28": {
+    "kind": "cycle",
+    "items": [
+      [
+        "list",
+        "Register"
+      ],
+      [
+        "user",
+        "Assign"
+      ],
+      [
+        "review",
+        "Review"
+      ],
+      [
+        "archive",
+        "Retire"
+      ]
+    ],
+    "caption": "An asset record follows a device through its working life. A replacement starts its own record so the two histories stay separate."
+  },
+  "29": {
+    "kind": "record",
+    "items": [
+      [
+        "Host A",
+        "Recorded device"
+      ],
+      [
+        "443/tcp",
+        "Port and protocol"
+      ],
+      [
+        "open",
+        "State at that time"
+      ],
+      [
+        "https",
+        "Service label"
+      ]
+    ],
+    "caption": "Read each field of this saved classroom report separately. The service label is a clue that still needs support from the service owner."
+  },
+  "30": {
+    "kind": "join",
+    "items": [
+      [
+        "report",
+        "Finding",
+        "Two sources"
+      ],
+      [
+        "list",
+        "Register",
+        "Expected use"
+      ],
+      [
+        "file",
+        "App log",
+        "Observed use"
+      ]
+    ],
+    "caption": "An inventory explains what should run. A separate application record can support or qualify the service label in a report."
+  },
+  "31": {
+    "kind": "path",
+    "items": [
+      [
+        "file",
+        "CSV file",
+        "Original rows"
+      ],
+      [
+        "code",
+        "Validation",
+        "Check fields"
+      ],
+      [
+        "chart",
+        "Summary",
+        "Count records"
+      ]
+    ],
+    "caption": "Check column names and missing values before counting rows. Keep the original file unchanged so someone else can repeat the summary."
+  },
+  "32": {
+    "kind": "time",
+    "items": [
+      [
+        "09:00:01",
+        "Request observed",
+        "The client asks for a page."
+      ],
+      [
+        "09:00:02",
+        "Recording gap",
+        "The sensor misses one interval."
+      ],
+      [
+        "09:00:03",
+        "Page displayed",
+        "The browser records a result."
+      ]
+    ],
+    "caption": "A missing reply in a partial recording can coexist with a successful page load. The browser provides a second point of view."
+  },
+  "33": {
+    "kind": "fork",
+    "items": [
+      [
+        "web",
+        "One name",
+        "library.example"
+      ],
+      [
+        "server",
+        "Address A",
+        "192.0.2.11"
+      ],
+      [
+        "server",
+        "Address B",
+        "192.0.2.12"
+      ]
+    ],
+    "caption": "One service name can point to several addresses. An inventory should preserve that relationship instead of counting two unrelated websites."
+  },
+  "34": {
+    "kind": "matrix",
+    "items": [
+      [
+        "Read",
+        "Write",
+        "Manage"
+      ],
+      [
+        "Visitor",
+        "no",
+        "no",
+        "no"
+      ],
+      [
+        "Staff",
+        "yes",
+        "no",
+        "no"
+      ],
+      [
+        "Owner",
+        "yes",
+        "yes",
+        "yes"
+      ]
+    ],
+    "caption": "In this example staff can read a shared folder. Only its owner can change files or manage the share. Real access also depends on the underlying file permissions."
+  },
+  "35": {
+    "kind": "pair",
+    "items": [
+      [
+        "key",
+        "SSH",
+        "Admin session"
+      ],
+      [
+        "chart",
+        "SNMP",
+        "Device readings"
+      ]
+    ],
+    "caption": "A technician may need an administrative session while a monitoring service needs only selected measurements. The permissions should reflect those separate jobs."
+  },
+  "36": {
+    "kind": "path",
+    "items": [
+      [
+        "archive",
+        "Reports",
+        "Saved results"
+      ],
+      [
+        "inspect",
+        "Reviewer",
+        "Check context"
+      ],
+      [
+        "review",
+        "Owner",
+        "Plan a fix"
+      ]
+    ],
+    "caption": "A report from a vulnerability manager is one input to a decision. A human checks applicability and the owner schedules a correction."
+  },
+  "37": {
+    "kind": "record",
+    "items": [
+      [
+        "Asset L7",
+        "Affected device"
+      ],
+      [
+        "Package 2.4",
+        "Reported release"
+      ],
+      [
+        "Advisory 17",
+        "Reference to check"
+      ],
+      [
+        "Pending review",
+        "Current decision"
+      ]
+    ],
+    "caption": "A useful finding identifies the asset and release. The reviewer still needs to compare that release with the correct vendor advisory."
+  },
+  "38": {
+    "kind": "pair",
+    "items": [
+      [
+        "scan",
+        "Tool estimate",
+        "Possible issue"
+      ],
+      [
+        "file",
+        "Release record",
+        "Fix included"
+      ]
+    ],
+    "caption": "An older version label can remain after a vendor adds a correction. Match the exact package build with its maintenance record."
+  },
+  "39": {
+    "kind": "fork",
+    "items": [
+      [
+        "inspect",
+        "Advisory",
+        "Two labels"
+      ],
+      [
+        "pin",
+        "CVE",
+        "Specific issue"
+      ],
+      [
+        "layers",
+        "CWE",
+        "Weakness type"
+      ]
+    ],
+    "caption": "A CVE record identifies a particular disclosed issue. A CWE entry describes a category that can be shared by many issues."
+  },
+  "40": {
+    "kind": "pair",
+    "items": [
+      [
+        "lab",
+        "Training PC",
+        "Isolated copy"
+      ],
+      [
+        "server",
+        "Clinic service",
+        "Patient records"
+      ]
+    ],
+    "caption": "Two systems can share a technical severity score and still call for different urgency. Consider the people and data each service supports."
+  },
+  "41": {
+    "kind": "join",
+    "items": [
+      [
+        "review",
+        "Decision",
+        "Compare both"
+      ],
+      [
+        "list",
+        "Policy",
+        "Expected state"
+      ],
+      [
+        "file",
+        "Record",
+        "Actual state"
+      ]
+    ],
+    "caption": "The policy states the target. A dated record shows the observed state. Keep the difference visible when explaining your decision."
+  },
+  "42": {
+    "kind": "cycle",
+    "items": [
+      [
+        "inspect",
+        "Confirm"
+      ],
+      [
+        "settings",
+        "Correct"
+      ],
+      [
+        "review",
+        "Retest"
+      ],
+      [
+        "file",
+        "Record"
+      ]
+    ],
+    "caption": "A change needs a fresh check. Record what the check covered so later reviews can recognise a recurrence."
+  },
+  "43": {
+    "kind": "layers",
+    "items": [
+      [
+        "Decision",
+        "What needs attention first?"
+      ],
+      [
+        "Impact",
+        "Who could be affected?"
+      ],
+      [
+        "Evidence",
+        "Which record supports it?"
+      ],
+      [
+        "Action",
+        "Who will verify the change?"
+      ]
+    ],
+    "caption": "A busy reader starts with the decision. The evidence and action sections give the people responsible enough detail to follow up."
+  },
+  "44": {
+    "kind": "fork",
+    "items": [
+      [
+        "code",
+        "Parser",
+        "Saved table"
+      ],
+      [
+        "chart",
+        "Valid rows",
+        "Count once"
+      ],
+      [
+        "inspect",
+        "Exceptions",
+        "Review safely"
+      ]
+    ],
+    "caption": "An inventory total should account for rejected rows too. Keep a separate count of entries that the parser could not interpret."
+  },
+  "45": {
+    "kind": "time",
+    "items": [
+      [
+        "Before",
+        "Authorisation",
+        "Agree on the boundary and owner."
+      ],
+      [
+        "During",
+        "Review",
+        "Compare the records with the policy."
+      ],
+      [
+        "After",
+        "Verification",
+        "Check the change and its limits."
+      ]
+    ],
+    "caption": "A defensible report connects its conclusion to a defined scope, dated evidence and a later verification."
+  },
+  "46": {
+    "kind": "path",
+    "items": [
+      [
+        "user",
+        "Identity",
+        "Who are you?"
+      ],
+      [
+        "key",
+        "Sign in",
+        "Prove identity"
+      ],
+      [
+        "shield",
+        "Permission",
+        "What may you do?"
+      ]
+    ],
+    "caption": "A valid sign-in establishes an identity. The resource still checks whether that identity may perform the requested operation."
+  },
+  "47": {
+    "kind": "tree",
+    "items": [
+      [
+        "shield",
+        "Three factors"
+      ],
+      [
+        "key",
+        "Knowledge"
+      ],
+      [
+        "phone",
+        "Possession"
+      ],
+      [
+        "finger",
+        "Inherence"
+      ]
+    ],
+    "caption": "A password is something you know. A registered device is something you have. A fingerprint is a physical characteristic."
+  },
+  "48": {
+    "kind": "matrix",
+    "items": [
+      [
+        "Read",
+        "Edit",
+        "Publish"
+      ],
+      [
+        "Reader",
+        "yes",
+        "no",
+        "no"
+      ],
+      [
+        "Editor",
+        "yes",
+        "yes",
+        "no"
+      ],
+      [
+        "Publisher",
+        "yes",
+        "no",
+        "yes"
+      ]
+    ],
+    "caption": "Roles assign different sets of actions. Here a publisher can approve a release without being able to rewrite the content."
+  },
+  "49": {
+    "kind": "join",
+    "items": [
+      [
+        "secret",
+        "Verifier",
+        "Stored record"
+      ],
+      [
+        "key",
+        "Password",
+        "User input"
+      ],
+      [
+        "box",
+        "Salt",
+        "Unique value"
+      ]
+    ],
+    "caption": "A dedicated password hashing library combines the password with a unique salt. Store the resulting verifier, salt and required settings."
+  },
+  "50": {
+    "kind": "scope",
+    "items": [
+      [
+        "Live sign-in path",
+        "Separate copy"
+      ],
+      [
+        "phone",
+        "User device"
+      ],
+      [
+        "server",
+        "Login service"
+      ],
+      [
+        "archive",
+        "Backup"
+      ]
+    ],
+    "caption": "Request limits protect the live service. A stored backup sits outside that path and needs access restrictions of its own."
+  },
+  "51": {
+    "kind": "signal",
+    "items": [
+      [
+        "Failed logins per minute",
+        "Review at 5"
+      ],
+      [
+        "Minute"
+      ],
+      [
+        "5"
+      ],
+      [
+        "1",
+        "2",
+        "1",
+        "0",
+        "3",
+        "8",
+        "6",
+        "1"
+      ]
+    ],
+    "caption": "Each bar is one minute. The two bars above the dashed threshold deserve review, though the counts alone cannot explain what caused the failures."
+  },
+  "52": {
+    "kind": "tunnel",
+    "items": [
+      [
+        "Authenticated channel"
+      ],
+      [
+        "pc",
+        "Client"
+      ],
+      [
+        "server",
+        "Service"
+      ]
+    ],
+    "caption": "An authenticated channel binds the connection to the expected service. A device forwarding traffic along the path does not automatically become a trusted endpoint."
+  },
+  "53": {
+    "kind": "pair",
+    "items": [
+      [
+        "list",
+        "Approved record",
+        "Gateway → A"
+      ],
+      [
+        "pc",
+        "Observed cache",
+        "Gateway → B"
+      ]
+    ],
+    "caption": "The two link addresses disagree. A legitimate hardware change could explain this too, so compare the time and ownership records before deciding."
+  },
+  "54": {
+    "kind": "join",
+    "items": [
+      [
+        "shield",
+        "Site check",
+        "Both required"
+      ],
+      [
+        "badge",
+        "Name",
+        "Matches site"
+      ],
+      [
+        "file",
+        "Trust chain",
+        "Accepted root"
+      ]
+    ],
+    "caption": "A trusted issuer and a matching website name answer different questions. The browser also checks other conditions such as validity dates."
+  },
+  "55": {
+    "kind": "layers",
+    "items": [
+      [
+        "Claim",
+        "Access follows the new policy."
+      ],
+      [
+        "Observation",
+        "The service refused an edit."
+      ],
+      [
+        "Evidence",
+        "A dated decision record."
+      ],
+      [
+        "Limit",
+        "One role on one release."
+      ]
+    ],
+    "caption": "Trace the claim to an observation and its source. The final layer tells the reader how far the conclusion can reasonably extend."
+  },
+  "56": {
+    "kind": "scope",
+    "items": [
+      [
+        "Classroom material",
+        "Excluded"
+      ],
+      [
+        "book",
+        "Tool overview"
+      ],
+      [
+        "file",
+        "Sample report"
+      ],
+      [
+        "server",
+        "Live systems"
+      ]
+    ],
+    "caption": "The classroom review concerns written descriptions and prepared results. The presence of a tool name grants no authority over external systems."
+  },
+  "57": {
+    "kind": "record",
+    "items": [
+      [
+        "Release 4.1",
+        "Version under review"
+      ],
+      [
+        "Readers only",
+        "Role covered"
+      ],
+      [
+        "Edit refused",
+        "Recorded outcome"
+      ],
+      [
+        "Other roles",
+        "Still unverified"
+      ]
+    ],
+    "caption": "A validation result applies to the version, identity and action represented in the evidence. Other combinations remain open questions."
+  },
+  "58": {
+    "kind": "cycle",
+    "items": [
+      [
+        "list",
+        "Plan"
+      ],
+      [
+        "settings",
+        "Change"
+      ],
+      [
+        "check",
+        "Verify"
+      ],
+      [
+        "past",
+        "Monitor"
+      ]
+    ],
+    "caption": "A correction changes one state. Continued monitoring tells you whether a later release has reintroduced the old behaviour."
+  },
+  "59": {
+    "kind": "layers",
+    "items": [
+      [
+        "User account",
+        "Identity and groups"
+      ],
+      [
+        "File permissions",
+        "Allowed operations"
+      ],
+      [
+        "Running services",
+        "Processes with separate rights"
+      ],
+      [
+        "System updates",
+        "Maintained software base"
+      ]
+    ],
+    "caption": "Linux security combines account rights, file permissions, service configuration and maintenance. A change at one layer rarely covers all four."
+  },
+  "60": {
+    "kind": "tree",
+    "items": [
+      [
+        "shield",
+        "Windows PC"
+      ],
+      [
+        "user",
+        "Accounts"
+      ],
+      [
+        "settings",
+        "Policies"
+      ],
+      [
+        "file",
+        "Event logs"
+      ]
+    ],
+    "caption": "Accounts identify people and services. Policies constrain their actions. Event logs describe selected activity after it occurs."
+  },
+  "61": {
+    "kind": "policy",
+    "items": [
+      [
+        "user",
+        "Staff",
+        "Standard role"
+      ],
+      [
+        "folder",
+        "Own files",
+        "Edit allowed"
+      ],
+      [
+        "settings",
+        "System files",
+        "Edit denied"
+      ]
+    ],
+    "caption": "A standard user can change personal files. A request to change protected settings crosses a privilege boundary and requires separate authority."
+  },
+  "62": {
+    "kind": "tree",
+    "items": [
+      [
+        "net",
+        "College domain"
+      ],
+      [
+        "user",
+        "User"
+      ],
+      [
+        "people",
+        "Group"
+      ],
+      [
+        "pc",
+        "Computer"
+      ]
+    ],
+    "caption": "The directory represents people, groups and computers as different object types. A group can collect users without becoming a computer or a person."
+  },
+  "63": {
+    "kind": "pair",
+    "items": [
+      [
+        "book",
+        "LDAP",
+        "Directory lookup"
+      ],
+      [
+        "badge",
+        "Kerberos",
+        "Service ticket"
+      ]
+    ],
+    "caption": "Directory queries find information about objects. Kerberos supplies tickets that support authentication to services."
+  },
+  "64": {
+    "kind": "sequence",
+    "items": [
+      [
+        "pc",
+        "Workstation"
+      ],
+      [
+        "server",
+        "Ticket service"
+      ],
+      [
+        ">",
+        "Request a ticket for the file service"
+      ],
+      [
+        "<",
+        "Service ticket"
+      ]
+    ],
+    "caption": "The workstation can present a service ticket to the intended file service. Older authentication paths may follow a different exchange."
+  },
+  "65": {
+    "kind": "path",
+    "items": [
+      [
+        "user",
+        "Asha",
+        "Visiting tutor"
+      ],
+      [
+        "people",
+        "Readers",
+        "Group member"
+      ],
+      [
+        "folder",
+        "Handbook",
+        "Read allowed"
+      ]
+    ],
+    "caption": "Membership can explain access that never appears as a direct permission beside Asha’s name."
+  },
+  "66": {
+    "kind": "tree",
+    "items": [
+      [
+        "folder",
+        "Shared folder"
+      ],
+      [
+        "people",
+        "Readers"
+      ],
+      [
+        "people",
+        "Editors"
+      ],
+      [
+        "user",
+        "Direct owner"
+      ]
+    ],
+    "caption": "In a permission graph each connection needs a label. The two groups and the direct owner can reach the same folder through distinct grants."
+  },
+  "67": {
+    "kind": "pair",
+    "items": [
+      [
+        "people",
+        "Before",
+        "All staff may edit"
+      ],
+      [
+        "access",
+        "After",
+        "Named editors only"
+      ]
+    ],
+    "caption": "Reducing a broad grant keeps editing with those who need it. Check that other staff still have the reading access required for work."
+  },
+  "68": {
+    "kind": "time",
+    "items": [
+      [
+        "Join",
+        "Create identity",
+        "Assign the starting role."
+      ],
+      [
+        "Move",
+        "Change duties",
+        "Remove old grants and add new ones."
+      ],
+      [
+        "Leave",
+        "Close access",
+        "End active sessions and review copies."
+      ]
+    ],
+    "caption": "A change of duties is just as important as joining or leaving. Old rights can otherwise accumulate during a person’s career."
+  },
+  "69": {
+    "kind": "sequence",
+    "items": [
+      [
+        "user",
+        "Admin"
+      ],
+      [
+        "shield",
+        "Approval"
+      ],
+      [
+        ">",
+        "Request temporary privileges"
+      ],
+      [
+        "<",
+        "Grant for one hour"
+      ],
+      [
+        "<",
+        "Grant expires"
+      ]
+    ],
+    "caption": "A temporary role has a defined end. The person retains their ordinary identity after the additional permission expires."
+  },
+  "70": {
+    "kind": "join",
+    "items": [
+      [
+        "access",
+        "Access",
+        "Two checks"
+      ],
+      [
+        "finger",
+        "Identity",
+        "User verified"
+      ],
+      [
+        "list",
+        "Policy",
+        "Role permits"
+      ]
+    ],
+    "caption": "A successful sign-in and a matching permission both matter. Record the result against the resource so a later reviewer can follow the decision."
+  },
+  "71": {
+    "kind": "path",
+    "items": [
+      [
+        "pc",
+        "Browser",
+        "Asks for books"
+      ],
+      [
+        "server",
+        "Application",
+        "Checks access"
+      ],
+      [
+        "db",
+        "Database",
+        "Finds records"
+      ]
+    ],
+    "caption": "The browser asks the application for a reading list. The application decides which records it may request from storage."
+  },
+  "72": {
+    "kind": "webpage",
+    "items": [],
+    "caption": "HTML supplies the heading and button. CSS changes the appearance of the page. JavaScript can respond when a reader clicks the button."
+  },
+  "73": {
+    "kind": "sequence",
+    "items": [
+      [
+        "pc",
+        "Browser"
+      ],
+      [
+        "server",
+        "Web server"
+      ],
+      [
+        ">",
+        "GET /books"
+      ],
+      [
+        "<",
+        "200 OK · version A"
+      ],
+      [
+        ">",
+        "Has version A changed?"
+      ],
+      [
+        "<",
+        "304 · reuse saved copy"
+      ]
+    ],
+    "caption": "When a cached copy is still current, a conditional request can save the transfer of another complete response."
+  },
+  "74": {
+    "kind": "sequence",
+    "items": [
+      [
+        "pc",
+        "Browser"
+      ],
+      [
+        "server",
+        "Service"
+      ],
+      [
+        ">",
+        "Sign in"
+      ],
+      [
+        "<",
+        "Set a session cookie"
+      ],
+      [
+        ">",
+        "Next request with cookie"
+      ],
+      [
+        "<",
+        "Recognised session"
+      ]
+    ],
+    "caption": "The browser returns a matching cookie on later requests. The service uses the associated session to recognise the user."
+  },
+  "75": {
+    "kind": "path",
+    "items": [
+      [
+        "pc",
+        "Browser",
+        "Classroom app"
+      ],
+      [
+        "inspect",
+        "Proxy",
+        "Review point"
+      ],
+      [
+        "server",
+        "Service",
+        "Test records"
+      ]
+    ],
+    "caption": "An authorised review proxy sits between the classroom browser and service. A saved history can contain private values, so share only redacted examples."
+  },
+  "76": {
+    "kind": "pair",
+    "items": [
+      [
+        "page",
+        "200 OK",
+        "Page returned"
+      ],
+      [
+        "shield",
+        "403 Forbidden",
+        "Request refused"
+      ]
+    ],
+    "caption": "Two users can ask for the same page and receive different results because the server evaluates each user’s permissions."
+  },
+  "77": {
+    "kind": "cycle",
+    "items": [
+      [
+        "list",
+        "Scope"
+      ],
+      [
+        "shield",
+        "Policy"
+      ],
+      [
+        "inspect",
+        "Evidence"
+      ],
+      [
+        "review",
+        "Review"
+      ]
+    ],
+    "caption": "Each observation should answer a defined question about a rule. A new question outside the original scope needs a separate review."
+  },
+  "78": {
+    "kind": "tree",
+    "items": [
+      [
+        "book",
+        "Risk groups"
+      ],
+      [
+        "lock",
+        "Access control"
+      ],
+      [
+        "boxes",
+        "Supply chain"
+      ],
+      [
+        "bell",
+        "Alerting"
+      ]
+    ],
+    "caption": "These are three of the ten OWASP categories. They concern different stages of an application’s life, from selecting components to monitoring activity."
+  },
+  "79": {
+    "kind": "join",
+    "items": [
+      [
+        "db",
+        "Database",
+        "Bound query"
+      ],
+      [
+        "code",
+        "Template",
+        "Fixed query"
+      ],
+      [
+        "file",
+        "Parameter",
+        "Title value"
+      ]
+    ],
+    "caption": "A prepared query gives the database a fixed operation. The supplied book title travels separately as a value for that operation."
+  },
+  "80": {
+    "kind": "path",
+    "items": [
+      [
+        "chat",
+        "Comment",
+        "Typed text"
+      ],
+      [
+        "code",
+        "Encoding",
+        "For HTML text"
+      ],
+      [
+        "page",
+        "Browser",
+        "Visible words"
+      ]
+    ],
+    "caption": "For ordinary HTML text, encode special characters so the browser treats the comment as text. Other output contexts require different handling."
+  },
+  "81": {
+    "kind": "join",
+    "items": [
+      [
+        "shield",
+        "Decision",
+        "Check both"
+      ],
+      [
+        "badge",
+        "Session",
+        "Who signed in"
+      ],
+      [
+        "file",
+        "CSRF token",
+        "Request proof"
+      ]
+    ],
+    "caption": "The session identifies the user. A separate request check helps the server decide whether a sensitive action came through the intended form."
+  },
+  "82": {
+    "kind": "policy",
+    "items": [
+      [
+        "server",
+        "Service",
+        "Fetch image"
+      ],
+      [
+        "cloud",
+        "Media host",
+        "Approved"
+      ],
+      [
+        "db",
+        "Internal host",
+        "Refused"
+      ]
+    ],
+    "caption": "An image service limits its outgoing connections to approved media destinations. The server enforces that boundary before fetching a file."
+  },
+  "83": {
+    "kind": "policy",
+    "items": [
+      [
+        "user",
+        "Meera",
+        "Reader"
+      ],
+      [
+        "file",
+        "Her receipt",
+        "Read allowed"
+      ],
+      [
+        "file",
+        "Other receipt",
+        "Read denied"
+      ]
+    ],
+    "caption": "Both receipts have the same type. Their different owners explain the different outcomes for this reader."
+  },
+  "84": {
+    "kind": "record",
+    "items": [
+      [
+        "GET",
+        "Requested action"
+      ],
+      [
+        "/books/17",
+        "Specific resource"
+      ],
+      [
+        "200 OK",
+        "Response status"
+      ],
+      [
+        "application/json",
+        "Format of the body"
+      ]
+    ],
+    "caption": "A client requests a specific resource. The status describes the outcome and the content type tells the client how to interpret the response."
+  },
+  "85": {
+    "kind": "matrix",
+    "items": [
+      [
+        "View",
+        "Update",
+        "Export"
+      ],
+      [
+        "Reader",
+        "yes",
+        "no",
+        "no"
+      ],
+      [
+        "Editor",
+        "yes",
+        "yes",
+        "no"
+      ],
+      [
+        "Auditor",
+        "yes",
+        "no",
+        "yes"
+      ]
+    ],
+    "caption": "This example checks which functions a role may use. A second decision must check the particular record and fields involved."
+  },
+  "86": {
+    "kind": "fields",
+    "items": [
+      [
+        "Header",
+        "Algorithm",
+        "Metadata"
+      ],
+      [
+        "Payload",
+        "Claims",
+        "Identity data"
+      ],
+      [
+        "Signature",
+        "Proof",
+        "Integrity"
+      ]
+    ],
+    "caption": "A signed JWT commonly has three parts. Reading a claim does not establish that it is genuine. The service must validate the token first."
+  },
+  "87": {
+    "kind": "fork",
+    "items": [
+      [
+        "badge",
+        "Issuer",
+        "Tokens"
+      ],
+      [
+        "user",
+        "ID token",
+        "Signed-in user"
+      ],
+      [
+        "server",
+        "Access token",
+        "API access"
+      ]
+    ],
+    "caption": "The client uses an ID token to learn about the signed-in user. An access token is intended for the resource service."
+  },
+  "88": {
+    "kind": "cells",
+    "items": [],
+    "caption": "The shaded areas represent overlapping Wi-Fi coverage. The phone can hear both access points, but in this example it connects to A."
+  },
+  "89": {
+    "kind": "pair",
+    "items": [
+      [
+        "key",
+        "Personal",
+        "Household access"
+      ],
+      [
+        "badge",
+        "Enterprise",
+        "Individual identities"
+      ]
+    ],
+    "caption": "A home network may use a shared password. An enterprise deployment can authenticate each employee separately and withdraw one person’s access."
+  },
+  "90": {
+    "kind": "pair",
+    "items": [
+      [
+        "router",
+        "Library Wi-Fi",
+        "Approved device"
+      ],
+      [
+        "router",
+        "Library Wi-Fi",
+        "Unknown device"
+      ]
+    ],
+    "caption": "Two access points can advertise the same name. Check the organisation’s approved configuration before relying on the label."
+  },
+  "91": {
+    "kind": "scope",
+    "items": [
+      [
+        "Staff network",
+        "Separate zone"
+      ],
+      [
+        "pc",
+        "School PC"
+      ],
+      [
+        "print",
+        "Printer"
+      ],
+      [
+        "phone",
+        "Guest phone"
+      ]
+    ],
+    "caption": "The guest phone can use a separate network while staff retain access to the printer. A network name alone cannot prove the separation works."
+  },
+  "92": {
+    "kind": "layers",
+    "items": [
+      [
+        "Software as a service",
+        "Provider runs the application"
+      ],
+      [
+        "Platform as a service",
+        "Provider runs the runtime"
+      ],
+      [
+        "Infrastructure as a service",
+        "Provider runs the hardware"
+      ]
+    ],
+    "caption": "In this comparison the managed portion grows from the bottom upward. The customer still chooses who may use the service and its data."
+  },
+  "93": {
+    "kind": "join",
+    "items": [
+      [
+        "shield",
+        "Cloud policy",
+        "Decision"
+      ],
+      [
+        "user",
+        "Principal",
+        "Who asks"
+      ],
+      [
+        "folder",
+        "Resource",
+        "What is used"
+      ]
+    ],
+    "caption": "A cloud access decision combines the requesting identity and the target resource with the requested action and any applicable conditions."
+  },
+  "94": {
+    "kind": "scope",
+    "items": [
+      [
+        "Private network",
+        "Public entry"
+      ],
+      [
+        "server",
+        "Application"
+      ],
+      [
+        "db",
+        "Database"
+      ],
+      [
+        "web",
+        "Gateway"
+      ]
+    ],
+    "caption": "The public gateway accepts browser connections. In this design only the application has a permitted path to the private database."
+  },
+  "95": {
+    "kind": "tree",
+    "items": [
+      [
+        "cloud",
+        "Cloud review"
+      ],
+      [
+        "list",
+        "Inventory"
+      ],
+      [
+        "settings",
+        "Configuration"
+      ],
+      [
+        "file",
+        "Activity logs"
+      ]
+    ],
+    "caption": "Use inventory to define coverage, configuration to describe current settings and activity logs to check what took place."
+  },
+  "96": {
+    "kind": "fork",
+    "items": [
+      [
+        "box",
+        "One image",
+        "Read-only base"
+      ],
+      [
+        "server",
+        "Container A",
+        "Own changes"
+      ],
+      [
+        "server",
+        "Container B",
+        "Own changes"
+      ]
+    ],
+    "caption": "Two containers can start from the same image. Their writable layers are separate unless the design deliberately shares storage."
+  },
+  "97": {
+    "kind": "layers",
+    "items": [
+      [
+        "Process identity",
+        "Limit application privileges"
+      ],
+      [
+        "Container settings",
+        "Restrict mounts and secrets"
+      ],
+      [
+        "Base image",
+        "Choose a maintained release"
+      ]
+    ],
+    "caption": "A trusted starting image is only one layer. The running workload also needs appropriate permissions and storage boundaries."
+  },
+  "98": {
+    "kind": "record",
+    "items": [
+      [
+        "library-a",
+        "Component name"
+      ],
+      [
+        "2.3.0",
+        "Installed release"
+      ],
+      [
+        "2.3.1",
+        "Listed correction"
+      ],
+      [
+        "Image A",
+        "Report scope"
+      ]
+    ],
+    "caption": "This fictional report identifies a component within one image. Verify the advisory and the image actually deployed before drawing a conclusion."
+  },
+  "99": {
+    "kind": "fork",
+    "items": [
+      [
+        "net",
+        "Service",
+        "Stable name"
+      ],
+      [
+        "boxes",
+        "Pod A",
+        "Ready"
+      ],
+      [
+        "boxes",
+        "Pod B",
+        "Ready"
+      ]
+    ],
+    "caption": "A Kubernetes Service can direct traffic to multiple ready Pods. The service name can stay the same when an individual Pod is replaced."
+  },
+  "100": {
+    "kind": "layers",
+    "items": [
+      [
+        "App",
+        "Displays the user interface"
+      ],
+      [
+        "Framework",
+        "Provides platform services"
+      ],
+      [
+        "Operating system",
+        "Enforces app isolation"
+      ],
+      [
+        "Phone hardware",
+        "Camera and storage"
+      ]
+    ],
+    "caption": "A mobile app normally reaches the camera through a platform service. The operating system mediates access to that capability."
+  },
+  "101": {
+    "kind": "policy",
+    "items": [
+      [
+        "phone",
+        "Photo app",
+        "User choice"
+      ],
+      [
+        "camera",
+        "Camera",
+        "Allowed"
+      ],
+      [
+        "pin",
+        "Location",
+        "Refused"
+      ]
+    ],
+    "caption": "Taking a picture and attaching a location are separate capabilities. A user can permit the camera and keep location private."
+  },
+  "102": {
+    "kind": "join",
+    "items": [
+      [
+        "report",
+        "Review",
+        "Compare both"
+      ],
+      [
+        "file",
+        "Static report",
+        "Declared use"
+      ],
+      [
+        "phone",
+        "Observation",
+        "Actual use"
+      ]
+    ],
+    "caption": "A declared permission shows what the app may request. An observation from an approved session helps establish what it actually used."
+  },
+  "103": {
+    "kind": "cycle",
+    "items": [
+      [
+        "shield",
+        "Standard"
+      ],
+      [
+        "list",
+        "Criteria"
+      ],
+      [
+        "inspect",
+        "Review"
+      ],
+      [
+        "check",
+        "Recheck"
+      ]
+    ],
+    "caption": "A mobile security standard organises requirements. Link each one to evidence for a specific release and review again after changes."
+  },
+  "104": {
+    "kind": "path",
+    "items": [
+      [
+        "tower",
+        "Sensor",
+        "Temperature"
+      ],
+      [
+        "router",
+        "Gateway",
+        "Collect readings"
+      ],
+      [
+        "cloud",
+        "Cloud service",
+        "Show trends"
+      ]
+    ],
+    "caption": "A room sensor reports temperature to a gateway. The gateway can send a summary onward, saving bandwidth and limiting the data shared."
+  },
+  "105": {
+    "kind": "fork",
+    "items": [
+      [
+        "server",
+        "MQTT broker",
+        "Room topic"
+      ],
+      [
+        "phone",
+        "Phone",
+        "Subscriber"
+      ],
+      [
+        "pc",
+        "Dashboard",
+        "Subscriber"
+      ]
+    ],
+    "caption": "The broker receives a published reading and forwards it to clients subscribed to its topic. The sensor need not address every display individually."
+  },
+  "106": {
+    "kind": "tree",
+    "items": [
+      [
+        "settings",
+        "Device care"
+      ],
+      [
+        "lock",
+        "Device identity"
+      ],
+      [
+        "boxes",
+        "Safe updates"
+      ],
+      [
+        "bell",
+        "Monitoring"
+      ]
+    ],
+    "caption": "An identity tells the service which device is reporting. Updates maintain the device and monitoring helps reveal when it stops behaving normally."
+  },
+  "107": {
+    "kind": "scope",
+    "items": [
+      [
+        "Trusted controls",
+        "Untrusted input"
+      ],
+      [
+        "shield",
+        "Tool policy"
+      ],
+      [
+        "user",
+        "Approver"
+      ],
+      [
+        "file",
+        "Document"
+      ]
+    ],
+    "caption": "A document may supply useful information. Instructions inside it have no authority to grant a model access to a protected tool."
+  },
+  "108": {
+    "kind": "pair",
+    "items": [
+      [
+        "chat",
+        "Test input",
+        "Fictional note"
+      ],
+      [
+        "review",
+        "Expected result",
+        "Summary only"
+      ]
+    ],
+    "caption": "The assistant is asked to summarise a fictional note. Compare its response with the agreed purpose and check for unintended actions."
+  },
+  "109": {
+    "kind": "path",
+    "items": [
+      [
+        "phone",
+        "Mobile client",
+        "Requests data"
+      ],
+      [
+        "shield",
+        "API policy",
+        "Checks owner"
+      ],
+      [
+        "db",
+        "Record",
+        "Approved fields"
+      ]
+    ],
+    "caption": "Follow a single record across the application. The API checks the owner and selects the fields the client may receive."
+  },
+  "110": {
+    "kind": "path",
+    "items": [
+      [
+        "tower",
+        "Room sensor",
+        "Individual values"
+      ],
+      [
+        "cloud",
+        "Cloud summary",
+        "Daily average"
+      ],
+      [
+        "page",
+        "Public page",
+        "Summary only"
+      ]
+    ],
+    "caption": "The public page needs a daily average. Aggregation allows it to answer the question without exposing each individual reading."
+  },
+  "111": {
+    "kind": "policy",
+    "items": [
+      [
+        "wall",
+        "Firewall",
+        "Docs service"
+      ],
+      [
+        "user",
+        "Staff",
+        "Allow HTTPS"
+      ],
+      [
+        "phone",
+        "Guest",
+        "Deny access"
+      ]
+    ],
+    "caption": "The same service receives different decisions because the requests come from different zones. A port number alone cannot decide access."
+  },
+  "112": {
+    "kind": "layers",
+    "items": [
+      [
+        "Identity",
+        "Which person or device?"
+      ],
+      [
+        "Application",
+        "Which service is in use?"
+      ],
+      [
+        "Network",
+        "Which addresses and ports?"
+      ]
+    ],
+    "caption": "A firewall can add identity and application context to network details. Accurate classification depends on which signals are available."
+  },
+  "113": {
+    "kind": "path",
+    "items": [
+      [
+        "phone",
+        "Guest device",
+        "New request"
+      ],
+      [
+        "wall",
+        "Guest interface",
+        "Check rules"
+      ],
+      [
+        "web",
+        "Public site",
+        "Allowed path"
+      ]
+    ],
+    "caption": "The guest request enters the firewall through the guest interface. This is where the example’s ordinary inbound interface rules apply."
+  },
+  "114": {
+    "kind": "tunnel",
+    "items": [
+      [
+        "VPN tunnel"
+      ],
+      [
+        "pc",
+        "Remote user"
+      ],
+      [
+        "router",
+        "Gateway"
+      ]
+    ],
+    "caption": "The protected tunnel ends at the gateway. Application encryption can continue protecting the data beyond that point."
+  },
+  "115": {
+    "kind": "fields",
+    "items": [
+      [
+        "Outer IP",
+        "Gateways",
+        "Delivery"
+      ],
+      [
+        "ESP",
+        "Protection",
+        "IPsec"
+      ],
+      [
+        "Inner IP",
+        "Original",
+        "Packet"
+      ]
+    ],
+    "caption": "In a simplified IPsec tunnel the outer addresses route the packet between gateways. ESP protects the original packet inside."
+  },
+  "116": {
+    "kind": "fork",
+    "items": [
+      [
+        "pc",
+        "Remote PC",
+        "Split tunnel"
+      ],
+      [
+        "router",
+        "Office site",
+        "Via VPN"
+      ],
+      [
+        "web",
+        "Public site",
+        "Direct route"
+      ]
+    ],
+    "caption": "This split tunnel routes the office service through the VPN and allows a public site to use the local connection."
+  },
+  "117": {
+    "kind": "sensors",
+    "items": [],
+    "caption": "The top sensor watches a copy while traffic continues. The lower sensor sits directly in the path and can stop traffic before it reaches the server."
+  },
+  "118": {
+    "kind": "signal",
+    "items": [
+      [
+        "Events per interval",
+        "Alert at 7"
+      ],
+      [
+        "Interval"
+      ],
+      [
+        "7"
+      ],
+      [
+        "2",
+        "3",
+        "2",
+        "3",
+        "9",
+        "3",
+        "2",
+        "3"
+      ]
+    ],
+    "caption": "The fifth interval is unusual compared with its neighbours. A threshold groups the events for review. Context helps distinguish a service change from a problem."
+  },
+  "119": {
+    "kind": "detections",
+    "items": [],
+    "caption": "Each square represents one event. Ten alerts covered eight of sixteen relevant events. Precision is 80% and recall is 50% in this example."
+  },
+  "120": {
+    "kind": "path",
+    "items": [
+      [
+        "file",
+        "Packet source",
+        "Recording"
+      ],
+      [
+        "scan",
+        "Snort engine",
+        "Inspect traffic"
+      ],
+      [
+        "bell",
+        "Alert",
+        "Matching rule"
+      ]
+    ],
+    "caption": "Snort receives data through its acquisition layer. An inspector interprets the protocol and a matching rule can produce an alert."
+  },
+  "121": {
+    "kind": "record",
+    "items": [
+      [
+        "event_type: alert",
+        "Record type"
+      ],
+      [
+        "flow_id: 42",
+        "Conversation link"
+      ],
+      [
+        "signature: demo",
+        "Rule description"
+      ],
+      [
+        "action: allowed",
+        "Recorded action"
+      ]
+    ],
+    "caption": "This simplified Suricata EVE entry shows a match while the action still says allowed. A detection and a block are distinct outcomes."
+  },
+  "122": {
+    "kind": "fork",
+    "items": [
+      [
+        "file",
+        "Same sample",
+        "Known records"
+      ],
+      [
+        "scan",
+        "Snort",
+        "Review results"
+      ],
+      [
+        "scan",
+        "Suricata",
+        "Review results"
+      ]
+    ],
+    "caption": "Give both engines the same approved input. Compare meaningful matches and processing loss alongside the number of alerts."
+  },
+  "123": {
+    "kind": "path",
+    "items": [
+      [
+        "pc",
+        "Agent",
+        "Collect logs"
+      ],
+      [
+        "server",
+        "Manager",
+        "Apply rules"
+      ],
+      [
+        "db",
+        "Indexer",
+        "Store alerts"
+      ]
+    ],
+    "caption": "Follow one event from the device to the manager and indexer. The Wazuh dashboard queries the stored records."
+  },
+  "124": {
+    "kind": "join",
+    "items": [
+      [
+        "chart",
+        "Dashboard",
+        "Common view"
+      ],
+      [
+        "pc",
+        "Windows",
+        "Logon event"
+      ],
+      [
+        "server",
+        "Linux",
+        "Service log"
+      ]
+    ],
+    "caption": "Records from two operating systems can appear in the same view. Keep their source names and field meanings when comparing them."
+  },
+  "125": {
+    "kind": "pair",
+    "items": [
+      [
+        "file",
+        "Baseline",
+        "Owner A · 3 KB"
+      ],
+      [
+        "inspect",
+        "Later record",
+        "Owner B · 3 KB"
+      ]
+    ],
+    "caption": "The file size is unchanged but the owner differs. File integrity monitoring can track metadata as well as changes to file contents."
+  },
+  "126": {
+    "kind": "join",
+    "items": [
+      [
+        "shield",
+        "Access",
+        "One resource"
+      ],
+      [
+        "badge",
+        "User",
+        "Role verified"
+      ],
+      [
+        "pc",
+        "Device",
+        "Meets policy"
+      ]
+    ],
+    "caption": "A recognised identity and an acceptable device state support one access decision. A new resource or changed condition can require reassessment."
+  },
+  "127": {
+    "kind": "fork",
+    "items": [
+      [
+        "pc",
+        "Work laptop",
+        "Two paths"
+      ],
+      [
+        "cloud",
+        "Public web",
+        "Web gateway"
+      ],
+      [
+        "lock",
+        "Private app",
+        "ZTNA broker"
+      ]
+    ],
+    "caption": "A secure web gateway can mediate public browsing. A private access broker applies policy for an approved internal application."
+  },
+  "128": {
+    "kind": "pair",
+    "items": [
+      [
+        "web",
+        "ZIA",
+        "Internet access"
+      ],
+      [
+        "lock",
+        "ZPA",
+        "Private apps"
+      ]
+    ],
+    "caption": "These services address different destinations. The access policy and logs to review depend on whether the resource is public or private."
+  },
+  "129": {
+    "kind": "path",
+    "items": [
+      [
+        "router",
+        "VPN",
+        "Connect user"
+      ],
+      [
+        "wall",
+        "Firewall",
+        "Permit route"
+      ],
+      [
+        "shield",
+        "Application",
+        "Check role"
+      ]
+    ],
+    "caption": "A successful tunnel and a permitted network path can still end in an application refusal. Each decision belongs to a different control."
+  },
+  "130": {
+    "kind": "scope",
+    "items": [
+      [
+        "Clinic services",
+        "Guest zone"
+      ],
+      [
+        "pc",
+        "Reception"
+      ],
+      [
+        "db",
+        "Records"
+      ],
+      [
+        "phone",
+        "Visitor"
+      ]
+    ],
+    "caption": "The reception desk uses a controlled application path to patient records. Guests need internet access and stay outside the clinic service zone."
+  },
+  "131": {
+    "kind": "path",
+    "items": [
+      [
+        "file",
+        "Event",
+        "One log entry"
+      ],
+      [
+        "bell",
+        "Alert",
+        "Needs review"
+      ],
+      [
+        "case",
+        "Incident",
+        "Confirmed case"
+      ]
+    ],
+    "caption": "An alert directs attention to an event. Only cases that meet the organisation’s criteria become incidents."
+  },
+  "132": {
+    "kind": "path",
+    "items": [
+      [
+        "archive",
+        "Collect",
+        "Source records"
+      ],
+      [
+        "layers",
+        "Normalise",
+        "Common fields"
+      ],
+      [
+        "chart",
+        "Correlate",
+        "Related events"
+      ]
+    ],
+    "caption": "A SIEM aligns field names so records from different systems can be compared. Keep links back to the original messages."
+  },
+  "133": {
+    "kind": "record",
+    "items": [
+      [
+        "08:15:00 UTC",
+        "Event time"
+      ],
+      [
+        "DESK-07",
+        "Reporting machine"
+      ],
+      [
+        "support",
+        "Account name"
+      ],
+      [
+        "success",
+        "Reported outcome"
+      ]
+    ],
+    "caption": "Time, host, account and outcome give one event context. A successful session still does not identify the human behind a shared account."
+  },
+  "134": {
+    "kind": "time",
+    "items": [
+      [
+        "09:01",
+        "4625 · failed logon",
+        "An attempt failed on the host."
+      ],
+      [
+        "09:03",
+        "4624 · successful logon",
+        "A session was created."
+      ],
+      [
+        "09:04",
+        "4688 · process creation",
+        "A program started."
+      ]
+    ],
+    "caption": "The time order is visible. Check account, host and session identifiers before treating these three Windows events as one story."
+  },
+  "135": {
+    "kind": "record",
+    "items": [
+      [
+        "_SYSTEMD_UNIT",
+        "Service name"
+      ],
+      [
+        "_BOOT_ID",
+        "Specific start-up"
+      ],
+      [
+        "_PID",
+        "Process identifier"
+      ],
+      [
+        "MESSAGE",
+        "Reported text"
+      ]
+    ],
+    "caption": "The journal stores context alongside a message. The boot identifier helps separate records from different restarts of the same host."
+  },
+  "136": {
+    "kind": "join",
+    "items": [
+      [
+        "clock",
+        "Timeline",
+        "Request Q7"
+      ],
+      [
+        "server",
+        "Service",
+        "Q7 at 09:00"
+      ],
+      [
+        "file",
+        "App log",
+        "Q7 at 09:01"
+      ]
+    ],
+    "caption": "A shared request identifier supports joining two records. The one-minute time difference may reflect processing or collection delay."
+  },
+  "137": {
+    "kind": "fork",
+    "items": [
+      [
+        "find",
+        "Hypothesis",
+        "Old account"
+      ],
+      [
+        "past",
+        "Retired",
+        "Before login?"
+      ],
+      [
+        "list",
+        "Inventory",
+        "Still current?"
+      ]
+    ],
+    "caption": "A session after a retirement date needs investigation. An outdated inventory is a competing explanation worth checking independently."
+  },
+  "138": {
+    "kind": "layers",
+    "items": [
+      [
+        "Tactic",
+        "The goal being pursued"
+      ],
+      [
+        "Technique",
+        "The general behaviour"
+      ],
+      [
+        "Sub-technique",
+        "A more specific form"
+      ]
+    ],
+    "caption": "An ATT&CK mapping can describe behaviour at several levels. Add specificity only when the evidence supports it."
+  },
+  "139": {
+    "kind": "time",
+    "items": [
+      [
+        "09:00",
+        "Migration starts",
+        "Approved service change."
+      ],
+      [
+        "09:03",
+        "Three devices report failures",
+        "All use the previous setting."
+      ],
+      [
+        "09:10",
+        "Successful session",
+        "Identity still needs checking."
+      ]
+    ],
+    "caption": "Events close together can have different causes. Verify whether the successful session actually belongs to an affected device."
+  },
+  "140": {
+    "kind": "cycle",
+    "items": [
+      [
+        "list",
+        "Prepare"
+      ],
+      [
+        "bell",
+        "Detect"
+      ],
+      [
+        "shield",
+        "Respond"
+      ],
+      [
+        "past",
+        "Recover"
+      ]
+    ],
+    "caption": "A response team prepares before an incident and uses recovery lessons to improve its next response. Several activities can overlap."
+  },
+  "141": {
+    "kind": "pair",
+    "items": [
+      [
+        "bell",
+        "Many alerts",
+        "Training room"
+      ],
+      [
+        "case",
+        "One alert",
+        "Critical clinic"
+      ]
+    ],
+    "caption": "The number of alerts is a poor substitute for impact. A single credible interruption to a critical service can deserve priority."
+  },
+  "142": {
+    "kind": "tree",
+    "items": [
+      [
+        "inspect",
+        "Investigation"
+      ],
+      [
+        "settings",
+        "Trigger"
+      ],
+      [
+        "people",
+        "Affected users"
+      ],
+      [
+        "review",
+        "Prevention"
+      ]
+    ],
+    "caption": "A release can trigger a problem, broad permissions can increase its reach and a missing check can explain why it escaped review."
+  },
+  "143": {
+    "kind": "path",
+    "items": [
+      [
+        "archive",
+        "Original",
+        "Protected copy"
+      ],
+      [
+        "file",
+        "Working copy",
+        "Verify integrity"
+      ],
+      [
+        "inspect",
+        "Review",
+        "Record findings"
+      ]
+    ],
+    "caption": "An examiner works on a verified copy and preserves the original. Document each handover, including who held the item and when."
+  },
+  "144": {
+    "kind": "layers",
+    "items": [
+      [
+        "Document",
+        "The content a user reads"
+      ],
+      [
+        "File system",
+        "Names and metadata"
+      ],
+      [
+        "Partition",
+        "Defined region of storage"
+      ],
+      [
+        "Disk",
+        "Underlying storage device"
+      ]
+    ],
+    "caption": "A file name belongs to the file system. The bytes it refers to can be stored in more than one region of the device."
+  },
+  "145": {
+    "kind": "tree",
+    "items": [
+      [
+        "folder",
+        "Autopsy case"
+      ],
+      [
+        "ssd",
+        "Disk image"
+      ],
+      [
+        "find",
+        "Search results"
+      ],
+      [
+        "clock",
+        "Timeline"
+      ]
+    ],
+    "caption": "The image is the case source. Search results and timeline entries are derived views that should remain traceable to that source."
+  },
+  "146": {
+    "kind": "pair",
+    "items": [
+      [
+        "cpu",
+        "Memory",
+        "Running session"
+      ],
+      [
+        "ssd",
+        "Disk",
+        "Saved program"
+      ]
+    ],
+    "caption": "A program file may remain on disk after its running process has gone. A memory image captures a moment in that changing state."
+  },
+  "147": {
+    "kind": "path",
+    "items": [
+      [
+        "archive",
+        "Memory image",
+        "Recorded bytes"
+      ],
+      [
+        "layers",
+        "Symbols",
+        "Explain layout"
+      ],
+      [
+        "list",
+        "Plugin output",
+        "Process records"
+      ]
+    ],
+    "caption": "A memory analysis framework uses the operating system’s structure information to interpret captured bytes. The result depends on the image and build."
+  },
+  "148": {
+    "kind": "join",
+    "items": [
+      [
+        "review",
+        "Explanation",
+        "Check timing"
+      ],
+      [
+        "cpu",
+        "Memory",
+        "Reporter active"
+      ],
+      [
+        "clock",
+        "Job log",
+        "Scheduled run"
+      ]
+    ],
+    "caption": "A process in memory and a scheduled job record may describe the same activity. Confirm host and time because process numbers can be reused."
+  },
+  "149": {
+    "kind": "tree",
+    "items": [
+      [
+        "book",
+        "Effects"
+      ],
+      [
+        "lock",
+        "Loss of access"
+      ],
+      [
+        "inspect",
+        "Privacy loss"
+      ],
+      [
+        "settings",
+        "Disruption"
+      ]
+    ],
+    "caption": "Classify harmful software by the effect being considered. A single incident may affect privacy and availability together."
+  },
+  "150": {
+    "kind": "tree",
+    "items": [
+      [
+        "file",
+        "File description"
+      ],
+      [
+        "finger",
+        "File digest"
+      ],
+      [
+        "code",
+        "Readable text"
+      ],
+      [
+        "list",
+        "Imports"
+      ]
+    ],
+    "caption": "A file digest identifies bytes. Text and imports suggest possible capabilities. These observations alone cannot establish execution."
+  },
+  "151": {
+    "kind": "time",
+    "items": [
+      [
+        "10:00",
+        "Editor opens",
+        "Classroom document selected."
+      ],
+      [
+        "10:01",
+        "Temporary file created",
+        "An ordinary save begins."
+      ],
+      [
+        "10:02",
+        "Document saved",
+        "The temporary file is removed."
+      ]
+    ],
+    "caption": "A sequence of ordinary file events explains how an editor can save a document. One event viewed alone might give a misleading impression."
+  },
+  "152": {
+    "kind": "fork",
+    "items": [
+      [
+        "code",
+        "Score ≥ 50?",
+        "Decision"
+      ],
+      [
+        "check",
+        "Pass",
+        "Score 73"
+      ],
+      [
+        "book",
+        "Review",
+        "Score 42"
+      ]
+    ],
+    "caption": "A compiled teaching program can choose between two paths based on one comparison. Both paths return a message to the caller."
+  },
+  "153": {
+    "kind": "join",
+    "items": [
+      [
+        "find",
+        "Match",
+        "Both required"
+      ],
+      [
+        "file",
+        "Heading",
+        "School name"
+      ],
+      [
+        "book",
+        "Label",
+        "Exercise"
+      ]
+    ],
+    "caption": "A worksheet rule requiring both features ignores blank school letterhead. A match means the defined condition was satisfied."
+  },
+  "154": {
+    "kind": "tree",
+    "items": [
+      [
+        "book",
+        "Legal review"
+      ],
+      [
+        "file",
+        "Authority"
+      ],
+      [
+        "shield",
+        "Data handling"
+      ],
+      [
+        "calendar",
+        "Effective date"
+      ]
+    ],
+    "caption": "Start with the permitted activity, the information involved and the relevant date. Use the official sources below to check which provisions apply."
+  },
+  "155": {
+    "kind": "join",
+    "items": [
+      [
+        "case",
+        "Case review",
+        "Two clues"
+      ],
+      [
+        "list",
+        "Inventory",
+        "Known release"
+      ],
+      [
+        "clock",
+        "Schedule",
+        "Matching time"
+      ]
+    ],
+    "caption": "A release record and a matching maintenance window support a routine explanation. Any unexplained device still deserves separate review."
+  },
+  "156": {
+    "kind": "policy",
+    "items": [
+      [
+        "db",
+        "Inventory",
+        "Database"
+      ],
+      [
+        "server",
+        "Lending app",
+        "Permitted"
+      ],
+      [
+        "user",
+        "Student",
+        "No direct use"
+      ]
+    ],
+    "caption": "The library permits the lending service to update inventory. Students use the catalogue through the application and have no direct database access."
+  },
+  "157": {
+    "kind": "record",
+    "items": [
+      [
+        "Register: 3",
+        "Listed services"
+      ],
+      [
+        "Diagram: 4",
+        "Older service map"
+      ],
+      [
+        "Confirmed: 2",
+        "Current owners"
+      ],
+      [
+        "Pending: 1",
+        "Entry to reconcile"
+      ]
+    ],
+    "caption": "Two of three expected services have confirmed owners. The extra diagram entry also needs a separate check against retirement records."
+  },
+  "158": {
+    "kind": "join",
+    "items": [
+      [
+        "inspect",
+        "Applicability",
+        "Compare builds"
+      ],
+      [
+        "file",
+        "Advisory",
+        "Affected range"
+      ],
+      [
+        "server",
+        "Library host",
+        "Actual release"
+      ]
+    ],
+    "caption": "Compare the exact installed release with the affected range. An advisory title alone cannot establish that this library host is affected."
+  },
+  "159": {
+    "kind": "time",
+    "items": [
+      [
+        "Before",
+        "Old report enabled",
+        "Unnecessary feature remains."
+      ],
+      [
+        "Change",
+        "Retire report and update",
+        "Preserve normal loan processing."
+      ],
+      [
+        "Retest",
+        "Check both outcomes",
+        "Loans succeed and report is closed."
+      ]
+    ],
+    "caption": "Retest an allowed operation alongside the restriction. Closing the report is only useful if people can still borrow books."
+  },
+  "160": {
+    "kind": "layers",
+    "items": [
+      [
+        "Executive summary",
+        "An obsolete report remains visible."
+      ],
+      [
+        "Evidence",
+        "The old staff role still has access."
+      ],
+      [
+        "Recommendation",
+        "Remove the unneeded grant."
+      ],
+      [
+        "Residual risk",
+        "Past usage is still uncertain."
+      ]
+    ],
+    "caption": "Each layer answers a different reader question. Verifying today’s fix does not fill gaps in historical usage records."
+  },
+  "161": {
+    "kind": "tree",
+    "items": [
+      [
+        "calendar",
+        "Appointment"
+      ],
+      [
+        "user",
+        "Patient"
+      ],
+      [
+        "badge",
+        "Receptionist"
+      ],
+      [
+        "server",
+        "Scheduler"
+      ]
+    ],
+    "caption": "One appointment has several legitimate users. Each role has a different reason to access the record and needs a different set of permissions."
+  },
+  "162": {
+    "kind": "path",
+    "items": [
+      [
+        "pc",
+        "Page",
+        "Show choices"
+      ],
+      [
+        "shield",
+        "Service",
+        "Verify rights"
+      ],
+      [
+        "db",
+        "Appointment",
+        "Save change"
+      ]
+    ],
+    "caption": "Hiding a button changes the page. The service remains responsible for checking the person and appointment before altering a record."
+  },
+  "163": {
+    "kind": "policy",
+    "items": [
+      [
+        "user",
+        "North desk",
+        "Change time"
+      ],
+      [
+        "calendar",
+        "North clinic",
+        "Allowed"
+      ],
+      [
+        "calendar",
+        "South clinic",
+        "Refused"
+      ]
+    ],
+    "caption": "The receptionist has permission to reschedule within North. Changing the clinic changes the decision even though the action stays the same."
+  },
+  "164": {
+    "kind": "join",
+    "items": [
+      [
+        "shield",
+        "Shared rule",
+        "Clinic check"
+      ],
+      [
+        "pc",
+        "Web page",
+        "Reschedule"
+      ],
+      [
+        "phone",
+        "Mobile app",
+        "Reschedule"
+      ]
+    ],
+    "caption": "Both clients send changes through the same server policy. A shared rule helps keep decisions consistent when either interface changes."
+  },
+  "165": {
+    "kind": "pair",
+    "items": [
+      [
+        "page",
+        "Visible button",
+        "Interface issue"
+      ],
+      [
+        "db",
+        "Changed record",
+        "Integrity issue"
+      ]
+    ],
+    "caption": "Showing an unnecessary button and completing an unauthorised update have different effects. The stored result establishes whether the record changed."
+  },
+  "166": {
+    "kind": "tree",
+    "items": [
+      [
+        "net",
+        "College AD"
+      ],
+      [
+        "people",
+        "Staff"
+      ],
+      [
+        "user",
+        "Visitors"
+      ],
+      [
+        "print",
+        "Print service"
+      ]
+    ],
+    "caption": "Permanent staff, visitors and service identities have different lifecycles. Give the temporary appointment an end date and the print service its own identity."
+  },
+  "167": {
+    "kind": "path",
+    "items": [
+      [
+        "user",
+        "Asha",
+        "Visiting lecturer"
+      ],
+      [
+        "people",
+        "Teaching staff",
+        "Via visitor group"
+      ],
+      [
+        "book",
+        "Handbook",
+        "May read"
+      ]
+    ],
+    "caption": "The visitor group belongs to Teaching Staff. That nested membership explains how Asha receives handbook access."
+  },
+  "168": {
+    "kind": "time",
+    "items": [
+      [
+        "Spring",
+        "Teaching role",
+        "Can read teaching materials."
+      ],
+      [
+        "Transfer",
+        "Administration starts",
+        "Check grants from the old job."
+      ],
+      [
+        "Summer",
+        "Access review",
+        "Confirm current business need."
+      ]
+    ],
+    "caption": "A transfer needs both new permissions and a decision about existing ones. A role review can reveal old access that survived the move."
+  },
+  "169": {
+    "kind": "matrix",
+    "items": [
+      [
+        "Read",
+        "Edit",
+        "Publish"
+      ],
+      [
+        "Visitor",
+        "yes",
+        "no",
+        "no"
+      ],
+      [
+        "Editor",
+        "yes",
+        "yes",
+        "yes"
+      ],
+      [
+        "Former staff",
+        "no",
+        "no",
+        "no"
+      ]
+    ],
+    "caption": "This is the expected handbook policy after the correction. Compare the latest application decisions with each row once sessions have refreshed."
+  },
+  "170": {
+    "kind": "layers",
+    "items": [
+      [
+        "Finding",
+        "The visitor group could edit."
+      ],
+      [
+        "Cause",
+        "Editors and readers shared a grant."
+      ],
+      [
+        "Correction",
+        "Separate the two permissions."
+      ],
+      [
+        "Follow-up",
+        "Confirm older sessions have expired."
+      ]
+    ],
+    "caption": "Follow the membership chain to its cause, then name the remaining uncertainty. A current directory snapshot may differ from a cached session."
+  },
+  "171": {
+    "kind": "signal",
+    "items": [
+      [
+        "Failures by minute",
+        "Alert at 6"
+      ],
+      [
+        "Minute"
+      ],
+      [
+        "6"
+      ],
+      [
+        "0",
+        "1",
+        "2",
+        "8",
+        "9",
+        "2",
+        "0",
+        "1"
+      ]
+    ],
+    "caption": "The cluster around minutes four and five is the reason to look closer. Compare identities before linking it to the later successful session."
+  },
+  "172": {
+    "kind": "time",
+    "items": [
+      [
+        "02:45:00",
+        "Application event",
+        "08:15:00 in India."
+      ],
+      [
+        "02:45:01",
+        "Service record",
+        "Already recorded in UTC."
+      ],
+      [
+        "02:45:05",
+        "Collector receives the event",
+        "08:15:05 in India."
+      ]
+    ],
+    "caption": "The times on the left are all UTC. Converting the original timestamps reveals a five-second gap between the first event and collection."
+  },
+  "173": {
+    "kind": "fields",
+    "items": [
+      [
+        "Affected",
+        "4 sites",
+        "Failures"
+      ],
+      [
+        "Other",
+        "2 sites",
+        "No failures"
+      ],
+      [
+        "Unknown",
+        "2 sites",
+        "No records"
+      ]
+    ],
+    "caption": "Six offices supplied complete records. Four reported the behaviour. Keep the two silent offices outside the comparison until their records arrive."
+  },
+  "174": {
+    "kind": "cycle",
+    "items": [
+      [
+        "archive",
+        "Preserve"
+      ],
+      [
+        "shield",
+        "Contain"
+      ],
+      [
+        "settings",
+        "Restore"
+      ],
+      [
+        "review",
+        "Verify"
+      ]
+    ],
+    "caption": "The team protects available evidence and chooses a reversible response. Verify normal work before declaring recovery complete."
+  },
+  "175": {
+    "kind": "fork",
+    "items": [
+      [
+        "case",
+        "One alert",
+        "Two causes"
+      ],
+      [
+        "settings",
+        "Retries",
+        "Old setting"
+      ],
+      [
+        "user",
+        "Success",
+        "Support visit"
+      ]
+    ],
+    "caption": "The failed background attempts and the later successful support session have separate explanations. Document the evidence for both."
+  },
+  "176": {
+    "kind": "path",
+    "items": [
+      [
+        "pc",
+        "Student",
+        "Read request"
+      ],
+      [
+        "server",
+        "Portal",
+        "Check role"
+      ],
+      [
+        "db",
+        "Lessons",
+        "Limited access"
+      ]
+    ],
+    "caption": "The student asks the portal for a published lesson. Only the service identity needs a direct storage connection."
+  },
+  "177": {
+    "kind": "matrix",
+    "items": [
+      [
+        "Read",
+        "Edit",
+        "Admin"
+      ],
+      [
+        "Student",
+        "yes",
+        "no",
+        "no"
+      ],
+      [
+        "Assigned",
+        "yes",
+        "yes",
+        "no"
+      ],
+      [
+        "Other editor",
+        "yes",
+        "no",
+        "no"
+      ]
+    ],
+    "caption": "For this published lesson only its assigned editor can change the content. An editor assigned to another subject keeps ordinary read access."
+  },
+  "178": {
+    "kind": "policy",
+    "items": [
+      [
+        "shield",
+        "Subject rule",
+        "Update lesson"
+      ],
+      [
+        "check",
+        "Assigned",
+        "New version"
+      ],
+      [
+        "lock",
+        "Unassigned",
+        "No change"
+      ]
+    ],
+    "caption": "Look at both the response and the stored lesson. A refusal should leave the original version intact and create an appropriate decision record."
+  },
+  "179": {
+    "kind": "path",
+    "items": [
+      [
+        "chat",
+        "Question",
+        "Page refused"
+      ],
+      [
+        "inspect",
+        "Evidence",
+        "Service replied"
+      ],
+      [
+        "list",
+        "Next check",
+        "Review role"
+      ]
+    ],
+    "caption": "A reply shows that some component was reachable. Identify which service refused the request before deciding which rule to review."
+  },
+  "180": {
+    "kind": "tree",
+    "items": [
+      [
+        "folder",
+        "Portfolio"
+      ],
+      [
+        "net",
+        "Design"
+      ],
+      [
+        "file",
+        "Evidence"
+      ],
+      [
+        "review",
+        "Limitations"
+      ]
+    ],
+    "caption": "A clear case study shows the design, supports one conclusion with fictional evidence and tells the reader what remains unexamined."
+  }
+}

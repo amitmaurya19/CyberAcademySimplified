@@ -19,6 +19,7 @@ If the terminal cannot find npm, install a current Node.js LTS release and reope
 ## Find a lesson
 
 - Start at the top of a chapter. Pick a topic in the introduction to jump to its notes, examples and recommended sources.
+- Every topic opens with a captioned diagram. Select the picture for a larger view. On a phone, swipe across a zoomed image to see the rest. **Fit diagram** shows the whole picture. Close it with **×** or **Escape**.
 - The sidebar lists modules. On a phone, tap the menu in the upper left. Choose **Course outline** to browse the whole course and featured lectures.
 - Press **Ctrl+K** or choose **Search**. Try “subnet”, “virtual machine” or “file integrity”. Search includes explanations, terms and lecture titles. Press **Escape** to return to reading.
 - Under **Watch and read**, look for the reason a video was selected. A background lecture explains a related idea. Some topics share the same video. The written notes stand on their own.
@@ -27,7 +28,7 @@ If the terminal cannot find npm, install a current Node.js LTS release and reope
 
 ## Read without internet
 
-The notes, fonts, examples and navigation are local. Even without internet you can read while the local server is running. The browser can also keep a static copy of the course files for offline use. This cache contains site resources. Your earlier learning records, if any, remain untouched.
+The notes, illustrations, fonts, examples and navigation are local. Even without internet you can read while the local server is running. The browser can also keep a static copy of the course files for offline use. This cache contains site resources. Your earlier learning records, if any, remain untouched.
 
 After changing the course or copying it to another computer, run `npm.cmd run build` in the project folder to rebuild the static offline copy. Start the site as above and allow it to finish loading before going offline. If an older edition appears, leave the server running, close all CyberAcademy tabs and reopen the chapter. A hard refresh with **Ctrl+Shift+R** can help. Avoid clearing site data if you want to preserve records from the earlier dashboard.
 

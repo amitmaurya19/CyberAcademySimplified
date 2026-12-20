@@ -500,35 +500,6 @@ h3 {
   font-size: 1.19rem;
   margin: 29px 0 13px;
 }
-.diagram {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  justify-content: space-evenly;
-  border-radius: 12px;
-  border: 1px solid var(--hair);
-  padding: 24px 14px;
-  background: var(--side);
-  margin: 24px auto;
-}
-.diagram span {
-  display: grid;
-  justify-items: center;
-  gap: 9px;
-  color: var(--title);
-  font-weight: 620;
-  font-size: 0.87rem;
-}
-.diagram span svg {
-  color: var(--teal);
-  width: 32px;
-  height: 32px;
-  stroke-width: 1.6;
-}
-.diagram > svg {
-  color: var(--muted);
-  width: 21px;
-}
 dl {
   margin: 22px 0;
 }
@@ -932,20 +903,6 @@ input[type='search'] {
     gap: 9px;
     font-size: 1.55rem;
   }
-  .diagram {
-    gap: 6px;
-    padding: 18px 11px;
-  }
-  .diagram span {
-    font-size: 0.75rem;
-  }
-  .diagram span svg {
-    width: 26px;
-    height: 26px;
-  }
-  .diagram > svg {
-    width: 15px;
-  }
   dl > div {
     display: block;
     font-size: 0.96rem;
@@ -994,9 +951,6 @@ input[type='search'] {
   }
   .clip b {
     font-size: 0.82rem;
-  }
-  .diagram span {
-    font-size: 0.7rem;
   }
   .bits label {
     font-size: 0.74rem;

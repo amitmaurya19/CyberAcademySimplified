@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import figures from '../content/figures.json' with { type: 'json' }
 import tables from '../content/tables.json' with { type: 'json' }
 import topics from '../content/topics.json' with { type: 'json' }
 import lectures from '../content/lectures.json' with { type: 'json' }
@@ -55,6 +56,11 @@ for (const width of [360, 1440])
       const rows = await page.locator('article').evaluateAll((list) =>
         list.map((el) => ({
           id: el.id,
+          caption: el.querySelector('figure figcaption')?.textContent,
+          illustration: el.querySelectorAll('figure svg.drawing[role=img]').length,
+          missingSymbols: Array.from(el.querySelectorAll('[data-symbol]')).filter(
+            (symbol) => !symbol.querySelector('svg'),
+          ).length,
           terms: el.querySelectorAll('dl dt').length,
           examples: el.querySelectorAll('.example').length,
           second: el.textContent?.includes('A second example'),
@@ -68,6 +74,9 @@ for (const width of [360, 1440])
       for (const [j, row] of rows.entries()) {
         const n = t.start + j
         expect(row.id).toBe('topic-' + n)
+        expect(row.caption).toBe(figures[String(n) as keyof typeof figures].caption)
+        expect(row.illustration).toBe(1)
+        expect(row.missingSymbols).toBe(0)
         expect(row.terms).toBeGreaterThanOrEqual(3)
         expect(row.examples).toBe(n >= 176 && n <= 178 ? 3 : 1)
         expect(row.second && row.recap).toBeTruthy()
@@ -203,6 +212,9 @@ test('A new chapter opens offline after the static files have loaded', async ({
   await page.goto('/lesson/180', { waitUntil: 'domcontentloaded' })
   await expect(page.locator('#topic-180 h2')).toBeInViewport()
   await expect(page.locator('#topic-180')).toContainText('fictional role')
+  await page.locator('#topic-180 .enlarge').click()
+  await expect(page.locator('dialog svg.drawing')).toBeVisible()
+  await page.keyboard.press('Escape')
   await page.locator('#topic-180 .lectureLink').first().click()
   await expect(page.locator('dialog')).toContainText('Videos need an internet connection')
   await expect(page.locator('iframe')).toHaveCount(0)
@@ -210,6 +222,29 @@ test('A new chapter opens offline after the static files have loaded', async ({
   await jump(page, '/chapter/4')
   await expect(page.locator('#topic-11 .bits')).toBeVisible()
   await context.setOffline(false)
+  expect(external.get(page)).toEqual([])
+})
+
+test('An illustration can be enlarged, read and closed on desktop and phone', async ({ page }) => {
+  for (const width of [1440, 360]) {
+    await page.setViewportSize({ width, height: 800 })
+    await page.emulateMedia({ colorScheme: width === 360 ? 'dark' : 'light' })
+    await page.goto('/lesson/008')
+    const button = page.locator('#topic-8 .enlarge')
+    await button.focus()
+    await page.keyboard.press('Enter')
+    const dialog = page.getByRole('dialog', { name: 'OSI model' })
+    await expect(dialog).toBeVisible()
+    await expect(dialog.locator('figcaption')).toHaveText(figures[8].caption)
+    const area = dialog.locator('.pictureScroll')
+    if (width === 1440) await dialog.getByRole('button', { name: 'Zoom in' }).click()
+    expect(await area.evaluate((el) => el.scrollWidth > el.clientWidth)).toBe(true)
+    await dialog.getByRole('button', { name: 'Fit diagram' }).click()
+    expect(await area.evaluate((el) => el.scrollWidth === el.clientWidth)).toBe(true)
+    await page.keyboard.press('Escape')
+    await expect(dialog).toHaveCount(0)
+    await expect(button).toBeFocused()
+  }
   expect(external.get(page)).toEqual([])
 })
 

@@ -1,0 +1,137 @@
+.plate {
+  --guide: #6789a2;
+  margin: 24px 0;
+  background-color: var(--side);
+  overflow: hidden;
+  border: 1px solid var(--hair);
+  border-radius: 13px;
+  break-inside: avoid;
+}
+[data-mode='dark'] .plate {
+  --guide: #9ab7cc;
+}
+.plate .drawing {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  margin: 0 auto;
+}
+.enlarge,
+.pictureScroll {
+  display: block;
+  width: 100%;
+  position: relative;
+  background:
+    radial-gradient(circle, rgba(77, 136, 171, 0.14) 0.8px, transparent 1px) center / 16px 16px,
+    linear-gradient(123deg, rgba(0, 178, 151, 0.05), transparent 55%, rgba(56, 129, 214, 0.06));
+  padding: 10px 4px;
+}
+.enlarge {
+  cursor: zoom-in;
+}
+.enlarge:focus-visible,
+.pictureScroll:focus-visible {
+  outline-offset: -3px;
+}
+.enlarge span {
+  position: absolute;
+  right: 9px;
+  bottom: 8px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--hair);
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  background: var(--paper);
+  color: var(--teal);
+}
+.enlarge:hover span {
+  background: var(--teal);
+  color: var(--paper);
+}
+.plate figcaption {
+  font-size: 0.91rem;
+  line-height: 1.6;
+  color: var(--text);
+  padding: 13px 19px;
+  border-top: 1px solid var(--hair);
+  background-color: var(--paper);
+}
+dialog:has(.plate) {
+  width: min(1050px, 96vw);
+  max-height: 94dvh;
+}
+dialog:has(.plate) .row {
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  z-index: 2;
+}
+dialog .plate {
+  margin: 14px 0 0;
+}
+.pictureScroll {
+  overflow: auto;
+  max-height: 62dvh;
+  overscroll-behavior: contain;
+}
+.pictureScroll .drawing {
+  max-width: none;
+}
+.pictureScroll[data-zoom='true'] .drawing {
+  width: max(150%, 570px);
+}
+.fitImage {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  width: 100%;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--teal);
+  border-top: 1px solid var(--hair);
+}
+@media (max-width: 580px) {
+  .pictureScroll[data-zoom='true'] {
+    scrollbar-width: thin;
+  }
+  dialog:has(.plate) .dialogPanel {
+    padding: 9px;
+  }
+  dialog:has(.plate) .plate {
+    margin-top: 6px;
+  }
+  .plate {
+    margin: 18px 0;
+  }
+  .plate figcaption {
+    font-size: 0.867rem;
+    padding: 11px 14px;
+  }
+  .enlarge,
+  .pictureScroll {
+    padding: 8px 0 17px;
+  }
+  .enlarge span {
+    width: 23px;
+    height: 23px;
+    right: 3px;
+    bottom: 3px;
+  }
+  .enlarge span svg {
+    width: 14px;
+  }
+}
+@media print {
+  .plate {
+    print-color-adjust: exact;
+    --guide: #617c91;
+  }
+  .enlarge span {
+    display: none;
+  }
+}
